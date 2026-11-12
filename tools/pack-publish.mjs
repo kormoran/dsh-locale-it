@@ -8,7 +8,7 @@
 import { readFile, writeFile, mkdir, readdir, rm } from 'node:fs/promises'
 
 const NAME = 'dsh-locale-it'
-const VERSION = '1.0.0'
+const VERSION = '1.0.1'
 const AUTHOR = 'Massimo Soricetti <massimo.soricetti@gmail.com>'
 
 const corpus = JSON.parse(await readFile('.i18n/strings.json', 'utf8'))
@@ -25,7 +25,6 @@ for (const f of (await readdir('.i18n/it')).filter((x) => x.endsWith('.json')).s
 }
 
 const dir = `dist/${NAME}`
-await rm(dir, { recursive: true, force: true })
 await mkdir(`${dir}/lib`, { recursive: true })
 
 const client = `// ${NAME} ${VERSION} — Italian language pack for the DeepSeek Harness web UI.
@@ -83,6 +82,9 @@ const pkg = {
   },
   files: ['lib/index.js', 'lib/client.js', 'cordis.patch.yml'],
   keywords: ['dsh', 'dsh-plugin', 'deepseek-harness', 'deepseek', 'i18n', 'locale', 'italian', 'italiano', 'translation'],
+  repository: { type: 'git', url: 'git+https://github.com/kormoran/dsh-locale-it.git' },
+  homepage: 'https://github.com/kormoran/dsh-locale-it#readme',
+  bugs: { url: 'https://github.com/kormoran/dsh-locale-it/issues' },
   publishConfig: { access: 'public' },
   engines: { node: '>=20' },
 }
