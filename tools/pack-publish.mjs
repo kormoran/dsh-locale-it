@@ -5,13 +5,18 @@
 //
 // The workspace package keeps its @local name and its link inside the profile,
 // so publishing never disturbs the working installation.
+import { existsSync } from 'node:fs'
 import { readFile, writeFile, mkdir, readdir, rm } from 'node:fs/promises'
 
 const NAME = 'dsh-locale-it'
-const VERSION = '1.0.1'
+const VERSION = '1.1.0'
 const AUTHOR = 'Massimo Soricetti <massimo.soricetti@gmail.com>'
 
-const corpus = JSON.parse(await readFile('.i18n/strings.json', 'utf8'))
+const coreCorpus = JSON.parse(await readFile('.i18n/strings.json', 'utf8'))
+const pluginCorpus = existsSync('.i18n/strings.plugins.json')
+  ? JSON.parse(await readFile('.i18n/strings.plugins.json', 'utf8'))
+  : []
+const corpus = [...coreCorpus, ...pluginCorpus]
 const coverage = new Map()
 for (const r of corpus) coverage.set(r.ns, (coverage.get(r.ns) ?? 0) + 1)
 
@@ -65,7 +70,7 @@ window.__ModuleLoader__.load({
 const pkg = {
   name: NAME,
   version: VERSION,
-  description: 'Italian language pack for the DeepSeek Harness web UI: 3426 strings across 69 namespaces',
+  description: `Italian language pack for the DeepSeek Harness web UI: ${total} strings across ${Object.keys(dicts).length} namespaces, Mnemon included`,
   author: AUTHOR,
   license: 'MIT',
   type: 'module',
@@ -98,7 +103,7 @@ const readme = `# dsh-locale-it
 Italian language pack for the [DeepSeek Harness](https://deepseek.com/harness) web UI.
 Language pack italiano per la Web UI di DeepSeek Harness.
 
-**3,426 strings, 69 namespaces, complete.** Ogni chiave tradotta, nessun segnaposto perso: la build rifiuta di emettere un dizionario incompleto o con \`{placeholder}\` mancanti.
+**${total.toLocaleString('en-US')} strings, ${Object.keys(dicts).length} namespaces, complete.** Include la UI core e il plugin Mnemon (${pluginCorpus.length} stringhe). Ogni chiave tradotta, nessun segnaposto perso: la build rifiuta di emettere un dizionario incompleto o con \`{placeholder}\` mancanti.
 
 ## Installazione
 
@@ -120,7 +125,7 @@ Il pacchetto registra la lingua \`it\` (nome «Italiano», fallback \`en\`) e un
 |---|---|
 ${table}
 
-Scelte di traduzione: «sessione», «turno», «passo»; i termini tecnici che in italiano suonano artificiali restano inglesi (\`tool\`, \`plugin\`, \`bundle\`, \`worktree\`, \`commit\`). Le virgolette nei nomi citati sono caporali, come nella tipografia italiana.
+Scelte di traduzione: «sessione», «turno», «passo»; i termini tecnici che in italiano suonano artificiali restano inglesi (\`tool\`, \`plugin\`, \`bundle\`, \`worktree\`, \`commit\`). Le virgolette nei nomi citati sono caporali, come nella tipografia italiana. Per Mnemon: «memoria», «richiamo», «spazio di memoria», «provider», «skill», «bozza», «backtest».
 
 ## Manutenzione
 

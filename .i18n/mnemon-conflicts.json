@@ -1,0 +1,82 @@
+{
+	"generatedFrom": "C:\\Users\\m.soricetti\\.dsh\\profiles\\web\\node_modules",
+	"packages": [
+		{
+			"package": "dsh-mnemon",
+			"keys": 929
+		},
+		{
+			"package": "dsh-mnemon-source-memory-spaces",
+			"keys": 511
+		},
+		{
+			"package": "dsh-mnemon-source-skills",
+			"keys": 397
+		},
+		{
+			"package": "dsh-mnemon-source-documents",
+			"keys": 69
+		},
+		{
+			"package": "dsh-mnemon-source-runtime",
+			"keys": 50
+		}
+	],
+	"conflicts": [
+		{
+			"key": "common.loading",
+			"kept": {
+				"pkg": "dsh-mnemon",
+				"value": "Loading…"
+			},
+			"dropped": {
+				"pkg": "dsh-mnemon-source-skills",
+				"value": "Loading"
+			}
+		},
+		{
+			"key": "versions.title",
+			"kept": {
+				"pkg": "dsh-mnemon",
+				"value": "Check and update versions"
+			},
+			"dropped": {
+				"pkg": "dsh-mnemon-source-skills",
+				"value": "Versions"
+			}
+		},
+		{
+			"key": "versions.current",
+			"kept": {
+				"pkg": "dsh-mnemon",
+				"value": "Up to date"
+			},
+			"dropped": {
+				"pkg": "dsh-mnemon-source-skills",
+				"value": "Current"
+			}
+		},
+		{
+			"key": "nav.documents",
+			"kept": {
+				"pkg": "dsh-mnemon",
+				"value": "Project Documents"
+			},
+			"dropped": {
+				"pkg": "dsh-mnemon-source-documents",
+				"value": "Documents"
+			}
+		},
+		{
+			"key": "nav.runtime",
+			"kept": {
+				"pkg": "dsh-mnemon",
+				"value": "Runtime Memory"
+			},
+			"dropped": {
+				"pkg": "dsh-mnemon-source-runtime",
+				"value": "Runtime"
+			}
+		}
+	]
+}

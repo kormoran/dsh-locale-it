@@ -5,9 +5,14 @@
 // to build — a broken string never reaches the bundle.
 //
 //   node tools/build-pack.mjs
+import { existsSync } from 'node:fs'
 import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises'
 
-const corpus = JSON.parse(await readFile('.i18n/strings.json', 'utf8'))
+const coreCorpus = JSON.parse(await readFile('.i18n/strings.json', 'utf8'))
+const pluginCorpus = existsSync('.i18n/strings.plugins.json')
+  ? JSON.parse(await readFile('.i18n/strings.plugins.json', 'utf8'))
+  : []
+const corpus = [...coreCorpus, ...pluginCorpus]
 const source = new Map() // `${ns}\t${key}` -> english
 for (const r of corpus) source.set(`${r.ns}\t${r.key}`, r.value)
 
@@ -19,7 +24,7 @@ for (const f of files) {
 }
 
 const problems = []
-const ph = (s) => [...s.matchAll(/\{(\w[\w.-]*)\}/g)].map((m) => m[1]).sort().join(',')
+const ph = (s) => [...new Set([...s.matchAll(/\{(\w[\w.-]*)(?::[^{}]*)?\}/g)].map((m) => m[1]))].sort().join(',')
 let total = 0
 for (const [ns, dict] of Object.entries(dicts)) {
   for (const [key, it] of Object.entries(dict)) {
@@ -29,6 +34,7 @@ for (const [ns, dict] of Object.entries(dicts)) {
     if (ph(en) !== ph(it)) problems.push(`placeholder mismatch: ${ns}/${key} (${ph(en)} vs ${ph(it)})`)
     if (typeof it !== 'string') problems.push(`non-string value: ${ns}/${key}`)
     else if (!it.trim() && en.trim() !== '') problems.push(`empty translation: ${ns}/${key}`)
+    else if (/\{\w[\w.-]*:[^{}]+\}/u.test(it)) problems.push(`unsupported plural syntax: ${ns}/${key}`)
   }
 }
 if (problems.length) {
@@ -80,7 +86,7 @@ window.__ModuleLoader__.load({
 
 const pkg = {
   name: '@local/dsh-locale-it',
-  version: '0.3.0',
+  version: '0.4.0',
   description: `Language pack italiano per la Web UI di DSH (${total} stringhe)`,
   author: 'Massimo Soricetti <massimo.soricetti@gmail.com>',
   type: 'module',
@@ -118,7 +124,8 @@ const table = Object.entries(dicts)
 
 const readme = `# \`@local/dsh-locale-it\`
 
-Language pack italiano per la Web UI di DSH: ${total} stringhe in ${Object.keys(dicts).length} namespace.
+Language pack italiano per la Web UI di DSH: ${total} stringhe in ${Object.keys(dicts).length} namespace
+(${coreCorpus.length} della UI core, ${pluginCorpus.length} di Mnemon).
 Autore: Massimo Soricetti &lt;massimo.soricetti@gmail.com&gt;.
 
 | Namespace | Tradotte | Totali |

@@ -7,6 +7,7 @@
 // The shipped dictionaries are TypeScript modules typed against the Chinese key
 // set, so each emitted module must be complete for its namespace; the manifest
 // records the key count so a maintainer can verify parity.
+import { existsSync } from 'node:fs'
 import { readdir, readFile, writeFile, mkdir } from 'node:fs/promises'
 import { join } from 'node:path'
 
@@ -19,12 +20,19 @@ const installRoot = arg('install', process.env.DSH_INSTALL ?? join(process.env.A
 const outDir = arg('out', 'upstream')
 
 const corpus = JSON.parse(await readFile('.i18n/strings.json', 'utf8'))
+const pluginCorpus = existsSync('.i18n/strings.plugins.json')
+  ? JSON.parse(await readFile('.i18n/strings.plugins.json', 'utf8'))
+  : []
+const pluginNamespaces = new Set(pluginCorpus.map((row) => row.ns))
 const packages = new Map()
 for (const r of corpus) packages.set(r.pkg, r.ns)
 
-// Resolve each translated namespace to its package manifest.
+// Resolve each translated namespace to its package manifest. Plugin
+// namespaces (Mnemon) are not part of the DSH repository and stay out of the
+// upstream proposal.
 const manifest = []
 for (const ns of (await readdir('.i18n/it')).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5)).sort()) {
+  if (pluginNamespaces.has(ns)) continue
   const rows = corpus.filter((r) => r.ns === ns)
   const pkgDir = rows[0]?.pkg
   let meta = { name: pkgDir, version: '?', directory: undefined }

@@ -1,6 +1,7 @@
 # `@local/dsh-locale-it`
 
-Language pack italiano per la Web UI di DSH: 3426 stringhe in 69 namespace.
+Language pack italiano per la Web UI di DSH: 5374 stringhe in 70 namespace
+(3426 della UI core, 1948 di Mnemon).
 Autore: Massimo Soricetti &lt;massimo.soricetti@gmail.com&gt;.
 
 | Namespace | Tradotte | Totali |
@@ -27,6 +28,7 @@ Autore: Massimo Soricetti &lt;massimo.soricetti@gmail.com&gt;.
 | `job` | 40 | 40 |
 | `liveshare` | 225 | 225 |
 | `messageQuotes` | 1 | 1 |
+| `mnemon` | 1948 | 1948 |
 | `model` | 23 | 23 |
 | `open-in-app` | 28 | 28 |
 | `plan` | 16 | 16 |

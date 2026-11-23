@@ -7,8 +7,10 @@
 // Exit code: 0 when nothing needs attention, 1 when there is drift or an
 // untranslated key.
 import { readdir, readFile, writeFile } from 'node:fs/promises'
+import { existsSync } from 'node:fs'
 import { join } from 'node:path'
 import { extractDictionaries } from './extract.mjs'
+import { defaultProfileModules, extractMnemonDictionaries } from './extract-plugins.mjs'
 
 const arg = (name, fallback) => {
   const i = process.argv.indexOf(`--${name}`)
@@ -16,20 +18,28 @@ const arg = (name, fallback) => {
 }
 
 const installRoot = arg('install', process.env.DSH_INSTALL ?? join(process.env.APPDATA ?? '', 'npm', 'node_modules', '@deepseek-ai', 'dsh', 'node_modules', '@deepseek-ai'))
+const profileModules = arg('plugins', process.env.DSH_PROFILE_MODULES ?? defaultProfileModules())
 const baselinePath = arg('baseline', '.i18n/strings.json')
+const pluginBaselinePath = arg('plugin-baseline', '.i18n/strings.plugins.json')
 const translationsDir = arg('translations', '.i18n/it')
 const reportPath = arg('report', 'drift-report.md')
 
 const readJson = async (path) => JSON.parse(await readFile(path, 'utf8'))
 const id = (r) => `${r.ns}\t${r.key}`
 
-const fresh = await extractDictionaries(installRoot)
-if (fresh.length === 0) {
+const coreFresh = await extractDictionaries(installRoot)
+if (coreFresh.length === 0) {
   console.error(`no dictionaries found under ${installRoot}; pass --install <node_modules/@deepseek-ai>`)
   process.exit(2)
 }
 
-const baseline = await readJson(baselinePath)
+const pluginInstalled = existsSync(join(profileModules, 'dsh-mnemon'))
+const pluginBaseline = existsSync(pluginBaselinePath) ? await readJson(pluginBaselinePath) : []
+const pluginFresh = pluginInstalled ? (await extractMnemonDictionaries(profileModules)).rows : undefined
+const fresh = [...coreFresh, ...(pluginFresh ?? pluginBaseline)]
+
+const baseline = [...(await readJson(baselinePath)), ...pluginBaseline]
+
 const baselineMap = new Map(baseline.map((r) => [id(r), r]))
 const freshMap = new Map(fresh.map((r) => [id(r), r]))
 
@@ -55,7 +65,11 @@ const quote = (s) => (s.length > 110 ? `${s.slice(0, 110)}…` : s)
 const out = []
 out.push('# Drift report', '')
 out.push(`Installazione: \`${installRoot}\``)
-out.push(`Baseline: \`${baselinePath}\` (${baseline.length} stringhe) · installazione corrente: ${fresh.length} stringhe.`, '')
+out.push(
+  `Plugin: \`${profileModules}\` · ${pluginInstalled ? `${pluginFresh.length} stringhe Mnemon` : 'Mnemon non installato: confronto plugin saltato'}.`,
+  '',
+)
+out.push(`Baseline: \`${baselinePath}\` + \`${pluginBaselinePath}\` (${baseline.length} stringhe) · installazione corrente: ${fresh.length} stringhe.`, '')
 out.push('| Categoria | Conteggio |', '|---|---|')
 out.push(`| Chiavi nuove | ${added.length} |`)
 out.push(`| Chiavi rimosse | ${removed.length} |`)
