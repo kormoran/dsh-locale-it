@@ -1,0 +1,4 @@
+# Inserts the Italian dictionary row for the dsh-mnemon plugin.
+- insert:
+    - id: locale-mnemon-it
+      name: '@local/dsh-mnemon-locale-it'

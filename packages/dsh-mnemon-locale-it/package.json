@@ -1,0 +1,66 @@
+{
+  "name": "@local/dsh-mnemon-locale-it",
+  "version": "0.1.0",
+  "description": "Traduzione italiana di dsh-mnemon (1953 stringhe, namespace mnemon)",
+  "author": "Massimo Soricetti <massimo.soricetti@gmail.com>",
+  "license": "MIT",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  },
+  "files": [
+    "lib/index.js",
+    "lib/client.js",
+    "cordis.patch.yml",
+    "locale"
+  ],
+  "peerDependencies": {
+    "dsh-mnemon": ">=0.5.54"
+  },
+  "peerDependenciesMeta": {
+    "dsh-mnemon": {
+      "optional": true
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "deepseek",
+    "i18n",
+    "locale",
+    "italian",
+    "italiano",
+    "translation",
+    "mnemon",
+    "memory"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kormoran/dsh-locale-it.git",
+    "directory": "packages/dsh-mnemon-locale-it"
+  },
+  "homepage": "https://github.com/kormoran/dsh-locale-it#readme",
+  "bugs": {
+    "url": "https://github.com/kormoran/dsh-locale-it/issues"
+  }
+}

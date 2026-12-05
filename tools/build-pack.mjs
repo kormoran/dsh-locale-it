@@ -16,10 +16,16 @@ const corpus = [...coreCorpus, ...pluginCorpus]
 const source = new Map() // `${ns}\t${key}` -> english
 for (const r of corpus) source.set(`${r.ns}\t${r.key}`, r.value)
 
+// The registry allows one owner per (namespace, locale) pair. Mnemon's
+// dictionary ships in dsh-mnemon-locale-it, so the core pack must not register
+// it: both packages are buildable from this repository, only one owns `mnemon`.
+const EXCLUDED = new Set(['mnemon'])
+
 const files = (await readdir('.i18n/it')).filter((f) => f.endsWith('.json')).sort()
 const dicts = {}
 for (const f of files) {
   const ns = f.slice(0, -'.json'.length)
+  if (EXCLUDED.has(ns)) continue
   dicts[ns] = JSON.parse(await readFile(`.i18n/it/${f}`, 'utf8'))
 }
 
@@ -65,10 +71,15 @@ window.__ModuleLoader__.load({
 				console.warn("locale-it: the locale service is unavailable; the pack stays idle");
 				return;
 			}
-			ctx.effect(
-				() => ctx.locale.addLanguage({ id: "it", label: "Italiano", fallback: "en" }),
-				"locale-it: language",
-			);
+			const hasItalian = () => ctx.locale.getLocale().locales.some((language) => language.id === "it");
+			ctx.effect(() => {
+				if (hasItalian()) return;
+				try {
+					return ctx.locale.addLanguage({ id: "it", label: "Italiano", fallback: "en" });
+				} catch (error) {
+					if (!String(error && error.message).includes("already registered")) throw error;
+				}
+			}, "locale-it: language");
 			for (const [namespace, dictionary] of Object.entries(DICTIONARIES)) {
 				ctx.effect(
 					() => ctx.locale.register(namespace, "it", dictionary),
@@ -86,8 +97,8 @@ window.__ModuleLoader__.load({
 
 const pkg = {
   name: '@local/dsh-locale-it',
-  version: '0.4.0',
-  description: `Language pack italiano per la Web UI di DSH (${total} stringhe)`,
+  version: '0.5.0',
+  description: `Language pack italiano per la Web UI di DSH (${total} stringhe, UI core)`,
   author: 'Massimo Soricetti <massimo.soricetti@gmail.com>',
   type: 'module',
   main: 'lib/index.js',
@@ -125,16 +136,18 @@ const table = Object.entries(dicts)
 const readme = `# \`@local/dsh-locale-it\`
 
 Language pack italiano per la Web UI di DSH: ${total} stringhe in ${Object.keys(dicts).length} namespace
-(${coreCorpus.length} della UI core, ${pluginCorpus.length} di Mnemon).
+della UI core. La traduzione del plugin Mnemon è nel pacchetto compagno
+\`dsh-mnemon-locale-it\`: il registro locale ammette un solo proprietario per
+coppia (namespace, lingua), quindi i due dizionari non convivono in un pacchetto solo.
 Autore: Massimo Soricetti &lt;massimo.soricetti@gmail.com&gt;.
 
 | Namespace | Tradotte | Totali |
 |---|---|---|
 ${table}
 
-Il pacchetto registra la lingua \`it\` (nome "Italiano", fallback \`en\`) e un
-dizionario per namespace. Le chiavi non tradotte restano in inglese, perché la
-catena di fallback termina su \`en\`.
+Il pacchetto registra la lingua \`it\` (nome "Italiano", fallback \`en\`) — solo se
+nessun altro pack l'ha già registrata — e un dizionario per namespace. Le chiavi
+non tradotte restano in inglese, perché la catena di fallback termina su \`en\`.
 
 Per sceglierla: **Impostazioni → Generali → Lingua**.
 

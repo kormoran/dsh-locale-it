@@ -1838,6 +1838,36 @@
 	{
 		"pkg": "dsh-mnemon",
 		"ns": "mnemon",
+		"key": "config.runtimeSnapshotRefreshOnChange",
+		"value": "Refresh on change"
+	},
+	{
+		"pkg": "dsh-mnemon",
+		"ns": "mnemon",
+		"key": "config.runtimeSnapshotRefreshOnChangeHint",
+		"value": "Project updated runtime memory into open sessions on the next turn"
+	},
+	{
+		"pkg": "dsh-mnemon",
+		"ns": "mnemon",
+		"key": "config.runtimeSnapshotRefreshSessionStart",
+		"value": "Freeze at session start"
+	},
+	{
+		"pkg": "dsh-mnemon",
+		"ns": "mnemon",
+		"key": "config.runtimeSnapshotRefreshSessionStartHint",
+		"value": "Keep the initial snapshot fixed in open sessions for cache stability; new sessions and recall tools still read live memory"
+	},
+	{
+		"pkg": "dsh-mnemon",
+		"ns": "mnemon",
+		"key": "config.runtimeSnapshotRefreshTitle",
+		"value": "Snapshot refresh"
+	},
+	{
+		"pkg": "dsh-mnemon",
+		"ns": "mnemon",
 		"key": "config.runtimeUserScopeGlobal",
 		"value": "Shared globally"
 	},

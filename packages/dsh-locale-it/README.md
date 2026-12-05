@@ -1,7 +1,9 @@
 # `@local/dsh-locale-it`
 
-Language pack italiano per la Web UI di DSH: 5374 stringhe in 70 namespace
-(3426 della UI core, 1948 di Mnemon).
+Language pack italiano per la Web UI di DSH: 3426 stringhe in 69 namespace
+della UI core. La traduzione del plugin Mnemon è nel pacchetto compagno
+`dsh-mnemon-locale-it`: il registro locale ammette un solo proprietario per
+coppia (namespace, lingua), quindi i due dizionari non convivono in un pacchetto solo.
 Autore: Massimo Soricetti &lt;massimo.soricetti@gmail.com&gt;.
 
 | Namespace | Tradotte | Totali |
@@ -28,7 +30,6 @@ Autore: Massimo Soricetti &lt;massimo.soricetti@gmail.com&gt;.
 | `job` | 40 | 40 |
 | `liveshare` | 225 | 225 |
 | `messageQuotes` | 1 | 1 |
-| `mnemon` | 1948 | 1948 |
 | `model` | 23 | 23 |
 | `open-in-app` | 28 | 28 |
 | `plan` | 16 | 16 |
@@ -77,9 +78,9 @@ Autore: Massimo Soricetti &lt;massimo.soricetti@gmail.com&gt;.
 | `workflowRun` | 18 | 18 |
 | `workspace` | 119 | 119 |
 
-Il pacchetto registra la lingua `it` (nome "Italiano", fallback `en`) e un
-dizionario per namespace. Le chiavi non tradotte restano in inglese, perché la
-catena di fallback termina su `en`.
+Il pacchetto registra la lingua `it` (nome "Italiano", fallback `en`) — solo se
+nessun altro pack l'ha già registrata — e un dizionario per namespace. Le chiavi
+non tradotte restano in inglese, perché la catena di fallback termina su `en`.
 
 Per sceglierla: **Impostazioni → Generali → Lingua**.
 

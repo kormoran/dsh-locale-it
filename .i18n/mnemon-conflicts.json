@@ -1,9 +1,10 @@
 {
-	"generatedFrom": "C:\\Users\\m.soricetti\\.dsh\\profiles\\web\\node_modules",
+	"generatedFrom": ".i18n/npmcache/054/profile/node_modules",
+	"version": "0.5.54",
 	"packages": [
 		{
 			"package": "dsh-mnemon",
-			"keys": 929
+			"keys": 934
 		},
 		{
 			"package": "dsh-mnemon-source-memory-spaces",

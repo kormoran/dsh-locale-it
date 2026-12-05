@@ -1,12 +1,12 @@
 {
 	"format": 1,
 	"title": {
-		"en": "Italian language pack",
-		"it": "Language pack italiano"
+		"en": "Italian language packs",
+		"it": "Language pack italiani"
 	},
 	"description": {
-		"en": "Italian translations for the DeepSeek Harness web UI.",
-		"it": "Traduzioni italiane per la Web UI di DeepSeek Harness."
+		"en": "Italian translations for the DeepSeek Harness web UI and its plugins.",
+		"it": "Traduzioni italiane per la Web UI di DeepSeek Harness e i suoi plugin."
 	},
 	"metadata": {
 		"categories": {
@@ -29,7 +29,7 @@
 			},
 			"description": {
 				"en": "Complete Italian translation of the web UI: 3,426 strings across 69 namespaces.",
-				"it": "Traduzione italiana completa della Web UI: 3.426 stringhe in 69 namespace."
+				"it": "Traduzione italiana completa della Web UI: 3426 stringhe in 69 namespace."
 			},
 			"author": "Massimo Soricetti",
 			"homepage": "https://github.com/kormoran/dsh-locale-it#readme",

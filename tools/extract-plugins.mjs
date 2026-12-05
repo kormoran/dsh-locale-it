@@ -1,13 +1,16 @@
-// Extracts Mnemon's English UI dictionaries from the installed web profile.
+// Extracts Mnemon's English UI dictionaries from an installed web profile.
 //
-// Mnemon does not compile one dictionary per package the way the core UI does:
-// the main bundle exposes `const coreEn = { ... }`, while the source bundles
-// expose `var locales_default = { en, zh, ... }`. All of them share the DSH
-// locale namespace "mnemon", so the rows are merged into one namespace.
+// Mnemon has shipped two bundle layouts, and both must be read:
 //
-// The pack registers an Italian dictionary for that namespace: Mnemon's
-// `ctx.locale.bind("mnemon")` uses it first, and the source pages prefer it
-// over their bundled English fallback.
+//   1. split (0.5.54): the main package exposes `const coreEn = { ... }`, and
+//      each page package exposes `var locales_default = { en, zh, ... }`;
+//   2. merged (0.5.33): the main package inlines every page dictionary as
+//      `var en$1 = { ... }` and merges them into one `const en = { ...en$1, ... }`.
+//
+// All layouts translate through the single DSH locale namespace "mnemon", so
+// the rows are merged into one namespace. The pack registers an Italian
+// dictionary for that namespace: Mnemon's `ctx.locale.bind("mnemon")` uses it
+// first, and the source pages prefer it over their bundled English fallback.
 //
 // CLI:
 //   node tools/extract-plugins.mjs [--profile <profile node_modules>]
@@ -23,14 +26,15 @@ export const MNEMON_NAMESPACE = 'mnemon'
 /**
  * Package order is the conflict policy: the first occurrence of a key wins.
  * The main bundle comes first because its settings/dashboard strings are the
- * ones users meet most often.
+ * ones users meet most often; in the merged layout the page dictionaries are
+ * already spread into it, so reading them again adds nothing.
  */
 const SOURCES = [
-  { pkg: 'dsh-mnemon', marker: 'const coreEn = {', pick: (dictionary) => dictionary },
-  { pkg: 'dsh-mnemon-source-memory-spaces', marker: 'var locales_default = {', pick: (dictionary) => dictionary.en },
-  { pkg: 'dsh-mnemon-source-skills', marker: 'var locales_default = {', pick: (dictionary) => dictionary.en },
-  { pkg: 'dsh-mnemon-source-documents', marker: 'var locales_default = {', pick: (dictionary) => dictionary.en },
-  { pkg: 'dsh-mnemon-source-runtime', marker: 'var locales_default = {', pick: (dictionary) => dictionary.en },
+  'dsh-mnemon',
+  'dsh-mnemon-source-memory-spaces',
+  'dsh-mnemon-source-skills',
+  'dsh-mnemon-source-documents',
+  'dsh-mnemon-source-runtime',
 ]
 
 /**
@@ -65,21 +69,49 @@ function objectLiteral(text, marker) {
 }
 
 /**
- * Parse one extracted object literal. The literals are plain JSON-shaped
- * strings; evaluating the isolated body avoids reimplementing a JSON5 parser
- * for the few bundle-specific escapes.
+ * Evaluate one extracted literal, resolving the `var en$N` page dictionaries a
+ * merged dictionary spreads into itself.
  * @param body - object literal.
+ * @param text - bundle source, used to find the spread variables.
  * @param label - source name for error messages.
  * @returns the parsed object.
  */
-function parseLiteral(body, label) {
+function parseLiteral(body, text, label) {
   try {
-    const value = Function(`"use strict"; return (${body});`)()
+    const bindings = []
+    for (const n of [1, 2, 3, 4, 5, 6, 7, 8]) {
+      const part = objectLiteral(text, `var en$${n} = {`)
+      if (part !== undefined) bindings.push(`var en$${n} = ${part};`)
+    }
+    const value = Function(`"use strict"; ${bindings.join('\n')} return (${body});`)()
     if (value === null || typeof value !== 'object' || Array.isArray(value)) throw new Error('not an object')
     return value
   } catch (error) {
     throw new Error(`${label}: cannot parse dictionary (${error.message})`)
   }
+}
+
+/**
+ * Read the English dictionary of one package bundle, whatever layout it uses.
+ * @param text - bundle source.
+ * @param pkg - package name for error messages.
+ * @returns the English dictionary, or undefined when the package ships none.
+ */
+function englishDictionary(text, pkg) {
+  // Merged layout: one dictionary with the page copies spread in.
+  if (text.includes('const en = {')) {
+    return parseLiteral(objectLiteral(text, 'const en = {'), text, pkg)
+  }
+  // Split layout: the main package's own dictionary.
+  if (text.includes('const coreEn = {')) {
+    return parseLiteral(objectLiteral(text, 'const coreEn = {'), text, pkg)
+  }
+  // Split layout: a page package's bilingual map.
+  if (text.includes('var locales_default = {')) {
+    const value = parseLiteral(objectLiteral(text, 'var locales_default = {'), text, pkg)
+    return value.en
+  }
+  return undefined
 }
 
 /**
@@ -93,15 +125,15 @@ export async function extractMnemonDictionaries(profileModules) {
   const packages = []
   const seen = new Map()
 
-  for (const source of SOURCES) {
-    const file = join(profileModules, source.pkg, 'lib', 'client.js')
+  for (const pkg of SOURCES) {
+    const file = join(profileModules, pkg, 'lib', 'client.js')
     if (!existsSync(file)) continue
     const text = await readFile(file, 'utf8')
-    const body = objectLiteral(text, source.marker)
-    if (body === undefined) throw new Error(`${source.pkg}: dictionary marker not found`)
-    const parsed = parseLiteral(body, source.pkg)
-    const dictionary = source.pick(parsed)
-    if (dictionary === null || typeof dictionary !== 'object') throw new Error(`${source.pkg}: English dictionary not found`)
+    const dictionary = englishDictionary(text, pkg)
+    // The merged layout inlines the page dictionaries into the main package,
+    // so a page bundle that ships none simply contributes nothing.
+    if (dictionary === undefined) continue
+    if (dictionary === null || typeof dictionary !== 'object') throw new Error(`${pkg}: English dictionary not found`)
 
     let count = 0
     for (const [key, value] of Object.entries(dictionary)) {
@@ -109,16 +141,17 @@ export async function extractMnemonDictionaries(profileModules) {
       count += 1
       const prior = seen.get(key)
       if (prior === undefined) {
-        seen.set(key, { pkg: source.pkg, value })
-        rows.push({ pkg: source.pkg, ns: MNEMON_NAMESPACE, key, value })
+        seen.set(key, { pkg, value })
+        rows.push({ pkg, ns: MNEMON_NAMESPACE, key, value })
       } else if (prior.value !== value) {
-        conflicts.push({ key, kept: prior, dropped: { pkg: source.pkg, value } })
+        conflicts.push({ key, kept: prior, dropped: { pkg, value } })
       }
     }
-    packages.push({ package: source.pkg, keys: count })
+    packages.push({ package: pkg, keys: count })
   }
 
   rows.sort((left, right) => left.key.localeCompare(right.key))
+  if (rows.length === 0) throw new Error(`no Mnemon dictionaries found under ${profileModules}`)
   return { rows, conflicts, packages }
 }
 
@@ -143,10 +176,18 @@ if (isMain) {
     console.error(`no Mnemon dictionaries found under ${profile}`)
     process.exit(2)
   }
+  // Record the plugin version the baseline came from, so the generated packs
+  // can document and require the exact release their keys belong to.
+  let version
+  try {
+    version = JSON.parse(await readFile(join(profile, 'dsh-mnemon', 'package.json'), 'utf8')).version
+  } catch {
+    version = undefined
+  }
   await writeFile(out, `${JSON.stringify(rows, null, '\t')}\n`, 'utf8')
   await writeFile(
     join('.i18n', 'mnemon-conflicts.json'),
-    `${JSON.stringify({ generatedFrom: profile, packages, conflicts }, null, '\t')}\n`,
+    `${JSON.stringify({ generatedFrom: profile, version, packages, conflicts }, null, '\t')}\n`,
     'utf8',
   )
   console.log(`${rows.length} strings from ${packages.length} packages, ${conflicts.length} conflicts -> ${out}`)
