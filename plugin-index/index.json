@@ -28,8 +28,8 @@
 				"it": "Italiano"
 			},
 			"description": {
-				"en": "Complete Italian translation of the web UI: 3,426 strings across 69 namespaces.",
-				"it": "Traduzione italiana completa della Web UI: 3426 stringhe in 69 namespace."
+				"en": "Complete Italian translation of the web UI: 5,104 strings across 88 namespaces.",
+				"it": "Traduzione italiana completa della Web UI: 5104 stringhe in 88 namespace."
 			},
 			"author": "Massimo Soricetti",
 			"homepage": "https://github.com/kormoran/dsh-locale-it#readme",
@@ -52,6 +52,46 @@
 				{
 					"version": "1.0.1",
 					"publishTimestamp": 1794485391,
+					"source": {
+						"type": "npm"
+					},
+					"engines": {}
+				}
+			]
+		},
+		{
+			"name": "dsh-mnemon-locale-it",
+			"title": {
+				"en": "Italian for Mnemon",
+				"it": "Italiano per Mnemon"
+			},
+			"description": {
+				"en": "Italian translation of the dsh-mnemon plugin: 1,997 strings, installable next to the original plugin.",
+				"it": "Traduzione italiana del plugin dsh-mnemon: 1997 stringhe, installabile accanto al plugin originale."
+			},
+			"author": "Massimo Soricetti",
+			"homepage": "https://github.com/kormoran/dsh-locale-it#readme",
+			"repository": {
+				"url": "https://github.com/kormoran/dsh-locale-it"
+			},
+			"metadata": {
+				"category": "appearance",
+				"keywords": [
+					"italian",
+					"italiano",
+					"i18n",
+					"locale",
+					"translation",
+					"mnemon",
+					"memory"
+				],
+				"labels": [],
+				"sortKeys": {}
+			},
+			"versions": [
+				{
+					"version": "0.0.0-stage",
+					"publishTimestamp": 1797365289,
 					"source": {
 						"type": "npm"
 					},
