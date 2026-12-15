@@ -2,7 +2,7 @@
  * Italian dictionary for the "creationRecommendations" namespace, owned by
  * @deepseek-ai/dsh-client-ui-creation-recommendations.
  *
- * 55 keys. The shipped dictionaries are typed against the Chinese
+ * 52 keys. The shipped dictionaries are typed against the Chinese
  * key set, so this module must stay complete for the namespace: TypeScript
  * checks every shipped language against it.
  */
@@ -30,13 +30,10 @@ export const it = {
 	"starting": "Avvio…",
 	"dismiss": "Non ora",
 	"retry": "Crea di nuovo",
-	"keep": "Mantieni",
 	"undo": "Annulla",
 	"restore": "Ripristina",
 	"restoring": "Ripristino…",
-	"scope": "Puoi rimuoverla in qualsiasi momento",
 	"dismissed": "Ignorata",
-	"replaced": "Sostituita",
 	"creating": "Creazione in background",
 	"cancel": "Annulla la creazione",
 	"cancelling": "Annullamento…",

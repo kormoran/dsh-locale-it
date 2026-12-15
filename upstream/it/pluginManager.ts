@@ -2,7 +2,7 @@
  * Italian dictionary for the "pluginManager" namespace, owned by
  * @deepseek-ai/dsh-client-ui-plugin-manager.
  *
- * 291 keys. The shipped dictionaries are typed against the Chinese
+ * 306 keys. The shipped dictionaries are typed against the Chinese
  * key set, so this module must stay complete for the namespace: TypeScript
  * checks every shipped language against it.
  */
@@ -11,7 +11,7 @@ export const it = {
 	"title": "Plugin",
 	"intro": "Installa, attiva e configura i plugin",
 	"infoLabel": "Informazioni sui plugin",
-	"infoDescription": "Configura i plugin ufficiali e installa o gestisci gli altri plugin qui. L'elenco dei plugin predefiniti e lo stato di runtime sono in Impostazioni → Plugin predefiniti.",
+	"infoDescription": "Configura i plugin ufficiali e installa, gestisci e configura gli altri plugin qui.",
 	"loading": "Lettura dei plugin…",
 	"error": "Impossibile leggere tutti i plugin, forse per un problema di rete",
 	"unavailable": "Questa installazione funziona senza un profilo gestibile, quindi i plugin non possono essere installati o attivati qui.",
@@ -164,7 +164,7 @@ export const it = {
 	"updateRunning": "Aggiornamento",
 	"updateStepChecking": "Verifica {version}",
 	"updateStepRemoving": "Ferma e rimuovi {version}",
-	"updateStepInstalling": "Installa {version} da {registry}",
+	"updateStepInstalling": "Installa {version} da {source}",
 	"updateStepRestoring": "Installa di nuovo {version}",
 	"updateDone": "Aggiornato a {version}",
 	"updateDoneDetail": "La nuova versione è in esecuzione.",
@@ -287,7 +287,7 @@ export const it = {
 	"reasonStaleApproval": "Le approvazioni di script in sospeso sono cambiate; installa di nuovo per aggiornarle.",
 	"reasonIncompatibleVersion": "{plugin} non è compatibile con DSH {runtime} (richiede {requirements}); eseguirlo può causare crash o perdita di dati.",
 	"reasonIncompatibleVersionUnnamed": "Questo plugin non è compatibile con la versione di DSH in esecuzione; eseguirlo può causare crash o perdita di dati.",
-	"reasonUnsupportedPlatform": "Questo plugin non supporta il sistema operativo su cui gira DSH.",
+	"reasonUnsupportedPlatform": "Questo plugin non supporta questo sistema operativo.",
 	"reasonIncompatibleInstall": "Installa una versione del plugin compatibile con questo DSH.",
 	"reasonIncompatibleInstalled": "Disinstallalo e installa una versione compatibile con questo DSH.",
 	"reasonOperationError": "L'host ha segnalato un errore.",
@@ -298,4 +298,19 @@ export const it = {
 	"detailInvalid": "Il plugin dichiara un file di dettagli non valido.",
 	"detailFailed": "Impossibile leggere i dettagli.",
 	"detailFootnotes": "Note a piè di pagina",
+	"clientSyncing": "Sincronizzazione dei plugin in questa pagina…",
+	"clientSyncFailed": "Alcuni plugin non sono stati sincronizzati in questa pagina. L'attivazione lato host è invariata.",
+	"clientSyncRetry": "Riprova questa pagina",
+	"statusNotRunning": "Non in esecuzione",
+	"refreshChecking": "Verifica degli aggiornamenti {current}/{total}",
+	"refreshCount": "{current}/{total}",
+	"reasonUnsupportedPlatformList": "Questo plugin supporta solo {platforms}.",
+	"platformListSeparator": ", ",
+	"platformListLastSeparator": " e ",
+	"platformDarwin": "macOS",
+	"platformWin32": "Windows",
+	"platformLinux": "Linux",
+	"platformWsl": "WSL",
+	"reasonUnexpectedPackage": "L'origine del plugin ha installato un pacchetto o una versione diversa da quella richiesta; l'installazione è stata annullata. Segnalalo all'autore del plugin o al curatore dell'indice.",
+	"pluginReferenceSection": "Plugin",
 } as const

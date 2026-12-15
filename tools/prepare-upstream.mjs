@@ -8,7 +8,7 @@
 // set, so each emitted module must be complete for its namespace; the manifest
 // records the key count so a maintainer can verify parity.
 import { existsSync } from 'node:fs'
-import { readdir, readFile, writeFile, mkdir } from 'node:fs/promises'
+import { readdir, readFile, writeFile, mkdir, rm } from 'node:fs/promises'
 import { join } from 'node:path'
 
 const arg = (name, fallback) => {
@@ -45,6 +45,14 @@ for (const ns of (await readdir('.i18n/it')).filter((f) => f.endsWith('.json')).
 }
 
 await mkdir(join(outDir, 'it'), { recursive: true })
+
+// A namespace that disappeared from DSH must not leave its module behind.
+const current = new Set(manifest.map((entry) => `${entry.namespace}.ts`))
+for (const file of (await readdir(join(outDir, 'it'))).filter((name) => name.endsWith('.ts'))) {
+  if (current.has(file)) continue
+  await rm(join(outDir, 'it', file))
+  console.log(`removed stale ${file}`)
+}
 
 for (const entry of manifest) {
   const dict = JSON.parse(await readFile(`.i18n/it/${entry.namespace}.json`, 'utf8'))

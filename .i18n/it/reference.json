@@ -13,5 +13,9 @@
 	"time.hours": "{n}h",
 	"time.days": "{n}g",
 	"time.months": "{n}mes",
-	"time.years": "{n}a"
+	"time.years": "{n}a",
+	"menu.addToChat": "Aggiungi alla chat",
+	"menu.addToChatFailed": "Impossibile aggiungere il file. Torna alla chat e riprova.",
+	"drop.reference": "Fai riferimento a questa sessione",
+	"drop.referenceFailed": "Impossibile fare riferimento a questa sessione. Riprova."
 }

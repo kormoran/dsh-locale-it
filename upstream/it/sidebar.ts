@@ -2,7 +2,7 @@
  * Italian dictionary for the "sidebar" namespace, owned by
  * @deepseek-ai/dsh-client-ui-sidebar.
  *
- * 8 keys. The shipped dictionaries are typed against the Chinese
+ * 10 keys. The shipped dictionaries are typed against the Chinese
  * key set, so this module must stay complete for the namespace: TypeScript
  * checks every shipped language against it.
  */
@@ -15,4 +15,6 @@ export const it = {
 	"navigation.label": "Navigazione",
 	"panels.more": "Altro",
 	"version.copied": "Versione copiata",
+	"panels.unpinTooltip": "Rimuovi dalla barra laterale sinistra",
+	"panels.unpin": "Rimuovi {name} dalla barra laterale",
 } as const

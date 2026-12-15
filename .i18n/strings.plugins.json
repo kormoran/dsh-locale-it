@@ -548,6 +548,12 @@
 	{
 		"pkg": "dsh-mnemon",
 		"ns": "mnemon",
+		"key": "config.compositionTab",
+		"value": "Composition"
+	},
+	{
+		"pkg": "dsh-mnemon",
+		"ns": "mnemon",
 		"key": "config.confirmWrites",
 		"value": "Confirm memory tool writes"
 	},
@@ -662,20 +668,8 @@
 	{
 		"pkg": "dsh-mnemon",
 		"ns": "mnemon",
-		"key": "config.documentsLimitsTitle",
-		"value": "Active capacity"
-	},
-	{
-		"pkg": "dsh-mnemon",
-		"ns": "mnemon",
 		"key": "config.documentsScopeGlobalHint",
 		"value": "Shared by every workspace in the global root; MEMORY.md still follows the storage scope"
-	},
-	{
-		"pkg": "dsh-mnemon",
-		"ns": "mnemon",
-		"key": "config.documentsScopeSection",
-		"value": "Storage scope"
 	},
 	{
 		"pkg": "dsh-mnemon",
@@ -1018,6 +1012,12 @@
 		"ns": "mnemon",
 		"key": "config.enhancementsRefreshFailed",
 		"value": "The setting was updated, but its status could not be refreshed. Reopen this page."
+	},
+	{
+		"pkg": "dsh-mnemon",
+		"ns": "mnemon",
+		"key": "config.generalTab",
+		"value": "General"
 	},
 	{
 		"pkg": "dsh-mnemon",
@@ -1536,10 +1536,40 @@
 		"value": "Plugin settings are read only over remote access: set remoteAccess: trusted-host in the mnemon profile configuration and restart DSH to change them here."
 	},
 	{
+		"pkg": "dsh-mnemon",
+		"ns": "mnemon",
+		"key": "config.retry",
+		"value": "Retry"
+	},
+	{
 		"pkg": "dsh-mnemon-source-memory-spaces",
 		"ns": "mnemon",
 		"key": "config.retryProviders",
 		"value": "Retry"
+	},
+	{
+		"pkg": "dsh-mnemon",
+		"ns": "mnemon",
+		"key": "config.review.globalMaxPerDay",
+		"value": "Max reviews per day across sessions (0 = unlimited)"
+	},
+	{
+		"pkg": "dsh-mnemon",
+		"ns": "mnemon",
+		"key": "config.review.globalMaxPerHour",
+		"value": "Max reviews per hour across sessions (0 = unlimited)"
+	},
+	{
+		"pkg": "dsh-mnemon",
+		"ns": "mnemon",
+		"key": "config.review.idleReviewMs",
+		"value": "Idle wait before review (seconds)"
+	},
+	{
+		"pkg": "dsh-mnemon",
+		"ns": "mnemon",
+		"key": "config.review.maxConcurrent",
+		"value": "Max concurrent reviews across sessions (0 = unlimited)"
 	},
 	{
 		"pkg": "dsh-mnemon",
@@ -1924,6 +1954,12 @@
 		"ns": "mnemon",
 		"key": "config.scopeTitle",
 		"value": "Storage scope"
+	},
+	{
+		"pkg": "dsh-mnemon",
+		"ns": "mnemon",
+		"key": "config.sectionTabs",
+		"value": "Settings sections"
 	},
 	{
 		"pkg": "dsh-mnemon",
@@ -3213,7 +3249,7 @@
 		"pkg": "dsh-mnemon",
 		"ns": "mnemon",
 		"key": "config.unavailable",
-		"value": "Memory System settings could not be loaded. Check whether the Host grants the settings RPC to this Web deployment."
+		"value": "Memory System settings could not be loaded."
 	},
 	{
 		"pkg": "dsh-mnemon",
@@ -4520,6 +4556,12 @@
 	{
 		"pkg": "dsh-mnemon-source-skills",
 		"ns": "mnemon",
+		"key": "evolution.deleteAdoptedBody",
+		"value": "Only this suggestion record, its draft, and its evidence links are removed; the adopted skill, version history, and recorded conversations stay. This cannot be undone."
+	},
+	{
+		"pkg": "dsh-mnemon-source-skills",
+		"ns": "mnemon",
 		"key": "evolution.deleteBody",
 		"value": "Its draft and the evidence references it cites go with it, and this cannot be undone."
 	},
@@ -5538,6 +5580,66 @@
 		"value": "View source"
 	},
 	{
+		"pkg": "dsh-mnemon-source-skills",
+		"ns": "mnemon",
+		"key": "merge.affected",
+		"value": "Will migrate {versions} versions, {suggestions} open suggestions, {cases} cases ({deduplicated} deduplicated), and {runs} runs."
+	},
+	{
+		"pkg": "dsh-mnemon-source-skills",
+		"ns": "mnemon",
+		"key": "merge.body",
+		"value": "Select local skills to absorb into this survivor. Their versions, suggestions, eval cases, and runs migrate here; absorbed skills move to Trash with a merged-into alias."
+	},
+	{
+		"pkg": "dsh-mnemon-source-skills",
+		"ns": "mnemon",
+		"key": "merge.candidates",
+		"value": "Local skills to absorb"
+	},
+	{
+		"pkg": "dsh-mnemon-source-skills",
+		"ns": "mnemon",
+		"key": "merge.done",
+		"value": "Merged {count} skill(s) into {target}"
+	},
+	{
+		"pkg": "dsh-mnemon-source-skills",
+		"ns": "mnemon",
+		"key": "merge.draftWarning",
+		"value": "Pending drafts from the selected skills will be marked as discarded ({count})."
+	},
+	{
+		"pkg": "dsh-mnemon-source-skills",
+		"ns": "mnemon",
+		"key": "merge.preview",
+		"value": "Merge preview"
+	},
+	{
+		"pkg": "dsh-mnemon-source-skills",
+		"ns": "mnemon",
+		"key": "merge.similar",
+		"value": "Similar"
+	},
+	{
+		"pkg": "dsh-mnemon-source-skills",
+		"ns": "mnemon",
+		"key": "merge.submit",
+		"value": "Merge"
+	},
+	{
+		"pkg": "dsh-mnemon-source-skills",
+		"ns": "mnemon",
+		"key": "merge.title",
+		"value": "Merge into {name}"
+	},
+	{
+		"pkg": "dsh-mnemon-source-skills",
+		"ns": "mnemon",
+		"key": "merge.trashNote",
+		"value": "Only records are merged. The current skill keeps its instructions and resources. Absorbed skills move to Trash with a merged-into record and remain recoverable."
+	},
+	{
 		"pkg": "dsh-mnemon",
 		"ns": "mnemon",
 		"key": "nav.aria",
@@ -6039,7 +6141,7 @@
 		"pkg": "dsh-mnemon-source-memory-spaces",
 		"ns": "mnemon",
 		"key": "overview.emptyLong",
-		"value": "Create a Mnemon Memory Space, or enable a third-party provider on the dsh-mnemon page under Plugins to synchronize its existing namespaces."
+		"value": "Create a Mnemon Memory Space, or enable a third-party provider on the DSH Mnemon page under Plugins to synchronize its existing namespaces."
 	},
 	{
 		"pkg": "dsh-mnemon-source-memory-spaces",
@@ -6477,7 +6579,7 @@
 		"pkg": "dsh-mnemon-source-memory-spaces",
 		"ns": "mnemon",
 		"key": "overview.providerEnableHint",
-		"value": "Turn on more Providers on Memory Spaces’ page under Plugins → dsh-mnemon."
+		"value": "Turn on more Providers on Memory Spaces’ page under Plugins → DSH Mnemon."
 	},
 	{
 		"pkg": "dsh-mnemon-source-memory-spaces",
@@ -7410,6 +7512,60 @@
 		"value": "Save to memory"
 	},
 	{
+		"pkg": "dsh-mnemon-source-skills",
+		"ns": "mnemon",
+		"key": "rename.affected",
+		"value": "Will migrate {versions} versions, {suggestions} suggestions, {drafts} drafts, {cases} cases, and {runs} runs."
+	},
+	{
+		"pkg": "dsh-mnemon-source-skills",
+		"ns": "mnemon",
+		"key": "rename.body",
+		"value": "Updates SKILL.md, file path, version directory hash, suggestions, drafts, eval cases, runs, and aliases atomically."
+	},
+	{
+		"pkg": "dsh-mnemon-source-skills",
+		"ns": "mnemon",
+		"key": "rename.done",
+		"value": "Renamed {from} to {to}"
+	},
+	{
+		"pkg": "dsh-mnemon-source-skills",
+		"ns": "mnemon",
+		"key": "rename.newName",
+		"value": "New name"
+	},
+	{
+		"pkg": "dsh-mnemon-source-skills",
+		"ns": "mnemon",
+		"key": "rename.preview",
+		"value": "Migration preview"
+	},
+	{
+		"pkg": "dsh-mnemon-source-skills",
+		"ns": "mnemon",
+		"key": "rename.submit",
+		"value": "Rename"
+	},
+	{
+		"pkg": "dsh-mnemon-source-skills",
+		"ns": "mnemon",
+		"key": "rename.target",
+		"value": "Target key"
+	},
+	{
+		"pkg": "dsh-mnemon-source-skills",
+		"ns": "mnemon",
+		"key": "rename.title",
+		"value": "Rename {name}"
+	},
+	{
+		"pkg": "dsh-mnemon-source-skills",
+		"ns": "mnemon",
+		"key": "rename.versionDir",
+		"value": "Version directory"
+	},
+	{
 		"pkg": "dsh-mnemon",
 		"ns": "mnemon",
 		"key": "review.accept",
@@ -7726,6 +7882,12 @@
 		"ns": "mnemon",
 		"key": "review.targetUser",
 		"value": "user"
+	},
+	{
+		"pkg": "dsh-mnemon-source-skills",
+		"ns": "mnemon",
+		"key": "root.custom",
+		"value": "Custom"
 	},
 	{
 		"pkg": "dsh-mnemon-source-skills",
@@ -8110,6 +8272,12 @@
 		"ns": "mnemon",
 		"key": "runtime.unpinnedNotice",
 		"value": "Entry unpinned. Normal capacity rules apply."
+	},
+	{
+		"pkg": "dsh-mnemon",
+		"ns": "mnemon",
+		"key": "saveAction.agentProgress",
+		"value": "Task Agent is reviewing the text…"
 	},
 	{
 		"pkg": "dsh-mnemon",
@@ -8958,6 +9126,12 @@
 		"value": "Pending per conversation"
 	},
 	{
+		"pkg": "dsh-mnemon-source-skills",
+		"ns": "mnemon",
+		"key": "skills.merge",
+		"value": "Merge into this skill"
+	},
+	{
 		"pkg": "dsh-mnemon",
 		"ns": "mnemon",
 		"key": "skills.minConfidence",
@@ -9042,10 +9216,22 @@
 		"value": "Remove {name}?"
 	},
 	{
+		"pkg": "dsh-mnemon-source-skills",
+		"ns": "mnemon",
+		"key": "skills.rename",
+		"value": "Rename"
+	},
+	{
 		"pkg": "dsh-mnemon",
 		"ns": "mnemon",
 		"key": "skills.reviewThreshold",
 		"value": "Review threshold"
+	},
+	{
+		"pkg": "dsh-mnemon",
+		"ns": "mnemon",
+		"key": "skills.root.custom",
+		"value": "Custom directory"
 	},
 	{
 		"pkg": "dsh-mnemon",
@@ -9070,6 +9256,30 @@
 		"ns": "mnemon",
 		"key": "skills.root.user-dsh",
 		"value": "User .dsh/skills"
+	},
+	{
+		"pkg": "dsh-mnemon",
+		"ns": "mnemon",
+		"key": "skills.roots.customRoot",
+		"value": "Custom skill directory"
+	},
+	{
+		"pkg": "dsh-mnemon",
+		"ns": "mnemon",
+		"key": "skills.roots.customRootHint",
+		"value": "Absolute path (or ~/) to a real local directory managed outside built-in roots."
+	},
+	{
+		"pkg": "dsh-mnemon",
+		"ns": "mnemon",
+		"key": "skills.roots.customRootInvalid",
+		"value": "Enter an absolute path (or ~/) for the custom skill directory."
+	},
+	{
+		"pkg": "dsh-mnemon",
+		"ns": "mnemon",
+		"key": "skills.roots.customRootPlaceholder",
+		"value": "/path/to/skills"
 	},
 	{
 		"pkg": "dsh-mnemon",
@@ -9914,6 +10124,42 @@
 	{
 		"pkg": "dsh-mnemon",
 		"ns": "mnemon",
+		"key": "status.reviewGlobalBudgetTitle",
+		"value": "Cross-session idle review budget"
+	},
+	{
+		"pkg": "dsh-mnemon",
+		"ns": "mnemon",
+		"key": "status.reviewGlobalConcurrent",
+		"value": "Running {active} / {max}"
+	},
+	{
+		"pkg": "dsh-mnemon",
+		"ns": "mnemon",
+		"key": "status.reviewGlobalDaily",
+		"value": "Last 24h {attempts} / {max}"
+	},
+	{
+		"pkg": "dsh-mnemon",
+		"ns": "mnemon",
+		"key": "status.reviewGlobalDeferred",
+		"value": "Deferred sessions: {count}"
+	},
+	{
+		"pkg": "dsh-mnemon",
+		"ns": "mnemon",
+		"key": "status.reviewGlobalHourly",
+		"value": "Last hour {attempts} / {max}"
+	},
+	{
+		"pkg": "dsh-mnemon",
+		"ns": "mnemon",
+		"key": "status.reviewGlobalNext",
+		"value": "Next global slot after {time}."
+	},
+	{
+		"pkg": "dsh-mnemon",
+		"ns": "mnemon",
 		"key": "status.reviewPartial",
 		"value": "Some writes committed. Reconcile the receipts below; they were not rolled back."
 	},
@@ -9927,7 +10173,7 @@
 		"pkg": "dsh-mnemon",
 		"ns": "mnemon",
 		"key": "status.reviewTeamPaused",
-		"value": "Idle review is paused by the Agent Teams compatibility setting. To keep reviewing, select “Scoped task Agent review” under Idle review on the dsh-mnemon page under Plugins. Recall and writeback settings are unchanged."
+		"value": "Idle review is paused by the Agent Teams compatibility setting. To keep reviewing, select “Scoped task Agent review” under Idle review on the DSH Mnemon page under Plugins. Recall and writeback settings are unchanged."
 	},
 	{
 		"pkg": "dsh-mnemon",
@@ -10766,6 +11012,12 @@
 	{
 		"pkg": "dsh-mnemon-source-skills",
 		"ns": "mnemon",
+		"key": "trash.mergedInto",
+		"value": "Merged into {name}"
+	},
+	{
+		"pkg": "dsh-mnemon-source-skills",
+		"ns": "mnemon",
 		"key": "trash.meta",
 		"value": "{time} · {size}"
 	},
@@ -11516,8 +11768,20 @@
 	{
 		"pkg": "dsh-mnemon-source-skills",
 		"ns": "mnemon",
+		"key": "versions.reason.merge",
+		"value": "Merged"
+	},
+	{
+		"pkg": "dsh-mnemon-source-skills",
+		"ns": "mnemon",
 		"key": "versions.reason.original",
 		"value": "Original"
+	},
+	{
+		"pkg": "dsh-mnemon-source-skills",
+		"ns": "mnemon",
+		"key": "versions.reason.rename",
+		"value": "Renamed"
 	},
 	{
 		"pkg": "dsh-mnemon-source-skills",

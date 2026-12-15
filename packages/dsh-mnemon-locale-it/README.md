@@ -1,8 +1,8 @@
 # `@local/dsh-mnemon-locale-it`
 
 Traduzione italiana del plugin [dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon):
-1953 stringhe nel namespace `mnemon`, allineate a dsh-mnemon 0.5.54
-(1953 chiavi) e installabili accanto al plugin originale.
+1997 stringhe nel namespace `mnemon`, allineate a dsh-mnemon 0.5.67
+(1997 chiavi) e installabili accanto al plugin originale.
 Autore: Massimo Soricetti &lt;massimo.soricetti@gmail.com&gt;.
 
 ## Cosa fa
@@ -31,7 +31,7 @@ guardia rende irrilevante l'ordine dei bundle.
 
 | Namespace | Tradotte | Totali |
 |---|---|---|
-| `mnemon` | 1953 | 1953 |
+| `mnemon` | 1997 | 1997 |
 
 Le chiavi non tradotte restano in inglese: la catena di fallback termina su `en`.
 

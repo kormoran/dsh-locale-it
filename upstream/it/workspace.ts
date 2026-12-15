@@ -2,7 +2,7 @@
  * Italian dictionary for the "workspace" namespace, owned by
  * @deepseek-ai/dsh-client-ui-workspace.
  *
- * 119 keys. The shipped dictionaries are typed against the Chinese
+ * 137 keys. The shipped dictionaries are typed against the Chinese
  * key set, so this module must stay complete for the namespace: TypeScript
  * checks every shipped language against it.
  */
@@ -115,7 +115,6 @@ export const it = {
 	"status.compact.approval": "Consenso",
 	"status.compact.planReview": "Revisione del piano",
 	"status.compact.answer": "Risposta",
-	"status.completed": "Completata",
 	"hover.created": "Creata {time}",
 	"hover.copied": "Copiato",
 	"date.ymd": "{y}-{m}-{d}",
@@ -126,4 +125,23 @@ export const it = {
 	"time.months": "{n}mes",
 	"time.years": "{n}a",
 	"time.ago": "{t} fa",
+	"shortcut.closeDialog": "Chiudi prima la finestra aperta",
+	"shortcut.closePanel": "Chiudi il pannello aperto per tornare alla sessione",
+	"shortcut.archivedReading": "Le sessioni archiviate non hanno promemoria di non letto",
+	"shortcut.toggleRead": "Commuta letto/non letto",
+	"shortcut.readingUnavailable": "Lo stato di lettura non è disponibile. Ricarica la pagina per riconnetterti.",
+	"picker.search": "Cerca workspace",
+	"picker.noResults": "Nessun workspace corrispondente",
+	"menu.archiveAllSessions": "Archivia tutte le sessioni",
+	"toast.workspaceSessionsArchived.one": "Archiviata {n} sessione",
+	"toast.workspaceSessionsArchived.other": "Archiviate {n} sessioni",
+	"toast.workspaceSessionsArchivedFilter": ". Puoi ",
+	"toast.workspaceSessionsActive.one": "{n} sessione è ancora in esecuzione. Fermala e riprova.",
+	"toast.workspaceSessionsActive.other": "{n} sessioni sono ancora in esecuzione. Fermale e riprova.",
+	"toast.workspaceSessionsArchiveFailed": "Archiviazione non riuscita. Riprova più tardi.",
+	"status.unread": "Non letto",
+	"status.failed": "Esecuzione non riuscita",
+	"menu.markRead": "Segna come letto",
+	"menu.markUnread": "Segna come non letto",
+	"toast.readingFailed": "Impossibile confermare lo stato di lettura. Riprova.",
 } as const

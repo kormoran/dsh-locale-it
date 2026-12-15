@@ -2,7 +2,7 @@
  * Italian dictionary for the "sidebarTerminal" namespace, owned by
  * @deepseek-ai/dsh-client-ui-sidebar-terminal.
  *
- * 28 keys. The shipped dictionaries are typed against the Chinese
+ * 39 keys. The shipped dictionaries are typed against the Chinese
  * key set, so this module must stay complete for the namespace: TypeScript
  * checks every shipped language against it.
  */
@@ -35,4 +35,15 @@ export const it = {
 	"attachmentEnded": "La connessione al terminale è terminata. Riconnetti per continuare.",
 	"invalidOutput": "Non è stato possibile ricevere la schermata del terminale. Riconnetti per recuperarla.",
 	"terminalLimit": "È stato raggiunto il limite di terminali. Chiudi i terminali inutilizzati e riprova. Anche i terminali terminati contano ai fini del limite.",
+	"badge.agent": "Agente",
+	"badge.agentHint": "Aperto dall'agente. Digitando qui ne prendi il controllo; l'agente può solo leggerlo finché non glielo restituisci.",
+	"badge.sandbox": "Sandbox",
+	"badge.readOnlyHint": "I comandi vengono eseguiti nella sandbox di sola lettura dell'agente, inclusi quelli che digiti qui.",
+	"badge.workspaceWriteHint": "I comandi vengono eseguiti nella sandbox del workspace dell'agente, inclusi quelli che digiti qui.",
+	"handBack.action": "Restituisci all'agente",
+	"handBack.hint": "L'agente può di nuovo digitare in questo terminale; digitando qui ne riprendi il controllo.",
+	"handBack.confirmTitle": "Restituire questo terminale all'agente?",
+	"handBack.confirmBody": "Un programma potrebbe essere in esecuzione in questo terminale. Dopo la restituzione, l'input dell'agente va direttamente a quel programma.",
+	"handBack.cancel": "Annulla",
+	"handBack.close": "Chiudi",
 } as const

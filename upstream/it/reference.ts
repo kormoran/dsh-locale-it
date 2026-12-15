@@ -2,7 +2,7 @@
  * Italian dictionary for the "reference" namespace, owned by
  * @deepseek-ai/dsh-client-ui-reference.
  *
- * 15 keys. The shipped dictionaries are typed against the Chinese
+ * 19 keys. The shipped dictionaries are typed against the Chinese
  * key set, so this module must stay complete for the namespace: TypeScript
  * checks every shipped language against it.
  */
@@ -22,4 +22,8 @@ export const it = {
 	"time.days": "{n}g",
 	"time.months": "{n}mes",
 	"time.years": "{n}a",
+	"menu.addToChat": "Aggiungi alla chat",
+	"menu.addToChatFailed": "Impossibile aggiungere il file. Torna alla chat e riprova.",
+	"drop.reference": "Fai riferimento a questa sessione",
+	"drop.referenceFailed": "Impossibile fare riferimento a questa sessione. Riprova.",
 } as const

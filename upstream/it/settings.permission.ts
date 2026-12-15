@@ -7,7 +7,7 @@
  * checks every shipped language against it.
  */
 export const it = {
-	"title": "Permessi",
+	"title": "Permesso predefinito della sessione",
 	"description": "Scegli la modalità di permessi predefinita per le nuove sessioni",
 	"loading": "Caricamento",
 	"unavailable": "Non disponibile",

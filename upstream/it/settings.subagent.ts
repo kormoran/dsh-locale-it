@@ -2,7 +2,7 @@
  * Italian dictionary for the "settings.subagent" namespace, owned by
  * @deepseek-ai/dsh-client-ui-settings-subagent.
  *
- * 35 keys. The shipped dictionaries are typed against the Chinese
+ * 38 keys. The shipped dictionaries are typed against the Chinese
  * key set, so this module must stay complete for the namespace: TypeScript
  * checks every shipped language against it.
  */
@@ -30,7 +30,7 @@ export const it = {
 	"subagentCapacityInvalid": "Inserisci un numero intero pari o superiore a 1.",
 	"subagentModelSelectionTitle": "Selezione del modello",
 	"subagentModelSelectionToggle": "Consenti agli agenti di scegliere i modelli per i subagenti",
-	"subagentModelSelectionChoose": "Se attivo, gli agenti possono scegliere provider, modello e livello di ragionamento per ogni subagente tra i modelli autorizzati qui sotto. Vale solo per le nuove sessioni.",
+	"subagentModelSelectionChoose": "Se attivo, gli agenti possono scegliere provider, modello e livello di ragionamento per ogni subagente tra i modelli autorizzati qui sotto. Le modifiche si applicano subito a ogni sessione.",
 	"subagentModelSelectionAllowed": "Modelli che gli agenti possono scegliere",
 	"subagentModelSelectionLoading": "Caricamento dei modelli…",
 	"subagentModelSelectionLoadFailed": "Impossibile caricare i modelli.",
@@ -42,4 +42,7 @@ export const it = {
 	"subagentModelSelectionRequired": "Seleziona almeno un modello prima di salvare.",
 	"subagentModelSelectionConflict": "Le impostazioni sono cambiate altrove. Scarta la bozza e riprova.",
 	"subagentModelSelectionOff": "I subagenti usano i valori predefiniti configurati o ereditano il modello dell'agente padre. Le scelte di modello salvate vengono conservate.",
+	"subagentDefaultModel": "Modello predefinito dei subagenti",
+	"subagentDefaultModelInherit": "Come l'agente padre",
+	"subagentDefaultModelHint": "Usato quando un agente avvia un subagente senza scegliere un modello. Un tool di delega con un modello configurato mantiene quel modello.",
 } as const

@@ -2,7 +2,7 @@
  * Italian dictionary for the "approval" namespace, owned by
  * @deepseek-ai/dsh-client-ui-approval.
  *
- * 7 keys. The shipped dictionaries are typed against the Chinese
+ * 8 keys. The shipped dictionaries are typed against the Chinese
  * key set, so this module must stay complete for the namespace: TypeScript
  * checks every shipped language against it.
  */
@@ -13,5 +13,6 @@ export const it = {
 	"reject": "Rifiuta",
 	"allow": "Autorizza",
 	"allowOnce": "Autorizza una volta",
-	"allowAlways": "Autorizza sempre",
+	"rememberChoice": "Ricorda la mia scelta",
+	"rememberChoiceForApp": "Ricorda la mia scelta per questa app",
 } as const

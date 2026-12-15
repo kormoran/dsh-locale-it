@@ -2,7 +2,7 @@
  * Italian dictionary for the "pluginMarket" namespace, owned by
  * @deepseek-ai/dsh-client-ui-plugin-market.
  *
- * 87 keys. The shipped dictionaries are typed against the Chinese
+ * 95 keys. The shipped dictionaries are typed against the Chinese
  * key set, so this module must stay complete for the namespace: TypeScript
  * checks every shipped language against it.
  */
@@ -20,9 +20,9 @@ export const it = {
 	"manageSources": "Gestisci le fonti degli indici…",
 	"marketMenu": "Cambia indice dei plugin, attualmente {market}",
 	"sourcesTitle": "Fonti degli indici",
-	"sourcesDescription": "Un indice dei plugin è pubblicato come URL di un file di indice. Scopri sfoglia gli indici elencati qui.",
+	"sourcesDescription": "Aggiungi un indice dei plugin da un indirizzo JSON o da un repository Git.",
 	"sourcesLabel": "Fonti di indice aggiunte",
-	"sourceUrl": "URL dell'indice",
+	"sourceUrl": "Indirizzo di origine",
 	"sourcePlaceholder": "https://example.com/index.json",
 	"addSource": "Aggiungi",
 	"removeSource": "Rimuovi",
@@ -94,4 +94,12 @@ export const it = {
 	"detailInvalid": "Il plugin dichiara un file di dettagli non valido.",
 	"detailFailed": "Impossibile leggere i dettagli.",
 	"footnotes": "Note a piè di pagina",
+	"sourcePath": "Percorso del file indice",
+	"sourceRef": "Ref Git",
+	"sourceDefaultRef": "Ramo predefinito",
+	"sourceInvalidGit": "Usa un indirizzo di repository HTTPS o SSH e un percorso indice e un ref Git validi.",
+	"sourceRepositoryPlaceholder": "https://github.com/owner/repository",
+	"sourcePathPlaceholder": "index.json",
+	"update": "Aggiorna",
+	"updateTitle": "Aggiorna {name} a {version}",
 } as const

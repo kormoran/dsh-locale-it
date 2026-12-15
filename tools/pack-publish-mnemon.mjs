@@ -41,7 +41,7 @@ Il registro locale di DSH è indicizzato per coppia (namespace, lingua). dsh-mne
 registra \`mnemon\` in \`en\` e \`zh\`; questo pacchetto aggiunge \`mnemon\` in \`it\` e
 definisce la lingua \`it\` solo se nessun altro pack l'ha già fatto. La
 registrazione è idempotente, quindi il pacchetto convive sia con dsh-mnemon
-originale sia con il pack completo \`dsh-locale-it\` (che dalla 1.0.2 non include
+originale sia con il pack completo \`dsh-locale-it\` (che dalla 1.1.0 non include
 più Mnemon). Le chiavi che una versione futura di dsh-mnemon aggiungesse restano
 in inglese invece di rompere l'interfaccia: la catena di fallback termina su \`en\`.
 
@@ -55,8 +55,8 @@ inglese finché non viene rigenerato il dizionario.
 
 Nessun conflitto: \`dsh-locale-it\` registra solo la UI core. Se hai entrambi e vedi
 Mnemon in inglese, controlla che la lingua attiva sia Italiano e che i due bundle
-siano entrambi attivi. Con \`dsh-locale-it\` < 1.0.2 conviene tenere il pack core
-prima del compagno nell'elenco dei bundle; dalla 1.0.2 la guardia rende
+siano entrambi attivi. Con \`dsh-locale-it\` < 1.1.0 conviene tenere il pack core
+prima del compagno nell'elenco dei bundle; dalla 1.1.0 la guardia rende
 l'ordine irrilevante.
 
 ## Licenza

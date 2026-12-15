@@ -175,5 +175,6 @@
 	"steps.all": "Mostra tutti i {total} passi",
 	"steps.filter": "Solo {tool}",
 	"steps.clear": "Cancella il filtro",
-	"steps.matched": "{count} passi hanno usato {tool}"
+	"steps.matched": "{count} passi hanno usato {tool}",
+	"options.toggle": "Opzioni di visualizzazione"
 }

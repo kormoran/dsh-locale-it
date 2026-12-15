@@ -91,6 +91,66 @@ function parseLiteral(body, text, label) {
   }
 }
 
+/** Evaluate an isolated object literal (already including its braces). */
+function evaluateLiteral(literal, label) {
+  try {
+    const value = Function(`"use strict"; return (${literal});`)()
+    if (value === null || typeof value !== 'object' || Array.isArray(value)) throw new Error('not an object')
+    return value
+  } catch (error) {
+    throw new Error(`${label}: cannot parse dictionary (${error.message})`)
+  }
+}
+
+/**
+ * Minified layout (0.5.60+): the main bundle registers a language map such as
+ * `Bt={en:zt,zh:Rt,...}` where the English variable may alias another object
+ * (`zt=Mt`), while the page packages inline `en:{ ... }` dictionaries. The
+ * legacy markers (`const coreEn`, `var locales_default`, `const en`) are gone.
+ * @param text - bundle source.
+ * @param pkg - package name for diagnostics.
+ * @returns the English dictionary, or undefined when this layout is absent.
+ */
+function minifiedEnglishDictionary(text, pkg) {
+  const maps = [...text.matchAll(/\{[^{}]*\ben\s*:\s*([A-Za-z_$][\w$]*)[^{}]*\}/g)]
+  for (const match of maps) {
+    if (!/\bzh\s*:/.test(match[0])) continue
+    let name = match[1]
+    const escape = (value) => value.replace(/\$/g, '\\$')
+    for (let hop = 0; hop < 6; hop += 1) {
+      const alias = new RegExp(`(?:^|[;,}\\s])${escape(name)}\\s*=\\s*([A-Za-z_$][\\w$]*)\\s*(?:[;,}])`).exec(text)
+      if (!alias) break
+      name = alias[1]
+    }
+    const def = new RegExp(`(?:^|[;,}\\s])${escape(name)}\\s*=\\s*\\{`).exec(text)
+    if (!def) continue
+    const open = text.indexOf('{', def.index)
+    const body = objectLiteral(text.slice(open), '{')
+    if (body === undefined) continue
+    let value
+    try {
+      value = evaluateLiteral(body, pkg)
+    } catch {
+      continue
+    }
+    if (value !== null && typeof value === 'object' && Object.keys(value).length > 50) return value
+  }
+
+  // Page packages inline the bilingual map: `{ ..., en:{ ... }, zh:{ ... } }`.
+  const inline = [...text.matchAll(/[{,]\s*en\s*:\s*\{/g)]
+  let best
+  for (const match of inline) {
+    const open = match.index + match[0].lastIndexOf('{')
+    const body = objectLiteral(text.slice(open), '{')
+    if (body === undefined) continue
+    try {
+      const value = evaluateLiteral(body, pkg)
+      if (Object.keys(value).length > Object.keys(best ?? {}).length) best = value
+    } catch {}
+  }
+  return best
+}
+
 /**
  * Read the English dictionary of one package bundle, whatever layout it uses.
  * @param text - bundle source.
@@ -111,6 +171,8 @@ function englishDictionary(text, pkg) {
     const value = parseLiteral(objectLiteral(text, 'var locales_default = {'), text, pkg)
     return value.en
   }
+  const minified = minifiedEnglishDictionary(text, pkg)
+  if (minified !== undefined) return minified
   return undefined
 }
 

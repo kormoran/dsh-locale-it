@@ -2,7 +2,7 @@
  * Italian dictionary for the "settings" namespace, owned by
  * @deepseek-ai/dsh-client-ui-settings-general.
  *
- * 42 keys. The shipped dictionaries are typed against the Chinese
+ * 76 keys. The shipped dictionaries are typed against the Chinese
  * key set, so this module must stay complete for the namespace: TypeScript
  * checks every shipped language against it.
  */
@@ -49,4 +49,38 @@ export const it = {
 	"hostRelease.unknown": "Sconosciuto",
 	"hostRelease.reload": "Ricarica per caricare la nuova versione",
 	"hostRelease.later": "Non ora",
+	"desktop.channel.title": "Canale di aggiornamento",
+	"desktop.channel.description": "Stable è adatto all'uso quotidiano. Development offre accesso anticipato alle nuove funzionalità ma può essere instabile.",
+	"desktop.channel.stable": "Stable",
+	"desktop.channel.develop": "Development",
+	"desktop.channel.nightly": "Nightly",
+	"desktop.channel.unlock.title": "Passare agli aggiornamenti nightly?",
+	"desktop.channel.unlock.description": "Le build nightly contengono modifiche non ancora testate a fondo. Possono bloccarsi, comportarsi in modo imprevisto o rendere sessioni e dati locali incompatibili con altre versioni. Esegui un backup dei dati importanti prima di passare.",
+	"desktop.channel.unlock.confirm": "Passa a nightly",
+	"desktop.channel.unlock.cancel": "Annulla",
+	"desktop.channel.unavailable": "Configurazione non disponibile",
+	"desktop.channel.error": "Impossibile applicare le impostazioni di aggiornamento. Apri l'indicatore di aggiornamento del desktop per i dettagli.",
+	"desktop.channel.readError": "Impossibile leggere il canale di aggiornamento. Riavvia l'app.",
+	"desktop.update.configurationFailed": "Impossibile applicare le impostazioni di aggiornamento. Apri l'indicatore di aggiornamento del desktop per i dettagli.",
+	"desktop.channel.result.applied": "Canale di aggiornamento modificato",
+	"desktop.channel.result.configuration": "Errore nel file delle impostazioni; aggiornamenti sospesi",
+	"desktop.channel.details": "Vedi i dettagli",
+	"desktop.channel.result.save": "Impossibile salvare",
+	"desktop.channel.result.uncertain": "Errore di salvataggio delle impostazioni",
+	"desktop.channel.result.format": "Impossibile salvare: file delle impostazioni non valido",
+	"desktop.channel.result.permission": "Impossibile salvare: permesso negato",
+	"desktop.channel.result.apply": "Errore di salvataggio delle impostazioni",
+	"desktop.update.configuration.read": "Aggiornamenti sospesi: impossibile leggere il file delle impostazioni",
+	"desktop.update.configuration.format": "Aggiornamenti sospesi: file delle impostazioni non valido",
+	"desktop.update.configuration.channel": "Aggiornamenti sospesi: il canale deve essere stable, develop o nightly",
+	"desktop.update.configuration.cleanup": "Aggiornamenti sospesi: impossibile scartare l'aggiornamento precedente; riavvia l'app",
+	"desktop.update.downloadSpaceFailed": "Spazio su disco insufficiente per scaricare l'aggiornamento. Libera spazio, poi riprova.",
+	"desktop.update.downloadPermissionFailed": "Impossibile scrivere i file di aggiornamento. Controlla i permessi della cartella e riprova.",
+	"desktop.update.downloadBusyFailed": "Un file di aggiornamento è in uso. Chiudi il programma che lo usa, poi riprova.",
+	"general.group.general": "Preferenze",
+	"general.group.display": "Esperienza chat",
+	"general.group.interaction": "Interazione e scorciatoie",
+	"general.group.notifications": "Notifiche",
+	"general.group.data": "Gestione dati",
+	"general.group.updates": "Versione e aggiornamenti",
 } as const

@@ -1,0 +1,15 @@
+{
+	"browser.title": "Seleziona la cartella del workspace",
+	"browser.home": "Home",
+	"browser.newFolder": "Nuova cartella",
+	"browser.folderName": "Nome della cartella",
+	"browser.createIn": "Nuova cartella in «{name}»",
+	"browser.untitledFolder": "Cartella senza titolo",
+	"browser.create": "Crea",
+	"browser.cancel": "Annulla",
+	"browser.open": "Apri",
+	"browser.editPath": "Modifica percorso",
+	"browser.loading": "Caricamento…",
+	"browser.truncated": "Troppe cartelle da elencare; è mostrato solo l'inizio.",
+	"browser.showHidden": "Mostra i file nascosti"
+}

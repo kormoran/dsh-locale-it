@@ -2,7 +2,7 @@
  * Italian dictionary for the "feedback" namespace, owned by
  * @deepseek-ai/dsh-client-ui-message-feedback.
  *
- * 20 keys. The shipped dictionaries are typed against the Chinese
+ * 19 keys. The shipped dictionaries are typed against the Chinese
  * key set, so this module must stay complete for the namespace: TypeScript
  * checks every shipped language against it.
  */
@@ -24,7 +24,6 @@ export const it = {
 	"category.other": "Altro",
 	"toast.recorded": "Grazie per il feedback",
 	"error.conflict": "Questo feedback è cambiato altrove; viene mostrato lo stato più recente",
-	"error.load": "Impossibile caricare il feedback",
 	"error.generic": "Impossibile salvare il feedback",
 	"error.noteTooLarge": "La descrizione è troppo lunga; accorciala e invia di nuovo",
 } as const

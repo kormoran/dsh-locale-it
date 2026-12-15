@@ -6,5 +6,7 @@
 	"panels.label": "Pannelli globali",
 	"navigation.label": "Navigazione",
 	"panels.more": "Altro",
-	"version.copied": "Versione copiata"
+	"version.copied": "Versione copiata",
+	"panels.unpinTooltip": "Rimuovi dalla barra laterale sinistra",
+	"panels.unpin": "Rimuovi {name} dalla barra laterale"
 }

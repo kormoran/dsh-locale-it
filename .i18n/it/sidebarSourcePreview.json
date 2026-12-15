@@ -1,0 +1,23 @@
+{
+	"editor": "Codice",
+	"loading": "Rendering del documento…",
+	"copy": "Copia",
+	"copied": "Copiato",
+	"copyFailed": "Copia non riuscita. Riprova.",
+	"search": "Trova nel file",
+	"find": "Trova",
+	"next": "Successivo",
+	"previous": "Precedente",
+	"all": "Seleziona tutte le occorrenze",
+	"matchCase": "Maiuscole/minuscole",
+	"regexp": "Espressione regolare",
+	"wholeWord": "Parola intera",
+	"close": "Chiudi la ricerca",
+	"currentMatch": "Occorrenza corrente",
+	"onLine": "Alla riga",
+	"partial": "La ricerca include solo il contenuto caricato",
+	"highlightFailed": "Impossibile caricare l'evidenziazione della sintassi.",
+	"selectionLimited": "Selezionate solo le prime {count} occorrenze.",
+	"settings.title": "Abilita la nuova anteprima file",
+	"settings.error": "Impossibile salvare questa impostazione. Riprova."
+}

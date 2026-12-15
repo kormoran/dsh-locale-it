@@ -31,7 +31,7 @@ export const it = {
 	"row.ok": "Consegnati",
 	"row.error": "Consegna non riuscita",
 	"row.stopped": "Interrotta",
-	"row.inspect": "Ispeziona la chiamata",
+	"row.inspect": "Ispeziona",
 	"changes.title": "Modificati {count} file",
 	"changes.singleTitle": "Modificato {name}",
 	"changes.added": "+{count}",

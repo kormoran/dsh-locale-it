@@ -2,7 +2,7 @@
  * Italian dictionary for the "chat" namespace, owned by
  * @deepseek-ai/dsh-client-ui-chat.
  *
- * 195 keys. The shipped dictionaries are typed against the Chinese
+ * 222 keys. The shipped dictionaries are typed against the Chinese
  * key set, so this module must stay complete for the namespace: TypeScript
  * checks every shipped language against it.
  */
@@ -146,8 +146,6 @@ export const it = {
 	"message.compaction": "Contesto compattato",
 	"message.compaction.running": "Compattazione del contesto…",
 	"message.compaction.completed": "Compattati {items} elementi della cronologia (~{tokens} token)",
-	"message.compaction.expand": "Vedi il riepilogo della compattazione",
-	"message.compaction.unavailable": "Riepilogo della compattazione non disponibile",
 	"message.compaction.commandTitle": "compact",
 	"message.think": "Ragionamento",
 	"message.unknownSurface": "Evento di superficie sconosciuto: {type}",
@@ -202,4 +200,33 @@ export const it = {
 	"json.truncated": "… troncato, {total} caratteri in totale",
 	"clock.md": "{m}/{d}",
 	"clock.ymd": "{y}-{m}-{d}",
+	"message.stepProcess.thinkingNext": "{title}, riflessione sul passo successivo",
+	"message.stepProcess.done.context": "Contesto iniettato",
+	"message.trigger.subagent.completed": "Esecuzione del subagente completata",
+	"message.trigger.subagent.aborted": "Esecuzione del subagente interrotta",
+	"message.trigger.subagent.error": "Esecuzione del subagente non riuscita",
+	"message.trigger.subagent.maxTokens": "Il subagente ha raggiunto il limite di token",
+	"message.trigger.subagent.refusal": "Il subagente ha rifiutato l'attività",
+	"message.trigger.subagent.unknown": "L'esecuzione del subagente è terminata in modo imprevisto",
+	"chat.loadingOlder": "Caricamento dei precedenti",
+	"chat.processingOlder": "Elaborazione",
+	"chat.retryOlder": "Riprova il caricamento",
+	"chat.historyStart": "Inizio della conversazione",
+	"message.systemSection.added": "Aggiunto {name}",
+	"message.systemSection.updated": "Aggiornato {name}",
+	"message.systemSection.cleared": "Cancellato {name}",
+	"message.systemSection.reordered": "Riordinato {name}",
+	"message.systemSection.removed": "Rimosso {name}",
+	"message.systemSection.unchanged": "Invariato {name}",
+	"message.systemPromptReset": "Sostituisce tutte le istruzioni precedenti",
+	"message.systemPromptSections": "{count} sezioni",
+	"message.inheritedHistory": "Cronologia ereditata sopra",
+	"message.compaction.open": "Vedi il riepilogo della compattazione nella barra laterale",
+	"message.compaction.notFound": "Riepilogo non disponibile: il servizio di anteprima non è disponibile oppure il record del riepilogo manca, è vuoto o non valido.",
+	"message.compaction.readFailed": "Impossibile leggere il riepilogo",
+	"message.compaction.landed": "La cronologia precedente è stata condensata in un riepilogo",
+	"message.continuation.requested": "Richiesta di continuare la generazione",
+	"message.retry.title": "{label} ({retry}/{maximum})",
+	"message.retry.countdown": "{seconds}s",
+	"message.retry.inspect": "Ispeziona",
 } as const

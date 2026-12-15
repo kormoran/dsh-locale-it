@@ -1,10 +1,10 @@
 # dsh-locale-it — sorgente
 
 Language pack italiano per la Web UI di [DeepSeek Harness](https://deepseek.com/harness):
-3.426 stringhe della UI core in 69 namespace, più 1.953 stringhe del plugin Mnemon in un
-pacchetto compagno. Copertura completa.
+5.104 stringhe della UI core in 88 namespace, più 1.997 stringhe del plugin Mnemon in un
+pacchetto compagno. Copertura completa alla 0.3.0-rc.1 e a dsh-mnemon 0.5.67.
 
-Pacchetti pubblicati: [`dsh-locale-it`](https://www.npmjs.com/package/dsh-locale-it) ·
+Pacchetti: [`dsh-locale-it`](https://www.npmjs.com/package/dsh-locale-it) ·
 [`dsh-mnemon-locale-it`](https://www.npmjs.com/package/dsh-mnemon-locale-it).
 
 ## Due pacchetti, una pipeline
@@ -17,23 +17,23 @@ o insieme a `dsh-locale-it`.
 
 | Pacchetto | Contenuto | Namespace | Stringhe |
 |---|---|---|---|
-| `dsh-locale-it` | UI core | 69 | 3.426 |
-| `dsh-mnemon-locale-it` | plugin Mnemon | `mnemon` | 1.953 |
+| `dsh-locale-it` | UI core | 88 | 5.104 |
+| `dsh-mnemon-locale-it` | plugin Mnemon | `mnemon` | 1.997 |
 
 ## Come è fatto
 
 | Cartella | Contenuto |
 |---|---|
 | `.i18n/it/` | **i dizionari**, un file JSON per namespace — è qui che si traduce |
-| `.i18n/strings.json` | la baseline inglese della UI core: 3.426 stringhe con paese e chiave |
-| `.i18n/strings.plugins.json` | la baseline inglese di Mnemon (namespace `mnemon`): 1.953 stringhe, estratta da dsh-mnemon 0.5.54 |
+| `.i18n/strings.json` | la baseline inglese della UI core: 5.104 stringhe con paese e chiave |
+| `.i18n/strings.plugins.json` | la baseline inglese di Mnemon (namespace `mnemon`): 1.997 stringhe, estratta da dsh-mnemon 0.5.67 |
 | `tools/` | la pipeline: estrazione, build, controllo del drift, preparazione upstream |
 | `packages/dsh-locale-it/` | il pacchetto di sviluppo del pack core |
 | `packages/dsh-mnemon-locale-it/` | il pacchetto di sviluppo del compagno Mnemon |
-| `upstream/` | i 69 moduli TypeScript per una proposta al repository ufficiale (solo UI core), più i dati sui plurali |
+| `upstream/` | i moduli TypeScript per una proposta al repository ufficiale (solo UI core), più i dati sui plurali |
 | `dist/` | generato da `npm publish`, non versionato |
 
-Nessuna delle 5.379 traduzioni è scritta a mano dentro un bundle: i `lib/client.js` sono
+Nessuna delle 7.101 traduzioni è scritta a mano dentro un bundle: i `lib/client.js` sono
 artefatti, rigenerabili dai JSON.
 
 ## Comandi
@@ -50,15 +50,16 @@ node tools/pack-publish-mnemon.mjs     # prepara dist/dsh-mnemon-locale-it per n
 node tools/make-index.mjs              # rigenera plugin-index/index.json dai dati npm
 ```
 
-`extract-plugins` legge entrambi i layout del bundle di Mnemon: quello «split» della 0.5.54
-(`const coreEn` nel pacchetto principale più `locales_default` nei pacchetti pagina) e quello
-«merged» della 0.5.33 (`const en = { ...en$1, ... }`). Il file
+`extract-plugins` legge i tre layout del bundle di Mnemon: quello «split» della 0.5.54
+(`const coreEn` nel pacchetto principale più `locales_default` nei pacchetti pagina),
+quello «merged» della 0.5.33 (`const en = { ...en$1, ... }`) e quello minificato della
+0.5.67 (`{ en: … }` nel pacchetto principale più `en: { … }` inline nelle pagine). Il file
 `.i18n/mnemon-conflicts.json` registra versione e conflitti dell'ultima estrazione.
 
 `check-drift` esce con codice 1 quando c'è qualcosa da fare: chiavi nuove, chiavi sparite,
 testi inglesi cambiati, traduzioni mancanti. Controlla sia l'installazione DSH sia i
 dizionari dei plugin nel profilo `web`; se Mnemon non è installato, il confronto del plugin
-viene saltato. Il profilo deve avere la stessa versione di Mnemon della baseline (0.5.54):
+viene saltato. Il profilo deve avere la stessa versione di Mnemon della baseline (0.5.67):
 per confrontare un'altra copia, passa `--plugins <node_modules>`.
 
 ## Come si traduce una chiave nuova

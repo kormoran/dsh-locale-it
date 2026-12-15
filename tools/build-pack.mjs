@@ -97,7 +97,7 @@ window.__ModuleLoader__.load({
 
 const pkg = {
   name: '@local/dsh-locale-it',
-  version: '0.5.0',
+  version: '0.6.0',
   description: `Language pack italiano per la Web UI di DSH (${total} stringhe, UI core)`,
   author: 'Massimo Soricetti <massimo.soricetti@gmail.com>',
   type: 'module',

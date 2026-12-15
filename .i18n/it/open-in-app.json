@@ -26,5 +26,6 @@
 	"app.finder": "Finder",
 	"app.explorer": "Esplora file",
 	"app.filemanager": "File",
-	"app.terminal": "Terminale"
+	"app.terminal": "Terminale",
+	"menu.openIn": "Apri in"
 }

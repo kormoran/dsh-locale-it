@@ -2,7 +2,7 @@
  * Italian dictionary for the "sidebarFiles" namespace, owned by
  * @deepseek-ai/dsh-client-ui-sidebar-files.
  *
- * 21 keys. The shipped dictionaries are typed against the Chinese
+ * 53 keys. The shipped dictionaries are typed against the Chinese
  * key set, so this module must stay complete for the namespace: TypeScript
  * checks every shipped language against it.
  */
@@ -28,4 +28,36 @@ export const it = {
 	"error.outsideWorkspace": "Quella cartella è fuori dal workspace, quindi la barra laterale non la leggerà.",
 	"error.notDirectory": "Non è una cartella.",
 	"error.unavailable": "Lettura non riuscita: {message}",
+	"emptyHidden": "Le voci nascoste non sono mostrate",
+	"search.placeholder": "Cerca file",
+	"search.settings": "Impostazioni ricerca",
+	"search.clear": "Cancella la ricerca",
+	"search.showHidden": "Mostra le voci nascoste",
+	"search.results": "Risultati: {count}",
+	"search.empty": "Nessuna corrispondenza",
+	"search.emptyHint.hidden": "Le voci nascoste non sono mostrate.",
+	"search.emptyHint.excluded": "I file e le cartelle esclusi non sono mostrati.",
+	"search.emptyHint.both": "Le voci nascoste e i file e le cartelle esclusi non sono mostrati.",
+	"search.emptyHint.ignored": "I file e le cartelle ignorati da file come .gitignore non sono mostrati.",
+	"search.emptyHint.hiddenIgnored": "Le voci nascoste e i file e le cartelle ignorati da file come .gitignore non sono mostrati.",
+	"search.emptyHint.excludedIgnored": "I file e le cartelle esclusi, e quelli ignorati da file come .gitignore, non sono mostrati.",
+	"search.emptyHint.all": "Le voci nascoste, i file e le cartelle esclusi e quelli ignorati da file come .gitignore non sono mostrati.",
+	"search.emptyHint.label": "Perché non ci sono corrispondenze",
+	"search.truncated": "Sono mostrati solo i primi {count} risultati. Restringi la ricerca per vedere gli altri.",
+	"search.incomplete": "La ricerca ha superato il limite di file, o alcune cartelle non sono state lette, quindi i risultati potrebbero essere incompleti.",
+	"search.failed": "Ricerca non riuscita: {message}",
+	"search.retry": "Riprova",
+	"settings.title": "File e cartelle esclusi",
+	"settings.description": "Influisce solo sui risultati della ricerca, non sull'albero dei file.",
+	"settings.respectGitignore": "Rispetta i file di ignore (.gitignore, ecc.)",
+	"settings.add": "Aggiungi file o cartella",
+	"settings.close": "Chiudi",
+	"settings.restore": "Ripristina l'elenco predefinito",
+	"settings.remove": "Rimuovi {path}",
+	"settings.toggle": "Escludi {path}",
+	"settings.invalid.empty": "Inserisci un nome o un percorso relativo.",
+	"settings.invalid.nul": "Il percorso non può contenere un carattere NUL.",
+	"settings.invalid.absolute": "Usa un percorso relativo al workspace.",
+	"settings.invalid.parent": "Il percorso non può contenere segmenti . o ..",
+	"settings.invalid.glob": "Il percorso non può contenere caratteri jolly * ? [ ] { } !.",
 } as const

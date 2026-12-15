@@ -2,7 +2,7 @@
  * Italian dictionary for the "stats" namespace, owned by
  * @deepseek-ai/dsh-experimental-client-ui-stats.
  *
- * 177 keys. The shipped dictionaries are typed against the Chinese
+ * 178 keys. The shipped dictionaries are typed against the Chinese
  * key set, so this module must stay complete for the namespace: TypeScript
  * checks every shipped language against it.
  */
@@ -184,4 +184,5 @@ export const it = {
 	"steps.filter": "Solo {tool}",
 	"steps.clear": "Cancella il filtro",
 	"steps.matched": "{count} passi hanno usato {tool}",
+	"options.toggle": "Opzioni di visualizzazione",
 } as const

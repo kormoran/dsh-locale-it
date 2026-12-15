@@ -2,7 +2,7 @@
  * Italian dictionary for the "settings.agentPreset" namespace, owned by
  * @deepseek-ai/dsh-client-ui-agent-preset.
  *
- * 28 keys. The shipped dictionaries are typed against the Chinese
+ * 34 keys. The shipped dictionaries are typed against the Chinese
  * key set, so this module must stay complete for the namespace: TypeScript
  * checks every shipped language against it.
  */
@@ -35,4 +35,10 @@ export const it = {
 	"createPluginChecking": "Verifica della disponibilità della modalità Creator",
 	"createPluginUnavailable": "Temporaneamente non disponibile. Riapri questo menu per riprovare",
 	"createPluginMissing": "La modalità Creator non è inclusa in questa configurazione",
+	"composerSeatHint": "Scegli il preset agente con cui continua questa attività",
+	"composerSeatLabel": "Preset agente: {name}",
+	"composerNoticeTitle": "Puoi cambiare modalità prima di iniziare la conversazione",
+	"composerNoticeBody": "La modalità imposta i tool dell'agente e il suo modo di lavorare. Usa la modalità Standard per svolgere attività, o la modalità Chat per conversare e cercare quotidianamente.",
+	"presetChatName": "Modalità Chat",
+	"presetChatDescription": "Una conversazione vicina a DeepSeek Chat sul web. Cerca sul web e legge i link secondo necessità, e non legge o modifica file né esegue comandi.",
 } as const

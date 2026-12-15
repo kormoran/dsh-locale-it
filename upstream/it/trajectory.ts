@@ -2,7 +2,7 @@
  * Italian dictionary for the "trajectory" namespace, owned by
  * @deepseek-ai/dsh-client-ui-trajectory.
  *
- * 199 keys. The shipped dictionaries are typed against the Chinese
+ * 209 keys. The shipped dictionaries are typed against the Chinese
  * key set, so this module must stay complete for the namespace: TypeScript
  * checks every shipped language against it.
  */
@@ -100,7 +100,6 @@ export const it = {
 	"tab.result": "Risultato",
 	"tab.schema": "Schema",
 	"tab.timing": "Tempi",
-	"tab.diff": "Diff",
 	"tab.systemPrompt": "Prompt di sistema",
 	"tab.tools": "Tool",
 	"tab.options": "Opzioni",
@@ -131,8 +130,6 @@ export const it = {
 	"code.running": "In esecuzione…",
 	"record.systemPromptMissing": "Nessun prompt di sistema in questa richiesta",
 	"record.toolsMissing": "Nessun tool in questa richiesta",
-	"record.systemPrompt": "Prompt di sistema",
-	"record.tools": "Tool",
 	"block.openSummary": "Apri il riepilogo della chiamata al tool del blocco #{index}",
 	"block.openSummaryTitle": "Apri il riepilogo della chiamata al tool",
 	"block.label": "Blocco #{index} {type}",
@@ -206,4 +203,17 @@ export const it = {
 	"layout.toolsRemovedCount": "{count} rimossi",
 	"layout.systemPromptAndToolsUpdated": "Prompt di sistema e tool aggiornati",
 	"layout.compactionInterrupted": "La compattazione è stata interrotta prima di completarsi.",
+	"tab.update": "Aggiorna",
+	"record.systemSection.added": "Aggiunto",
+	"record.systemSection.updated": "Aggiornato",
+	"record.systemSection.cleared": "Cancellato",
+	"record.systemSection.reordered": "Riordinato",
+	"record.systemSection.removed": "Rimosso",
+	"record.systemSection.unchanged": "Invariato",
+	"record.systemUpdateReset": "Sostituisce tutte le istruzioni precedenti",
+	"record.systemUpdates": "Aggiornamenti del messaggio di sistema",
+	"record.toolsAdded": "Tool aggiunti",
+	"record.toolsRemoved": "Tool rimossi",
+	"record.toolOrderChanged": "È cambiato solo l'ordine dei tool.",
+	"record.effectivePromptNote": "Istruzioni in vigore in questo punto, combinate in un unico prompt. Il modello le riceve come messaggio di sistema iniziale seguito da aggiornamenti incrementali.",
 } as const

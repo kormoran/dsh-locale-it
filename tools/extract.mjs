@@ -62,7 +62,24 @@ function splitArgs(body) {
 
 function unquote(raw) {
   const q = raw[0]
-  if (q === '`') return null
+  if (q === '`') {
+    if (raw.length < 2 || raw[raw.length - 1] !== '`') return null
+    const body = raw.slice(1, -1)
+    // Interpolated templates cannot be resolved statically; the compiled
+    // dictionaries use plain templates only.
+    if (body.includes('${')) return null
+    return body.replace(/\\([\s\S])/g, (_, esc) => {
+      switch (esc) {
+        case 'n': return '\n'
+        case 'r': return '\r'
+        case 't': return '\t'
+        case '`': return '`'
+        case '$': return '$'
+        case '\\': return '\\'
+        default: return esc
+      }
+    })
+  }
   if (q === '"') { try { return JSON.parse(raw) } catch { return null } }
   return raw.slice(1, -1).replace(/\\'/g, "'").replace(/\\\\/g, '\\')
 }
@@ -71,8 +88,8 @@ const escapeName = (name) => name.replace(/\$/g, '\\$')
 
 function resolveString(text, expr) {
   const t = expr.trim()
-  if (t.startsWith('"') || t.startsWith("'")) return unquote(t)
-  const re = new RegExp(`(?:const|var|let)\\s+${escapeName(t)}\\s*=\\s*("(?:[^"\\\\]|\\\\.)*"|'(?:[^'\\\\]|\\\\.)*')`)
+  if (t.startsWith('"') || t.startsWith("'") || t.startsWith('`')) return unquote(t)
+  const re = new RegExp(`(?:const|var|let)\\s+${escapeName(t)}\\s*=\\s*("(?:[^"\\\\]|\\\\.)*"|'(?:[^'\\\\]|\\\\.)*'|\`(?:[^\`\\\\]|\\\\.)*\`)`)
   const hit = re.exec(text)
   return hit ? unquote(hit[1]) : null
 }
@@ -85,11 +102,40 @@ function dictBody(text, name) {
   return scanBalanced(text, start, '{', '}')?.body ?? null
 }
 
+/**
+ * Resolve the locale map of a register call to the English entries.
+ *
+ * The map is either an object literal or an identifier bound to one:
+ * `register(NS, { zh, en })`, `register(NS, dictionaries)`, and inline
+ * `{ en: { ... } }` maps all occur in the compiled bundles.
+ * @param text - bundle source.
+ * @param spec - the second argument of the register call.
+ * @returns the English dictionary body, without its outer braces.
+ */
+function englishEntries(text, spec) {
+  const t = spec.trim()
+  const map = t.startsWith('{') ? t.slice(1, -1) : dictBody(text, t)
+  if (map === null) return null
+  let entries = null
+  for (const pair of splitArgs(map)) {
+    const idx = pair.indexOf(':')
+    const locale = idx < 0 ? pair.trim() : pair.slice(0, idx).trim()
+    if (!LOCALES.has(locale)) continue
+    const expr = idx < 0 ? pair.trim() : pair.slice(idx + 1).trim()
+    if (expr.startsWith('{')) {
+      entries = expr.slice(1, -1)
+      continue
+    }
+    const body = dictBody(text, expr)
+    if (body !== null) entries = body
+  }
+  return entries
+}
+
 function valueOf(expr, text) {
   const t = expr.trim()
-  if (t.startsWith('"')) { try { return JSON.parse(t) } catch { return null } }
-  if (t.startsWith("'")) return unquote(t)
-  const re = new RegExp(`(?:const|var|let)\\s+${escapeName(t)}\\s*=\\s*("(?:[^"\\\\]|\\\\.)*"|'(?:[^'\\\\]|\\\\.)*')`)
+  if (t.startsWith('"') || t.startsWith("'") || t.startsWith('`')) return unquote(t)
+  const re = new RegExp(`(?:const|var|let)\\s+${escapeName(t)}\\s*=\\s*("(?:[^"\\\\]|\\\\.)*"|'(?:[^'\\\\]|\\\\.)*'|\`(?:[^\`\\\\]|\\\\.)*\`)`)
   const hit = re.exec(text)
   return hit ? unquote(hit[1]) : null
 }
@@ -108,17 +154,11 @@ export async function extractDictionaries(installRoot) {
 
       const dict = args[1]?.trim() ?? ''
       let entries = null
-      if (dict.startsWith('{')) {
-        for (const pair of splitArgs(dict.slice(1, -1))) {
-          const idx = pair.indexOf(':')
-          const locale = idx < 0 ? pair.trim() : pair.slice(0, idx).trim()
-          const expr = idx < 0 ? pair.trim() : pair.slice(idx + 1).trim()
-          if (!LOCALES.has(locale)) continue
-          entries = dictBody(text, expr)
-        }
-      } else if (dict.startsWith('"') || dict.startsWith("'")) {
+      if (dict.startsWith('"') || dict.startsWith("'") || dict.startsWith('`')) {
         const locale = unquote(dict)
         if (LOCALES.has(locale) && args[2]?.trim().startsWith('{')) entries = args[2].trim().slice(1, -1)
+      } else {
+        entries = englishEntries(text, dict)
       }
       if (!entries) continue
 

@@ -2,7 +2,7 @@
  * Italian dictionary for the "voice-input" namespace, owned by
  * @deepseek-ai/dsh-experimental-client-ui-voice-input.
  *
- * 114 keys. The shipped dictionaries are typed against the Chinese
+ * 142 keys. The shipped dictionaries are typed against the Chinese
  * key set, so this module must stay complete for the namespace: TypeScript
  * checks every shipped language against it.
  */
@@ -121,4 +121,32 @@ export const it = {
 	"unavailable": "Questo browser non può registrare audio. Usa un browser con supporto per il microfono.",
 	"permission": "L'accesso al microfono è disattivato. Consentilo nelle impostazioni del browser e del sistema.",
 	"tooLarge": "La registrazione supera il limite del servizio. Prova una registrazione più breve.",
+	"dictateCloud": "Dettatura · riconoscimento cloud",
+	"transcribingCloud": "Riconoscimento nel cloud…",
+	"providerAuto": "Automatico (consigliato)",
+	"providerCloud": "Riconoscimento cloud {name}",
+	"providerLocal": "Riconoscimento locale {name}",
+	"selection.current": "In uso: {name}",
+	"selection.autoHelp": "Automatico usa il riconoscimento cloud quando hai effettuato l'accesso a DeepSeek o hai configurato una chiave API, e il riconoscimento locale negli altri casi.",
+	"languageFallback.host-local": "Il riconoscimento locale non supporta {language}; la lingua verrà rilevata automaticamente.",
+	"languageFallback.cloud": "Il riconoscimento cloud rileva automaticamente la lingua.",
+	"unavailable.sign-in-required": "Accedi a DeepSeek o configura una chiave API per usarlo. Non serve scaricare alcun modello.",
+	"signIn": "Accedi a DeepSeek",
+	"useLocal": "Usa il riconoscimento locale",
+	"signInPrompt.title": "Il riconoscimento cloud richiede un account DeepSeek o una chiave API",
+	"signInPrompt.body": "È selezionato il riconoscimento cloud di DeepSeek. Accedi a DeepSeek o configura una chiave API nelle impostazioni dei modelli per usarlo senza scaricare modelli.",
+	"choicePrompt.title": "Prepara il riconoscimento vocale",
+	"choicePrompt.body": "Accedi a DeepSeek o configura una chiave API per usare il riconoscimento cloud senza scaricare modelli. Puoi anche scaricare un modello locale per tenere le registrazioni sulla macchina che esegue DSH.",
+	"choicePrompt.download": "Scarica il modello locale",
+	"failure.sign-in-required": "Il tuo accesso a DeepSeek è scaduto. Accedi di nuovo.",
+	"failure.rate-limited": "Troppe richieste. Riprova più tardi.",
+	"failure.quota-exceeded": "Il saldo DeepSeek non basta per il riconoscimento cloud. Usa il riconoscimento locale, oppure ricarica e riprova.",
+	"failure.service-unavailable": "Il riconoscimento cloud non è temporaneamente disponibile.",
+	"failure.invalid-audio": "Il formato della registrazione non è supportato o supera il limite di durata del servizio.",
+	"failure.timeout": "Riconoscimento scaduto. Riprova.",
+	"failure.service-error": "Riconoscimento non riuscito. Riprova.",
+	"failure.api-key-invalid": "La chiave API DeepSeek non è valida. Controllala nelle impostazioni dei modelli.",
+	"cloudBilling": "Il riconoscimento cloud viene addebitato sul tuo account DeepSeek o sulla chiave API.",
+	"cloudGuide": "Guida al riconoscimento vocale",
+	"cloudGuideUrl": "https://api-docs.deepseek.com/guides/asr",
 } as const
