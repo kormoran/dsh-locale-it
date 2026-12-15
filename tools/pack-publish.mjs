@@ -9,7 +9,7 @@ import { existsSync } from 'node:fs'
 import { readFile, writeFile, mkdir, readdir, rm } from 'node:fs/promises'
 
 const NAME = 'dsh-locale-it'
-const VERSION = '1.1.0'
+const VERSION = '1.1.1'
 const AUTHOR = 'Massimo Soricetti <massimo.soricetti@gmail.com>'
 
 const coreCorpus = JSON.parse(await readFile('.i18n/strings.json', 'utf8'))
