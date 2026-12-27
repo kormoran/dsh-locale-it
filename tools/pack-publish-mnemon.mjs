@@ -9,7 +9,7 @@ import { readFile, writeFile, rm } from 'node:fs/promises'
 import { loadMnemonDictionary, writeMnemonPack } from './lib/mnemon-pack.mjs'
 
 const NAME = 'dsh-mnemon-locale-it'
-const VERSION = '0.1.0'
+const VERSION = '0.2.0'
 const DIR = `dist/${NAME}`
 
 const { dictionary, total, baseline, missing, sourceVersion } = await loadMnemonDictionary()
