@@ -1,4 +1,4 @@
-# `@local/dsh-mnemon-locale-it`
+# `dsh-mnemon-locale-it`
 
 Traduzione italiana del plugin [dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon):
 2024 stringhe nel namespace `mnemon`, allineate a dsh-mnemon 1.0.8

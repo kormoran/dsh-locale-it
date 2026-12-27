@@ -12,6 +12,7 @@
 import { writeFile, mkdir, readFile } from 'node:fs/promises'
 import { pathToFileURL } from 'node:url'
 import { join } from 'node:path'
+import { CORE_PACKAGE, MNEMON_PACKAGE } from './lib/package-info.mjs'
 
 const REPO = 'https://github.com/kormoran/dsh-locale-it'
 
@@ -23,7 +24,7 @@ const it = (n) => n.toLocaleString('it-IT')
 
 const PACKAGES = [
   {
-    name: 'dsh-locale-it',
+    name: CORE_PACKAGE.name,
     title: { en: 'Italian', it: 'Italiano' },
     description: {
       en: `Complete Italian translation of the web UI: ${en(coreStrings.length)} strings across ${coreNamespaces} namespaces.`,
@@ -32,7 +33,7 @@ const PACKAGES = [
     keywords: ['italian', 'italiano', 'i18n', 'locale', 'translation'],
   },
   {
-    name: 'dsh-mnemon-locale-it',
+    name: MNEMON_PACKAGE.name,
     title: { en: 'Italian for Mnemon', it: 'Italiano per Mnemon' },
     description: {
       en: `Italian translation of the dsh-mnemon plugin: ${en(mnemonStrings.length)} strings, installable next to the original plugin.`,

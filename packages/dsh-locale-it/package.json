@@ -1,6 +1,6 @@
 {
-  "name": "@local/dsh-locale-it",
-  "version": "0.6.0",
+  "name": "dsh-locale-it",
+  "version": "1.2.0",
   "description": "Language pack italiano per la Web UI di DSH (5217 stringhe, UI core)",
   "author": "Massimo Soricetti <massimo.soricetti@gmail.com>",
   "type": "module",
@@ -27,5 +27,28 @@
     "lib/client.js",
     "cordis.patch.yml"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kormoran/dsh-locale-it.git",
+    "directory": "packages/dsh-locale-it"
+  },
+  "homepage": "https://github.com/kormoran/dsh-locale-it#readme",
+  "bugs": {
+    "url": "https://github.com/kormoran/dsh-locale-it/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "deepseek",
+    "i18n",
+    "locale",
+    "italian",
+    "italiano",
+    "translation"
+  ],
+  "engines": {
+    "node": ">=20"
+  }
 }

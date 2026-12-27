@@ -7,6 +7,10 @@
 //   node tools/build-pack.mjs
 import { existsSync } from 'node:fs'
 import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises'
+import { CORE_PACKAGE } from './lib/package-info.mjs'
+
+const NAME = CORE_PACKAGE.name
+const VERSION = CORE_PACKAGE.version
 
 const coreCorpus = JSON.parse(await readFile('.i18n/strings.json', 'utf8'))
 const pluginCorpus = existsSync('.i18n/strings.plugins.json')
@@ -58,7 +62,7 @@ await mkdir(`${dir}/lib`, { recursive: true })
 const client = `// Italian language pack for the DSH web UI.
 // Generated from .i18n/it/*.json; edit those files, not this bundle.
 window.__ModuleLoader__.load({
-	id: "@local/dsh-locale-it",
+	id: "${NAME}",
 	factory: (require) => {
 		var module = { exports: {} };
 		var exports = module.exports;
@@ -96,8 +100,8 @@ window.__ModuleLoader__.load({
 `
 
 const pkg = {
-  name: '@local/dsh-locale-it',
-  version: '0.6.0',
+  name: NAME,
+  version: VERSION,
   description: `Language pack italiano per la Web UI di DSH (${total} stringhe, UI core)`,
   author: 'Massimo Soricetti <massimo.soricetti@gmail.com>',
   type: 'module',
@@ -114,6 +118,15 @@ const pkg = {
   },
   files: ['lib/index.js', 'lib/client.js', 'cordis.patch.yml'],
   license: 'MIT',
+  repository: {
+    type: 'git',
+    url: 'git+https://github.com/kormoran/dsh-locale-it.git',
+    directory: 'packages/dsh-locale-it',
+  },
+  homepage: 'https://github.com/kormoran/dsh-locale-it#readme',
+  bugs: { url: 'https://github.com/kormoran/dsh-locale-it/issues' },
+  keywords: ['dsh', 'dsh-plugin', 'deepseek-harness', 'deepseek', 'i18n', 'locale', 'italian', 'italiano', 'translation'],
+  engines: { node: '>=20' },
 }
 
 const host = `/**
@@ -126,14 +139,14 @@ export function apply() {}
 const patch = `# Inserts the Italian language pack row.
 - insert:
     - id: locale-it
-      name: '@local/dsh-locale-it'
+      name: '${NAME}'
 `
 
 const table = Object.entries(dicts)
   .map(([ns, d]) => `| \`${ns}\` | ${Object.keys(d).length} | ${coverage.get(ns) ?? '?'} |`)
   .join('\n')
 
-const readme = `# \`@local/dsh-locale-it\`
+const readme = `# \`${NAME}\`
 
 Language pack italiano per la Web UI di DSH: ${total} stringhe in ${Object.keys(dicts).length} namespace
 della UI core. La traduzione del plugin Mnemon è nel pacchetto compagno

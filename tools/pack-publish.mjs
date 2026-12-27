@@ -3,13 +3,13 @@
 //
 //   node tools/pack-publish.mjs
 //
-// The workspace package keeps its @local name and its link inside the profile,
-// so publishing never disturbs the working installation.
+// The development package shares the public package identity, so plugin
+// catalogs can link the npm releases to the monorepo directories.
 import { existsSync } from 'node:fs'
 import { readFile, writeFile, mkdir, readdir, rm } from 'node:fs/promises'
+import { CORE_PACKAGE } from './lib/package-info.mjs'
 
-const NAME = 'dsh-locale-it'
-const VERSION = '1.2.0'
+const { name: NAME, version: VERSION } = CORE_PACKAGE
 const AUTHOR = 'Massimo Soricetti <massimo.soricetti@gmail.com>'
 
 const coreCorpus = JSON.parse(await readFile('.i18n/strings.json', 'utf8'))
@@ -98,7 +98,11 @@ const pkg = {
   },
   files: ['lib/index.js', 'lib/client.js', 'cordis.patch.yml'],
   keywords: ['dsh', 'dsh-plugin', 'deepseek-harness', 'deepseek', 'i18n', 'locale', 'italian', 'italiano', 'translation'],
-  repository: { type: 'git', url: 'git+https://github.com/kormoran/dsh-locale-it.git' },
+  repository: {
+    type: 'git',
+    url: 'git+https://github.com/kormoran/dsh-locale-it.git',
+    directory: 'packages/dsh-locale-it',
+  },
   homepage: 'https://github.com/kormoran/dsh-locale-it#readme',
   bugs: { url: 'https://github.com/kormoran/dsh-locale-it/issues' },
   publishConfig: { access: 'public' },

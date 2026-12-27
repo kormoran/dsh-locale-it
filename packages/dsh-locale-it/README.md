@@ -1,4 +1,4 @@
-# `@local/dsh-locale-it`
+# `dsh-locale-it`
 
 Language pack italiano per la Web UI di DSH: 5217 stringhe in 88 namespace
 della UI core. La traduzione del plugin Mnemon è nel pacchetto compagno

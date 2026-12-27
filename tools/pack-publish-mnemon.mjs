@@ -3,13 +3,13 @@
 //
 //   node tools/pack-publish-mnemon.mjs
 //
-// The development package keeps its @local name and its link inside the
-// profile, so publishing never disturbs the working installation.
+// The development package shares the public package identity, so plugin
+// catalogs can link the npm releases to the monorepo directory.
 import { readFile, writeFile, rm } from 'node:fs/promises'
 import { loadMnemonDictionary, writeMnemonPack } from './lib/mnemon-pack.mjs'
+import { MNEMON_PACKAGE } from './lib/package-info.mjs'
 
-const NAME = 'dsh-mnemon-locale-it'
-const VERSION = '0.2.0'
+const { name: NAME, version: VERSION } = MNEMON_PACKAGE
 const DIR = `dist/${NAME}`
 
 const { dictionary, total, baseline, missing, sourceVersion } = await loadMnemonDictionary()

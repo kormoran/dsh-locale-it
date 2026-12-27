@@ -1,4 +1,4 @@
 # Inserts the Italian language pack row.
 - insert:
     - id: locale-it
-      name: '@local/dsh-locale-it'
+      name: 'dsh-locale-it'

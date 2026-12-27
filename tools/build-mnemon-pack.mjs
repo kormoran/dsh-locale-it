@@ -7,9 +7,10 @@
 // the locale service allows one owner per (namespace, locale) pair, so the
 // add-on is that owner and the core pack stays core-only.
 import { loadMnemonDictionary, writeMnemonPack } from './lib/mnemon-pack.mjs'
+import { MNEMON_PACKAGE } from './lib/package-info.mjs'
 
-const NAME = '@local/dsh-mnemon-locale-it'
-const VERSION = '0.1.0'
+const NAME = MNEMON_PACKAGE.name
+const VERSION = MNEMON_PACKAGE.version
 
 const { dictionary, total, baseline, missing, sourceVersion } = await loadMnemonDictionary()
 

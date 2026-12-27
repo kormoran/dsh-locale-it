@@ -1,7 +1,7 @@
-// @local/dsh-mnemon-locale-it 0.1.0 — Italian language pack for the dsh-mnemon plugin.
+// dsh-mnemon-locale-it 0.2.0 — Italian language pack for the dsh-mnemon plugin.
 // Generated from .i18n/it/mnemon.json; edit that file, not this bundle.
 window.__ModuleLoader__.load({
-	id: "@local/dsh-mnemon-locale-it",
+	id: "dsh-mnemon-locale-it",
 	factory: (require) => {
 		var module = { exports: {} };
 		var exports = module.exports;

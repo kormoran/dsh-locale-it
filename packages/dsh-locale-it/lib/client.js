@@ -1,7 +1,7 @@
 // Italian language pack for the DSH web UI.
 // Generated from .i18n/it/*.json; edit those files, not this bundle.
 window.__ModuleLoader__.load({
-	id: "@local/dsh-locale-it",
+	id: "dsh-locale-it",
 	factory: (require) => {
 		var module = { exports: {} };
 		var exports = module.exports;
