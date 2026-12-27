@@ -2,7 +2,7 @@
  * Italian dictionary for the "question" namespace, owned by
  * @deepseek-ai/dsh-client-ui-user-questions.
  *
- * 31 keys. The shipped dictionaries are typed against the Chinese
+ * 32 keys. The shipped dictionaries are typed against the Chinese
  * key set, so this module must stay complete for the namespace: TypeScript
  * checks every shipped language against it.
  */
@@ -38,4 +38,5 @@ export const it = {
 	"plan.approve": "Approva",
 	"plan.decline": "Rifiuta",
 	"plan.discuss": "Chiedi modifiche",
+	"wait.rejectCountdown": "Rifiuto tra {seconds}s",
 } as const

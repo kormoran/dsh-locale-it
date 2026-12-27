@@ -2,7 +2,7 @@
  * Italian dictionary for the "cotTranslation" namespace, owned by
  * @deepseek-ai/dsh-experimental-client-ui-cot-translation.
  *
- * 32 keys. The shipped dictionaries are typed against the Chinese
+ * 33 keys. The shipped dictionaries are typed against the Chinese
  * key set, so this module must stay complete for the namespace: TypeScript
  * checks every shipped language against it.
  */
@@ -10,11 +10,8 @@ export const it = {
 	"provider": "Servizio di traduzione",
 	"google": "Google",
 	"bing": "Bing",
-	"deepseekAccount": "DeepSeek Flash — account (a pagamento)",
-	"deepseekOfficial": "DeepSeek Flash — API ufficiale (a pagamento)",
 	"providerUnavailableOption": "{provider} — non disponibile",
-	"providerUnavailable": "Questo provider non è disponibile. Configura il tuo account DeepSeek o il provider dell'API ufficiale, oppure scegli un servizio disponibile.",
-	"paidNotice": "Ogni frammento non in cache invia una richiesta DeepSeek Flash a pagamento separata tramite l'account o le credenziali API ufficiali selezionate. Riaprire il ragionamento riusa i risultati salvati; cambiare provider, lingua, testo di partenza o impostazioni della richiesta può inviare una nuova richiesta a pagamento.",
+	"providerUnavailable": "Il servizio del modello è disattivato. Scegli Bing o Google oppure abilita il servizio del modello.",
 	"anonymousNotice": "Bing e Google non richiedono un accesso per la traduzione né una chiave API. I loro endpoint anonimi possono rifiutare o limitare le richieste.",
 	"targetLanguage": "Lingua di destinazione",
 	"targetLanguageHint": "auto segue la lingua dell'interfaccia; funzionano anche codici di lingua come zh, en e ja.",
@@ -39,4 +36,8 @@ export const it = {
 	"wrap": "Vai a capo",
 	"unwrap": "Non andare a capo",
 	"footnotes": "Note a piè di pagina",
+	"selectedModel": "Modello selezionato",
+	"modelFailed": "Traduzione del modello non riuscita. Viene mostrato l'originale. Controlla le credenziali e il modello di traduzione in cordis.patch.yml.",
+	"modelNotice": "Ogni frammento non in cache viene inviato in una richiesta separata al modello di traduzione scelto in questa pagina. Il provider del modello può applicare un costo per queste richieste. Riaprendo il ragionamento si riutilizzano i risultati salvati quando testo, lingue, modello e impostazioni della richiesta coincidono.",
+	"modelHint": "Le impostazioni del modello di traduzione si applicano solo dopo aver scelto «{selectedModel}» come servizio di traduzione e salvato.",
 } as const

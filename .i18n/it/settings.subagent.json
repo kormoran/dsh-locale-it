@@ -25,7 +25,7 @@
 	"subagentModelSelectionChoose": "Se attivo, gli agenti possono scegliere provider, modello e livello di ragionamento per ogni subagente tra i modelli autorizzati qui sotto. Le modifiche si applicano subito a ogni sessione.",
 	"subagentModelSelectionAllowed": "Modelli che gli agenti possono scegliere",
 	"subagentModelSelectionLoading": "Caricamento dei modelli…",
-	"subagentModelSelectionLoadFailed": "Impossibile caricare i modelli.",
+	"subagentModelSelectionLoadFailed": "Impossibile caricare i modelli",
 	"subagentModelSelectionRetry": "Riprova",
 	"subagentModelSelectionPartial": "Alcuni provider di modelli non sono stati caricati; le scelte salvate restano rimovibili.",
 	"subagentModelSelectionUnavailable": "Attualmente non disponibile",

@@ -2,7 +2,7 @@
  * Italian dictionary for the "sessionPanel" namespace, owned by
  * @deepseek-ai/dsh-client-ui-session-panel.
  *
- * 38 keys. The shipped dictionaries are typed against the Chinese
+ * 47 keys. The shipped dictionaries are typed against the Chinese
  * key set, so this module must stay complete for the namespace: TypeScript
  * checks every shipped language against it.
  */
@@ -12,8 +12,8 @@ export const it = {
 	"toggle.hide": "Nascondi il pannello della sessione",
 	"toggle.unavailable": "Passa alla vista Chat per mostrare il pannello della sessione",
 	"section.environment": "Ambiente",
-	"project.label": "Cartella di lavoro",
-	"project.actions": "Azioni della cartella di lavoro",
+	"project.label": "Cartella principale",
+	"project.actions": "Azioni della cartella principale",
 	"island.separator": ", ",
 	"island.part": "{title} {count}",
 	"activity.badge.total": "{count} in totale",
@@ -45,4 +45,13 @@ export const it = {
 	"activity.tokens.thousand": "{value}K",
 	"activity.tokens.million": "{value}M",
 	"activity.tokens.total": "{value} token",
+	"project.more": "Cartella principale {name}, più altre {count}",
+	"project.moreUnavailable": "Cartella principale {name}, più altre {count}, di cui {unavailable} non disponibili",
+	"folder.label": "Cartella",
+	"folder.actions": "Azioni per {name}",
+	"project.unavailable": "Cartella principale non disponibile",
+	"folder.unavailable": "Cartella non disponibile",
+	"folder.unavailableTag": "Non disponibile",
+	"environment.label": "Ambiente del workspace",
+	"project.edit": "Modifica workspace",
 } as const

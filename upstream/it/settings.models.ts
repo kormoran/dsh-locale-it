@@ -2,7 +2,7 @@
  * Italian dictionary for the "settings.models" namespace, owned by
  * @deepseek-ai/dsh-client-ui-settings-models.
  *
- * 174 keys. The shipped dictionaries are typed against the Chinese
+ * 193 keys. The shipped dictionaries are typed against the Chinese
  * key set, so this module must stay complete for the namespace: TypeScript
  * checks every shipped language against it.
  */
@@ -80,12 +80,12 @@ export const it = {
 	"modelReasoningLevel": "Livello",
 	"modelReasoningValue": "Valore API",
 	"modelReasoningHelp": "Informazioni sui livelli di ragionamento",
-	"modelReasoningHelpText": "Il valore API viene inviato nel campo reasoning-effort della richiesta, come reasoning_effort di OpenAI. Per impostazione predefinita è il nome del livello; dove la documentazione API del provider del modello indica un valore diverso, segui quella. Aggiungi Off solo per un modello che può disattivare il ragionamento; non richiede un valore e un valore già scritto nella configurazione viene conservato e inviato.",
+	"modelReasoningHelpText": "Il valore API viene inviato nel campo reasoning-effort della richiesta, come reasoning_effort di OpenAI. Per impostazione predefinita è il nome del livello; dove la documentazione API del provider del modello indica un valore diverso, segui quella. Aggiungi Off solo per un modello che può disattivare il ragionamento. Il suo valore API è facoltativo: quando è vuoto, viene inviata l'istruzione di disattivazione del protocollo API, se il protocollo ne prevede una; quando è impostato, i protocolli che accettano un valore lo inviano così com'è.",
 	"modelReasoningNeedsLevel": "Aggiungi almeno un livello oltre a Off, oppure disattiva i livelli di ragionamento.",
 	"modelReasoningValueRequired": "Ogni livello oltre a Off richiede un valore API, e nessun valore può essere vuoto.",
 	"modelReasoningAdd": "Aggiungi livello",
 	"modelReasoningRemove": "Elimina livello",
-	"modelReasoningOffValuePlaceholder": "Disattiva il ragionamento",
+	"modelReasoningOffValuePlaceholder": "Facoltativo",
 	"addModel": "Aggiungi modello",
 	"removeModel": "Elimina modello",
 	"modelsEmpty": "Nessun modello verrà mostrato nel selettore. Gli ID non elencati possono comunque essere inviati direttamente.",
@@ -132,7 +132,7 @@ export const it = {
 	"create": "Crea provider",
 	"creating": "Creazione…",
 	"welcomeTitle": "Avviso di anteprima",
-	"welcomeBody": "DeepSeek Harness 0.2 è ancora in anteprima e molte aree richiedono miglioramenti e rifiniture continue. Accogliamo con favore feedback e suggerimenti da tutti gli sviluppatori e gli utenti. La nuova app desktop si rivolge ora a un'ampia platea di utenti, mentre le funzionalità avanzate per sviluppatori possono essere attivate nelle impostazioni. Le funzionalità di prodotto e le API dei plugin di DeepSeek Harness continueranno a evolvere rapidamente e si stabilizzeranno gradualmente nel tempo.\n\nNon vediamo l'ora di esplorare i limiti dell'intelligenza insieme a utenti e sviluppatori di tutto il mondo, su un'infrastruttura open source, riutilizzabile e componibile. Invitiamo tutti a dare vita alle proprie idee con DeepSeek Harness e a partecipare alla community per arricchire l'ecosistema dei plugin.",
+	"welcomeBody": "DeepSeek Harness è ancora in anteprima e molte aree richiedono miglioramenti e rifiniture continue. Accogliamo con favore feedback e suggerimenti da tutti gli sviluppatori e gli utenti. La nuova app desktop si rivolge ora a un'ampia platea di utenti, mentre le funzionalità avanzate per sviluppatori possono essere attivate nelle impostazioni. Le funzionalità di prodotto e le API dei plugin di DeepSeek Harness continueranno a evolvere rapidamente e si stabilizzeranno gradualmente nel tempo.\n\nNon vediamo l'ora di esplorare i limiti dell'intelligenza insieme a utenti e sviluppatori di tutto il mondo, su un'infrastruttura open source, riutilizzabile e componibile. Invitiamo tutti a dare vita alle proprie idee con DeepSeek Harness e a partecipare alla community per arricchire l'ecosistema dei plugin.",
 	"welcomeContinue": "Continua",
 	"welcomeError": "Impossibile salvare la presa d'atto. Riprova.",
 	"onboardingTitle": "Aggiungi una chiave API per iniziare",
@@ -181,4 +181,23 @@ export const it = {
 	"modelReasoningLevelsOnly": "Questo protocollo API accetta solo i livelli minimal, low, medium, high e xhigh, ciascuno con il nome del livello come valore API. Modifica o rimuovi gli altri livelli.",
 	"protocolGemini": "API Gemini",
 	"customGeminiBaseUrlPlaceholder": "https://gateway.example/v1beta",
+	"auxiliaryModels": "Modelli ausiliari",
+	"auxiliarySettingsFailed": "Impossibile caricare le impostazioni dei modelli.",
+	"auxiliaryDefaultModel": "Modello ausiliario predefinito",
+	"auxiliaryAutomatic": "Automatico",
+	"auxiliaryUseDefault": "Usa il modello ausiliario",
+	"auxiliaryPrimary": "Usa il modello principale",
+	"auxiliaryDefault": "Predefinito",
+	"auxiliaryUnavailable": "Non disponibile",
+	"sessionTitleModel": "Titoli delle sessioni",
+	"taskModelSummary": "Scegli un modello e un livello di ragionamento per questa attività.",
+	"taskModelHint": "Imposta il modello ausiliario in Impostazioni → Modelli. Il modello principale segue la conversazione corrente. L'anteprima mostra i livelli del modello predefinito. Scegliere un livello non supportato interrompe l'attività.",
+	"auxiliaryHint": "I modelli ausiliari gestiscono attività come la denominazione delle conversazioni e l'esecuzione delle revisioni automatiche. Per scegliere un modello per una singola attività, apri le impostazioni del relativo plugin.",
+	"auxiliaryAutomaticHint": "Automatico segue l'ordine del profilo e usa il modello principale se nessuno è disponibile.",
+	"timelinePrivacy": "Timeline può inviare la cronologia della conversazione a un altro provider.",
+	"reviewPermission": "Questo modello può approvare chiamate ai tool con accesso completo.",
+	"titlePrivacy": "Le richieste dei titoli possono essere inviate a un altro provider. Con il caricamento del log di sessione attivo, DeepSeek può ricevere anche eventi della sessione e dettagli sull'ambiente.",
+	"auxiliaryConflict": "Le impostazioni dei modelli sono cambiate altrove. Ricarica per vedere i valori più recenti.",
+	"auxiliaryPartial": "Alcuni modelli non sono disponibili",
+	"auxiliaryUnconfirmed": "Impossibile confermare la modifica. Ricarica le impostazioni prima di riprovare.",
 } as const

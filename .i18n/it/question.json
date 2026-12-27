@@ -29,5 +29,6 @@
 	"plan.header": "Revisione del piano",
 	"plan.approve": "Approva",
 	"plan.decline": "Rifiuta",
-	"plan.discuss": "Chiedi modifiche"
+	"plan.discuss": "Chiedi modifiche",
+	"wait.rejectCountdown": "Rifiuto tra {seconds}s"
 }

@@ -1586,6 +1586,12 @@
 	{
 		"pkg": "dsh-mnemon",
 		"ns": "mnemon",
+		"key": "config.review.maxSteps",
+		"value": "Maximum steps per review"
+	},
+	{
+		"pkg": "dsh-mnemon",
+		"ns": "mnemon",
 		"key": "config.review.maxTokens",
 		"value": "Model output token limit per request"
 	},
@@ -1598,8 +1604,26 @@
 	{
 		"pkg": "dsh-mnemon",
 		"ns": "mnemon",
+		"key": "config.review.timeoutMs",
+		"value": "Review timeout (seconds)"
+	},
+	{
+		"pkg": "dsh-mnemon",
+		"ns": "mnemon",
 		"key": "config.reviewAgentTeams",
 		"value": "Agent Teams compatibility"
+	},
+	{
+		"pkg": "dsh-mnemon",
+		"ns": "mnemon",
+		"key": "config.reviewCleanup",
+		"value": "Remove temporary review sessions"
+	},
+	{
+		"pkg": "dsh-mnemon",
+		"ns": "mnemon",
+		"key": "config.reviewCleanupHint",
+		"value": "On supported DSH versions, permanently delete the temporary sessions after each successful automatic skill review or silent idle review. Review results and earlier sessions are kept."
 	},
 	{
 		"pkg": "dsh-mnemon",
@@ -1774,6 +1798,84 @@
 		"ns": "mnemon",
 		"key": "config.runtimeBm25RecallLabel",
 		"value": "Search working memory on demand"
+	},
+	{
+		"pkg": "dsh-mnemon",
+		"ns": "mnemon",
+		"key": "config.runtimeCapture.concise",
+		"value": "Concise"
+	},
+	{
+		"pkg": "dsh-mnemon",
+		"ns": "mnemon",
+		"key": "config.runtimeCapture.conciseHint",
+		"value": "Keep only explicit instructions that change future actions. Aim for at most one entry per turn, in 12 words or fewer."
+	},
+	{
+		"pkg": "dsh-mnemon",
+		"ns": "mnemon",
+		"key": "config.runtimeCapture.custom",
+		"value": "Custom"
+	},
+	{
+		"pkg": "dsh-mnemon",
+		"ns": "mnemon",
+		"key": "config.runtimeCapture.customHint",
+		"value": "Specify what to keep, what to skip and how to phrase entries. These rules go to the model. Leave out sensitive information."
+	},
+	{
+		"pkg": "dsh-mnemon",
+		"ns": "mnemon",
+		"key": "config.runtimeCapture.default",
+		"value": "Default"
+	},
+	{
+		"pkg": "dsh-mnemon",
+		"ns": "mnemon",
+		"key": "config.runtimeCapture.defaultHint",
+		"value": "Also keep lasting profile details and preferences. Aim for one fact per entry in 24 words or fewer."
+	},
+	{
+		"pkg": "dsh-mnemon",
+		"ns": "mnemon",
+		"key": "config.runtimeCaptureExample",
+		"value": "For example, keep only conventions I explicitly ask you to follow long term. Use one sentence and omit the backstory."
+	},
+	{
+		"pkg": "dsh-mnemon",
+		"ns": "mnemon",
+		"key": "config.runtimeCaptureHint",
+		"value": "Concise is selected initially. Rules apply to future conversations and idle reviews. Existing memories stay unchanged."
+	},
+	{
+		"pkg": "dsh-mnemon",
+		"ns": "mnemon",
+		"key": "config.runtimeCaptureInstructions",
+		"value": "Custom rules"
+	},
+	{
+		"pkg": "dsh-mnemon",
+		"ns": "mnemon",
+		"key": "config.runtimeCaptureRequired",
+		"value": "Enter a rule or choose another mode."
+	},
+	{
+		"pkg": "dsh-mnemon",
+		"ns": "mnemon",
+		"key": "config.runtimeCaptureTitle",
+		"value": "Automatic capture rules"
+	},
+	{
+		"pkg": "dsh-mnemon",
+		"ns": "mnemon",
+		"key": "config.runtimeContentPrefetch",
+		"value": "Search Memory Space contents automatically"
+	},
+	{
+		"pkg": "dsh-mnemon",
+		"ns": "mnemon",
+		"key": "config.runtimeContentPrefetchHint",
+		"value": "Send your message text to eligible space providers each turn and include up to two relevant memories. Remote providers may charge fees. Waits up to one second."
 	},
 	{
 		"pkg": "dsh-mnemon",
@@ -5396,6 +5498,24 @@
 	{
 		"pkg": "dsh-mnemon-source-skills",
 		"ns": "mnemon",
+		"key": "market.filesAtLeast",
+		"value": "{count}+ {count:file|files} · {size}"
+	},
+	{
+		"pkg": "dsh-mnemon-source-skills",
+		"ns": "mnemon",
+		"key": "market.filesShown",
+		"value": "Showing first {shown} of {total} files"
+	},
+	{
+		"pkg": "dsh-mnemon-source-skills",
+		"ns": "mnemon",
+		"key": "market.filesShownAtLeast",
+		"value": "Showing first {shown} of {total}+ files"
+	},
+	{
+		"pkg": "dsh-mnemon-source-skills",
+		"ns": "mnemon",
 		"key": "market.indexed",
 		"value": "skills.sh · {count}"
 	},
@@ -5440,6 +5560,48 @@
 		"ns": "mnemon",
 		"key": "market.installTo",
 		"value": "Install to"
+	},
+	{
+		"pkg": "dsh-mnemon-source-skills",
+		"ns": "mnemon",
+		"key": "market.limit.fileBytes",
+		"value": "Single file too large: {size} (limit: {limit} per file)"
+	},
+	{
+		"pkg": "dsh-mnemon-source-skills",
+		"ns": "mnemon",
+		"key": "market.limit.fileBytesPath",
+		"value": "File {path} is too large: {size} (limit: {limit} per file)"
+	},
+	{
+		"pkg": "dsh-mnemon-source-skills",
+		"ns": "mnemon",
+		"key": "market.limit.files",
+		"value": "File count: {count} (limit: {limit})"
+	},
+	{
+		"pkg": "dsh-mnemon-source-skills",
+		"ns": "mnemon",
+		"key": "market.limit.filesAtLeast",
+		"value": "File count: {count}+ (limit: {limit})"
+	},
+	{
+		"pkg": "dsh-mnemon-source-skills",
+		"ns": "mnemon",
+		"key": "market.limit.totalBytes",
+		"value": "Total size: {size} (limit: {limit})"
+	},
+	{
+		"pkg": "dsh-mnemon-source-skills",
+		"ns": "mnemon",
+		"key": "market.limit.totalBytesAtLeast",
+		"value": "Total size: {size}+ (limit: {limit})"
+	},
+	{
+		"pkg": "dsh-mnemon-source-skills",
+		"ns": "mnemon",
+		"key": "market.limitExceeded",
+		"value": "This skill exceeds the market install limits and cannot be installed:"
 	},
 	{
 		"pkg": "dsh-mnemon-source-skills",

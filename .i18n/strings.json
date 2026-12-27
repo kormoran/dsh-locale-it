@@ -1022,6 +1022,12 @@
 	{
 		"pkg": "dsh-client-ui-agent-team",
 		"ns": "agent-team",
+		"key": "mode.defaultFailed",
+		"value": "Team mode changed for this session. Could not confirm the default was saved for new sessions."
+	},
+	{
+		"pkg": "dsh-client-ui-agent-team",
+		"ns": "agent-team",
 		"key": "disable.title",
 		"value": "Disable agent teamwork?"
 	},
@@ -1132,6 +1138,12 @@
 		"ns": "approval",
 		"key": "reject",
 		"value": "Reject"
+	},
+	{
+		"pkg": "dsh-client-ui-approval",
+		"ns": "approval",
+		"key": "rejectCountdown",
+		"value": "Reject ({seconds}s)"
 	},
 	{
 		"pkg": "dsh-client-ui-approval",
@@ -2490,6 +2502,120 @@
 		"value": "{y}-{m}-{d}"
 	},
 	{
+		"pkg": "dsh-client-ui-code-viewer",
+		"ns": "codeViewer",
+		"key": "editor",
+		"value": "Code"
+	},
+	{
+		"pkg": "dsh-client-ui-code-viewer",
+		"ns": "codeViewer",
+		"key": "loading",
+		"value": "Rendering document..."
+	},
+	{
+		"pkg": "dsh-client-ui-code-viewer",
+		"ns": "codeViewer",
+		"key": "copy",
+		"value": "Copy"
+	},
+	{
+		"pkg": "dsh-client-ui-code-viewer",
+		"ns": "codeViewer",
+		"key": "copied",
+		"value": "Copied"
+	},
+	{
+		"pkg": "dsh-client-ui-code-viewer",
+		"ns": "codeViewer",
+		"key": "copyFailed",
+		"value": "Copy failed. Try again."
+	},
+	{
+		"pkg": "dsh-client-ui-code-viewer",
+		"ns": "codeViewer",
+		"key": "search",
+		"value": "Find in file"
+	},
+	{
+		"pkg": "dsh-client-ui-code-viewer",
+		"ns": "codeViewer",
+		"key": "find",
+		"value": "Find"
+	},
+	{
+		"pkg": "dsh-client-ui-code-viewer",
+		"ns": "codeViewer",
+		"key": "next",
+		"value": "Next"
+	},
+	{
+		"pkg": "dsh-client-ui-code-viewer",
+		"ns": "codeViewer",
+		"key": "previous",
+		"value": "Previous"
+	},
+	{
+		"pkg": "dsh-client-ui-code-viewer",
+		"ns": "codeViewer",
+		"key": "matchCase",
+		"value": "Match case"
+	},
+	{
+		"pkg": "dsh-client-ui-code-viewer",
+		"ns": "codeViewer",
+		"key": "regexp",
+		"value": "Regular expression"
+	},
+	{
+		"pkg": "dsh-client-ui-code-viewer",
+		"ns": "codeViewer",
+		"key": "wholeWord",
+		"value": "Whole word"
+	},
+	{
+		"pkg": "dsh-client-ui-code-viewer",
+		"ns": "codeViewer",
+		"key": "close",
+		"value": "Close search"
+	},
+	{
+		"pkg": "dsh-client-ui-code-viewer",
+		"ns": "codeViewer",
+		"key": "currentMatch",
+		"value": "Current match"
+	},
+	{
+		"pkg": "dsh-client-ui-code-viewer",
+		"ns": "codeViewer",
+		"key": "onLine",
+		"value": "On line"
+	},
+	{
+		"pkg": "dsh-client-ui-code-viewer",
+		"ns": "codeViewer",
+		"key": "matchCount",
+		"value": "{current} of {total}"
+	},
+	{
+		"pkg": "dsh-client-ui-code-viewer",
+		"ns": "codeViewer",
+		"key": "noResults",
+		"value": "No results"
+	},
+	{
+		"pkg": "dsh-client-ui-code-viewer",
+		"ns": "codeViewer",
+		"key": "partial",
+		"value": "Search includes loaded content only"
+	},
+	{
+		"pkg": "dsh-client-ui-code-viewer",
+		"ns": "codeViewer",
+		"key": "highlightFailed",
+		"value": "Syntax highlighting failed to load."
+	},
+	{
 		"pkg": "dsh-client-ui-commands",
 		"ns": "command",
 		"key": "section.add",
@@ -2696,6 +2822,12 @@
 	{
 		"pkg": "dsh-client-ui-connectors",
 		"ns": "connectors",
+		"key": "notInstalled",
+		"value": "Not installed"
+	},
+	{
+		"pkg": "dsh-client-ui-connectors",
+		"ns": "connectors",
 		"key": "openTitle",
 		"value": "Open {name}"
 	},
@@ -2704,12 +2836,6 @@
 		"ns": "connectors",
 		"key": "installed",
 		"value": "Installed"
-	},
-	{
-		"pkg": "dsh-client-ui-connectors",
-		"ns": "connectors",
-		"key": "notInstalled",
-		"value": "Not installed"
 	},
 	{
 		"pkg": "dsh-client-ui-connectors",
@@ -3272,6 +3398,24 @@
 	{
 		"pkg": "dsh-client-ui-connectors",
 		"ns": "connectors",
+		"key": "import.source.kimi-code",
+		"value": "Kimi Code"
+	},
+	{
+		"pkg": "dsh-client-ui-connectors",
+		"ns": "connectors",
+		"key": "import.source.zcode",
+		"value": "ZCode"
+	},
+	{
+		"pkg": "dsh-client-ui-connectors",
+		"ns": "connectors",
+		"key": "import.source.antigravity",
+		"value": "Antigravity"
+	},
+	{
+		"pkg": "dsh-client-ui-connectors",
+		"ns": "connectors",
 		"key": "import.project",
 		"value": "Project {project}"
 	},
@@ -3302,6 +3446,12 @@
 	{
 		"pkg": "dsh-client-ui-connectors",
 		"ns": "connectors",
+		"key": "import.file.held",
+		"value": "Every MCP server here is already imported."
+	},
+	{
+		"pkg": "dsh-client-ui-connectors",
+		"ns": "connectors",
 		"key": "import.blocked.app-entry",
 		"value": "The Codex app provides this server, and it runs only in Codex."
 	},
@@ -3327,7 +3477,7 @@
 		"pkg": "dsh-client-ui-connectors",
 		"ns": "connectors",
 		"key": "import.blocked.environment",
-		"value": "It runs in the Codex environment {detail}, not on this computer."
+		"value": "It runs in the environment {detail}, not directly on this computer."
 	},
 	{
 		"pkg": "dsh-client-ui-connectors",
@@ -3352,6 +3502,12 @@
 		"ns": "connectors",
 		"key": "import.tag.blocked",
 		"value": "Can’t import"
+	},
+	{
+		"pkg": "dsh-client-ui-connectors",
+		"ns": "connectors",
+		"key": "import.tag.nameTaken",
+		"value": "Name taken"
 	},
 	{
 		"pkg": "dsh-client-ui-connectors",
@@ -3404,8 +3560,14 @@
 	{
 		"pkg": "dsh-client-ui-connectors",
 		"ns": "connectors",
+		"key": "import.picked",
+		"value": "{count} selected"
+	},
+	{
+		"pkg": "dsh-client-ui-connectors",
+		"ns": "connectors",
 		"key": "import.confirm",
-		"value": "Import {count}"
+		"value": "Import"
 	},
 	{
 		"pkg": "dsh-client-ui-connectors",
@@ -4340,18 +4502,6 @@
 	{
 		"pkg": "dsh-client-ui-conversation",
 		"ns": "conversation",
-		"key": "tool.title.workflow",
-		"value": "Run workflow"
-	},
-	{
-		"pkg": "dsh-client-ui-conversation",
-		"ns": "conversation",
-		"key": "tool.title.ralph",
-		"value": "Run ralph loop"
-	},
-	{
-		"pkg": "dsh-client-ui-conversation",
-		"ns": "conversation",
 		"key": "tool.title.readEvent",
 		"value": "Read event"
 	},
@@ -4401,7 +4551,7 @@
 		"pkg": "dsh-client-ui-conversation",
 		"ns": "conversation",
 		"key": "tool.title.listAgents",
-		"value": "List subagents"
+		"value": "List agents"
 	},
 	{
 		"pkg": "dsh-client-ui-conversation",
@@ -4868,12 +5018,6 @@
 	{
 		"pkg": "dsh-client-ui-conversation",
 		"ns": "conversation",
-		"key": "detail.field.agents",
-		"value": "Agents started"
-	},
-	{
-		"pkg": "dsh-client-ui-conversation",
-		"ns": "conversation",
 		"key": "detail.field.result",
 		"value": "Result"
 	},
@@ -4952,6 +5096,12 @@
 	{
 		"pkg": "dsh-client-ui-conversation",
 		"ns": "conversation",
+		"key": "detail.field.match",
+		"value": "Match"
+	},
+	{
+		"pkg": "dsh-client-ui-conversation",
+		"ns": "conversation",
 		"key": "detail.field.target",
 		"value": "Target event"
 	},
@@ -4966,6 +5116,18 @@
 		"ns": "conversation",
 		"key": "detail.agents.count",
 		"value": "{count} agents"
+	},
+	{
+		"pkg": "dsh-client-ui-conversation",
+		"ns": "conversation",
+		"key": "detail.subagents.count.one",
+		"value": "{count} subagent"
+	},
+	{
+		"pkg": "dsh-client-ui-conversation",
+		"ns": "conversation",
+		"key": "detail.subagents.count.other",
+		"value": "{count} subagents"
 	},
 	{
 		"pkg": "dsh-client-ui-conversation",
@@ -5114,36 +5276,6 @@
 	{
 		"pkg": "dsh-client-ui-conversation",
 		"ns": "conversation",
-		"key": "detail.workflow.script",
-		"value": "Workflow script"
-	},
-	{
-		"pkg": "dsh-client-ui-conversation",
-		"ns": "conversation",
-		"key": "detail.ralph.reportedComplete",
-		"value": "Worker reported completion"
-	},
-	{
-		"pkg": "dsh-client-ui-conversation",
-		"ns": "conversation",
-		"key": "detail.ralph.reportedBlocker",
-		"value": "Worker reported a blocker"
-	},
-	{
-		"pkg": "dsh-client-ui-conversation",
-		"ns": "conversation",
-		"key": "detail.ralph.limit",
-		"value": "Round limit reached"
-	},
-	{
-		"pkg": "dsh-client-ui-conversation",
-		"ns": "conversation",
-		"key": "detail.report.nextSteps",
-		"value": "Remaining work"
-	},
-	{
-		"pkg": "dsh-client-ui-conversation",
-		"ns": "conversation",
 		"key": "detail.trace.replacedBy",
 		"value": "Replaced by"
 	},
@@ -5194,6 +5326,12 @@
 		"ns": "conversation",
 		"key": "detail.matches.capped",
 		"value": "Result limit reached; narrow the search for more"
+	},
+	{
+		"pkg": "dsh-client-ui-conversation",
+		"ns": "conversation",
+		"key": "detail.matches.incomplete",
+		"value": "Some session history is not searchable"
 	},
 	{
 		"pkg": "dsh-client-ui-conversation",
@@ -5606,12 +5744,6 @@
 	{
 		"pkg": "dsh-client-ui-conversation",
 		"ns": "conversation",
-		"key": "tool.activity.workflows",
-		"value": "Workflow"
-	},
-	{
-		"pkg": "dsh-client-ui-conversation",
-		"ns": "conversation",
 		"key": "tool.webFetch.failure.dns",
 		"value": "Couldn't resolve the host name. Check your network, proxy, or DNS settings."
 	},
@@ -5858,6 +5990,12 @@
 	{
 		"pkg": "dsh-client-ui-conversation",
 		"ns": "conversation",
+		"key": "queue.resume",
+		"value": "Resume queue"
+	},
+	{
+		"pkg": "dsh-client-ui-conversation",
+		"ns": "conversation",
 		"key": "error.sessionInUse",
 		"value": "This session is already in use, possibly by another running DSH instance (such as dsh web or the desktop app). Quit other running DSH instances and try again."
 	},
@@ -5878,6 +6016,12 @@
 		"ns": "conversation",
 		"key": "queue.steerFailed",
 		"value": "Steering failed. Try again."
+	},
+	{
+		"pkg": "dsh-client-ui-conversation",
+		"ns": "conversation",
+		"key": "queue.resumeFailed",
+		"value": "Failed to resume queue. Try again."
 	},
 	{
 		"pkg": "dsh-client-ui-conversation",
@@ -6921,7 +7065,7 @@
 		"pkg": "dsh-client-ui-directory-picker-browse",
 		"ns": "directory-browser",
 		"key": "browser.title",
-		"value": "Select Workspace Directory"
+		"value": "Select folder"
 	},
 	{
 		"pkg": "dsh-client-ui-directory-picker-browse",
@@ -7041,37 +7185,31 @@
 		"pkg": "dsh-client-ui-exec-host",
 		"ns": "execHost",
 		"key": "label",
-		"value": "Local machine"
-	},
-	{
-		"pkg": "dsh-client-ui-exec-host",
-		"ns": "execHost",
-		"key": "current",
-		"value": "Tool calls run on {host} in {cwd}"
-	},
-	{
-		"pkg": "dsh-client-ui-exec-host",
-		"ns": "execHost",
-		"key": "stale",
-		"value": "Host no longer available"
+		"value": "This machine"
 	},
 	{
 		"pkg": "dsh-client-ui-exec-host",
 		"ns": "execHost",
 		"key": "tipLocal",
-		"value": "Tool calls run on the local machine"
+		"value": "Tool calls run on this machine"
 	},
 	{
 		"pkg": "dsh-client-ui-exec-host",
 		"ns": "execHost",
 		"key": "tipHost",
-		"value": "Tool calls run on {host} in {cwd}. The file tree, terminals, and diffs in this window keep showing the project on the local machine."
+		"value": "Tool calls run on {host} in {cwd}. The file tree, terminals, and diffs of this window show an empty folder on this machine."
 	},
 	{
 		"pkg": "dsh-client-ui-exec-host",
 		"ns": "execHost",
 		"key": "tipStale",
-		"value": "Tool calls run on {handle} in {cwd}. This Host no longer lists that execution host."
+		"value": "Tool calls run on {handle} in {cwd}. That machine is no longer available."
+	},
+	{
+		"pkg": "dsh-client-ui-exec-host",
+		"ns": "execHost",
+		"key": "markLabel",
+		"value": "Runs on {host}"
 	},
 	{
 		"pkg": "dsh-client-ui-exec-host",
@@ -7082,32 +7220,140 @@
 	{
 		"pkg": "dsh-client-ui-exec-host",
 		"ns": "execHost",
+		"key": "connectTitle",
+		"value": "Connecting to {host}"
+	},
+	{
+		"pkg": "dsh-client-ui-exec-host",
+		"ns": "execHost",
+		"key": "connectFailedTitle",
+		"value": "Couldn’t connect to {host}"
+	},
+	{
+		"pkg": "dsh-client-ui-exec-host",
+		"ns": "execHost",
+		"key": "connectWaiting",
+		"value": "Starting connection"
+	},
+	{
+		"pkg": "dsh-client-ui-exec-host",
+		"ns": "execHost",
+		"key": "connectHint",
+		"value": "The first connection prepares the environment on the machine; this can take a while."
+	},
+	{
+		"pkg": "dsh-client-ui-exec-host",
+		"ns": "execHost",
+		"key": "connectRetry",
+		"value": "Retry"
+	},
+	{
+		"pkg": "dsh-client-ui-exec-host",
+		"ns": "execHost",
+		"key": "cancel",
+		"value": "Cancel"
+	},
+	{
+		"pkg": "dsh-client-ui-exec-host",
+		"ns": "execHost",
+		"key": "connectLogTitle",
+		"value": "Connection log"
+	},
+	{
+		"pkg": "dsh-client-ui-exec-host",
+		"ns": "execHost",
+		"key": "logWrap",
+		"value": "Wrap lines"
+	},
+	{
+		"pkg": "dsh-client-ui-exec-host",
+		"ns": "execHost",
+		"key": "logUnwrap",
+		"value": "Do not wrap lines"
+	},
+	{
+		"pkg": "dsh-client-ui-exec-host",
+		"ns": "execHost",
+		"key": "logCopy",
+		"value": "Copy"
+	},
+	{
+		"pkg": "dsh-client-ui-exec-host",
+		"ns": "execHost",
+		"key": "logCopied",
+		"value": "Copied"
+	},
+	{
+		"pkg": "dsh-client-ui-exec-host",
+		"ns": "execHost",
+		"key": "connectFailedBody",
+		"value": "Check that the machine is available and try again."
+	},
+	{
+		"pkg": "dsh-client-ui-exec-host",
+		"ns": "execHost",
+		"key": "stage.connect",
+		"value": "Connect to the machine"
+	},
+	{
+		"pkg": "dsh-client-ui-exec-host",
+		"ns": "execHost",
+		"key": "stage.platform",
+		"value": "Detect the remote environment"
+	},
+	{
+		"pkg": "dsh-client-ui-exec-host",
+		"ns": "execHost",
+		"key": "stage.node",
+		"value": "Prepare Node.js"
+	},
+	{
+		"pkg": "dsh-client-ui-exec-host",
+		"ns": "execHost",
+		"key": "stage.daemon",
+		"value": "Install the execution service"
+	},
+	{
+		"pkg": "dsh-client-ui-exec-host",
+		"ns": "execHost",
+		"key": "stage.ripgrep",
+		"value": "Set up search"
+	},
+	{
+		"pkg": "dsh-client-ui-exec-host",
+		"ns": "execHost",
+		"key": "stage.start",
+		"value": "Start the execution service"
+	},
+	{
+		"pkg": "dsh-client-ui-exec-host",
+		"ns": "execHost",
 		"key": "missingDirectory",
-		"value": "{path} is missing or is not a directory. Enter a different directory path."
+		"value": "{path} is missing or is not a folder. Enter a different path."
 	},
 	{
 		"pkg": "dsh-client-ui-exec-host",
 		"ns": "execHost",
 		"key": "nodeNotFound",
-		"value": "Node.js was not found on {host}. Install a supported Node.js version or point the host’s node option at an executable."
+		"value": "Node.js was not found on {host}. Install a supported Node.js version or point the machine’s node option at an executable."
 	},
 	{
 		"pkg": "dsh-client-ui-exec-host",
 		"ns": "execHost",
 		"key": "nodeUnsupported",
-		"value": "The Node.js version on {host} is unsupported. Install a supported version or point the host’s node option at another executable."
+		"value": "The Node.js version on {host} is unsupported. Install a supported version or point the machine’s node option at another executable."
 	},
 	{
 		"pkg": "dsh-client-ui-exec-host",
 		"ns": "execHost",
 		"key": "nodeBootstrapFailed",
-		"value": "Could not install Node.js on {host}. Check bootstrap.node.version and bootstrap.node.sources, or set bootstrap.node.file to a local executable for that host."
+		"value": "Could not install Node.js on {host}. Check bootstrap.node.version and bootstrap.node.sources, set bootstrap.node.file to a local executable, or point the machine’s node option at Node.js already installed on it."
 	},
 	{
 		"pkg": "dsh-client-ui-exec-host",
 		"ns": "execHost",
 		"key": "sshDependencyMissing",
-		"value": "An SSH or Node.js dependency is missing. Check the local OpenSSH client and the Node.js installation on {host}."
+		"value": "An SSH or Node.js dependency is missing. Check the OpenSSH client on this machine and the Node.js installation on {host}."
 	},
 	{
 		"pkg": "dsh-client-ui-exec-host",
@@ -7119,67 +7365,79 @@
 		"pkg": "dsh-client-ui-exec-host",
 		"ns": "execHost",
 		"key": "daemonIncompatible",
-		"value": "The execution-host daemon on {host} is incompatible. Upgrade the Harness or the daemon so both ends use a compatible version, or choose a different daemon path."
+		"value": "The daemon on {host} is incompatible. Upgrade the Harness or the daemon so both ends use a compatible version, or choose a different daemon path."
 	},
 	{
 		"pkg": "dsh-client-ui-exec-host",
 		"ns": "execHost",
 		"key": "bootstrapFailed",
-		"value": "The execution-host daemon could not be installed or started on {host}. Check the SSH connection and permissions for the daemon path, and confirm its directory is writable."
+		"value": "The daemon could not be installed or started on {host}. Check the SSH connection and permissions for the daemon path, and confirm its folder is writable."
 	},
 	{
 		"pkg": "dsh-client-ui-exec-host",
 		"ns": "execHost",
 		"key": "directoryReadFailed",
-		"value": "Couldn’t read {path} on {host}. Check that the execution host is reachable and the directory is readable."
+		"value": "Couldn’t read {path} on {host}. Check that the machine is reachable and the folder is readable."
 	},
 	{
 		"pkg": "dsh-client-ui-exec-host",
 		"ns": "execHost",
 		"key": "hostReadFailed",
-		"value": "Couldn’t read the home directory on {host}. Check that the execution host is reachable and the directory is readable."
+		"value": "Couldn’t read the home folder on {host}. Check that the machine is reachable and the folder is readable."
 	},
 	{
 		"pkg": "dsh-client-ui-exec-host",
 		"ns": "execHost",
-		"key": "switchFailed",
-		"value": "Couldn’t use {host}. Check that the execution host is still available and try again."
+		"key": "flowTitle",
+		"value": "Add a folder on another machine"
 	},
 	{
 		"pkg": "dsh-client-ui-exec-host",
 		"ns": "execHost",
-		"key": "localFailed",
-		"value": "Couldn’t return to the local machine. Try again."
+		"key": "flowDescription",
+		"value": "Choose the machine the folder is on."
 	},
 	{
 		"pkg": "dsh-client-ui-exec-host",
 		"ns": "execHost",
-		"key": "localUnavailable",
-		"value": "Couldn’t return to the local machine. This Host can’t record where tool calls run."
+		"key": "flowRetry",
+		"value": "Choose the machine to try again."
 	},
 	{
 		"pkg": "dsh-client-ui-exec-host",
 		"ns": "execHost",
-		"key": "refusedUse",
-		"value": "Couldn’t use {host}, and this Session can’t change where its tool calls run. Start a new Session to choose an execution host."
+		"key": "browserTitle",
+		"value": "Select a folder on {host}"
 	},
 	{
 		"pkg": "dsh-client-ui-exec-host",
 		"ns": "execHost",
-		"key": "refusedLocal",
-		"value": "Couldn’t return to the local machine. This Session can’t change where its tool calls run. Start a new Session."
+		"key": "close",
+		"value": "Close"
 	},
 	{
 		"pkg": "dsh-client-ui-exec-host",
 		"ns": "execHost",
-		"key": "invalidSelection",
-		"value": "Couldn’t use {host}. That execution host or directory is no longer available; reopen the menu and choose again."
+		"key": "hostUnavailable",
+		"value": "Couldn’t use {host}. That machine is no longer available."
 	},
 	{
 		"pkg": "dsh-client-ui-exec-host",
 		"ns": "execHost",
-		"key": "aliasConflict",
-		"value": "Couldn’t use {host}. An execution host name conflicts with the local machine alias; change the host configuration."
+		"key": "workspaceFailed",
+		"value": "Couldn’t add {path} on {host} as a workspace. Check that the machine is still available and try again."
+	},
+	{
+		"pkg": "dsh-client-ui-exec-host",
+		"ns": "execHost",
+		"key": "workspaceLocalFailed",
+		"value": "Couldn’t create the workspace’s folder on this machine for {path} on {host}. Check that the app can write to its data folder and try again."
+	},
+	{
+		"pkg": "dsh-client-ui-exec-host",
+		"ns": "execHost",
+		"key": "browserMissing",
+		"value": "This page has no folder browser, so a folder can’t be chosen here."
 	},
 	{
 		"pkg": "dsh-client-ui-file-actions",
@@ -7696,6 +7954,12 @@
 		"ns": "model",
 		"key": "trigger.selectAria",
 		"value": "Select model"
+	},
+	{
+		"pkg": "dsh-client-ui-model-selection",
+		"ns": "model",
+		"key": "trigger.team",
+		"value": "Team"
 	},
 	{
 		"pkg": "dsh-client-ui-model-selection",
@@ -8450,14 +8714,44 @@
 	{
 		"pkg": "dsh-client-ui-plugin-manager",
 		"ns": "pluginManager",
+		"key": "packageErrorVersion",
+		"value": "This plugin is incompatible with the current DSH version"
+	},
+	{
+		"pkg": "dsh-client-ui-plugin-manager",
+		"ns": "pluginManager",
+		"key": "packageErrorBundle",
+		"value": "This plugin declares no manageable bundle and cannot be used"
+	},
+	{
+		"pkg": "dsh-client-ui-plugin-manager",
+		"ns": "pluginManager",
+		"key": "packageErrorRead",
+		"value": "Could not read or parse this plugin"
+	},
+	{
+		"pkg": "dsh-client-ui-plugin-manager",
+		"ns": "pluginManager",
+		"key": "packageErrorShow",
+		"value": "View details"
+	},
+	{
+		"pkg": "dsh-client-ui-plugin-manager",
+		"ns": "pluginManager",
+		"key": "packageErrorHide",
+		"value": "Hide details"
+	},
+	{
+		"pkg": "dsh-client-ui-plugin-manager",
+		"ns": "pluginManager",
 		"key": "panel",
 		"value": "Plugins"
 	},
 	{
 		"pkg": "dsh-client-ui-plugin-manager",
 		"ns": "pluginManager",
-		"key": "clientSyncing",
-		"value": "Syncing plugins on this page…"
+		"key": "clientSyncSummary",
+		"value": "Some plugins didn’t sync"
 	},
 	{
 		"pkg": "dsh-client-ui-plugin-manager",
@@ -8476,24 +8770,6 @@
 		"ns": "pluginManager",
 		"key": "title",
 		"value": "Plugins"
-	},
-	{
-		"pkg": "dsh-client-ui-plugin-manager",
-		"ns": "pluginManager",
-		"key": "intro",
-		"value": "Install, enable, and configure plugins"
-	},
-	{
-		"pkg": "dsh-client-ui-plugin-manager",
-		"ns": "pluginManager",
-		"key": "infoLabel",
-		"value": "About plugins"
-	},
-	{
-		"pkg": "dsh-client-ui-plugin-manager",
-		"ns": "pluginManager",
-		"key": "infoDescription",
-		"value": "Configure official plugins, and install, manage, and configure other plugins here."
 	},
 	{
 		"pkg": "dsh-client-ui-plugin-manager",
@@ -8607,19 +8883,19 @@
 		"pkg": "dsh-client-ui-plugin-manager",
 		"ns": "pluginManager",
 		"key": "bundlesTitle",
-		"value": "Installed plugins"
+		"value": "Installed"
 	},
 	{
 		"pkg": "dsh-client-ui-plugin-manager",
 		"ns": "pluginManager",
 		"key": "basicTitle",
-		"value": "Built-in plugin settings"
+		"value": "Built-in"
 	},
 	{
 		"pkg": "dsh-client-ui-plugin-manager",
 		"ns": "pluginManager",
 		"key": "extensionsTitle",
-		"value": "Experimental plugins"
+		"value": "Experimental"
 	},
 	{
 		"pkg": "dsh-client-ui-plugin-manager",
@@ -8643,7 +8919,7 @@
 		"pkg": "dsh-client-ui-plugin-manager",
 		"ns": "pluginManager",
 		"key": "installedTab",
-		"value": "Installed"
+		"value": "My plugins"
 	},
 	{
 		"pkg": "dsh-client-ui-plugin-manager",
@@ -8662,12 +8938,6 @@
 		"ns": "pluginManager",
 		"key": "statusBeta",
 		"value": "Experimental"
-	},
-	{
-		"pkg": "dsh-client-ui-plugin-manager",
-		"ns": "pluginManager",
-		"key": "reasonLabel",
-		"value": "Reason"
 	},
 	{
 		"pkg": "dsh-client-ui-plugin-manager",
@@ -8710,6 +8980,12 @@
 		"ns": "pluginManager",
 		"key": "sourceVersion",
 		"value": "Current version"
+	},
+	{
+		"pkg": "dsh-client-ui-plugin-manager",
+		"ns": "pluginManager",
+		"key": "sourcePackageName",
+		"value": "Package name"
 	},
 	{
 		"pkg": "dsh-client-ui-plugin-manager",
@@ -9026,6 +9302,12 @@
 	{
 		"pkg": "dsh-client-ui-plugin-manager",
 		"ns": "pluginManager",
+		"key": "installActionLabel",
+		"value": "Install {name}"
+	},
+	{
+		"pkg": "dsh-client-ui-plugin-manager",
+		"ns": "pluginManager",
 		"key": "installChecking",
 		"value": "Checking…"
 	},
@@ -9171,7 +9453,7 @@
 		"pkg": "dsh-client-ui-plugin-manager",
 		"ns": "pluginManager",
 		"key": "versionsTitle",
-		"value": "Versions"
+		"value": "Version information"
 	},
 	{
 		"pkg": "dsh-client-ui-plugin-manager",
@@ -9358,24 +9640,6 @@
 		"ns": "pluginManager",
 		"key": "versionsProblemUnknown",
 		"value": "Failed"
-	},
-	{
-		"pkg": "dsh-client-ui-plugin-manager",
-		"ns": "pluginManager",
-		"key": "updatesAvailable",
-		"value": "Updates available: {count}"
-	},
-	{
-		"pkg": "dsh-client-ui-plugin-manager",
-		"ns": "pluginManager",
-		"key": "updatesNone",
-		"value": "All plugins are up to date"
-	},
-	{
-		"pkg": "dsh-client-ui-plugin-manager",
-		"ns": "pluginManager",
-		"key": "updatesFailed",
-		"value": "Some plugins could not be checked"
 	},
 	{
 		"pkg": "dsh-client-ui-plugin-manager",
@@ -10058,32 +10322,44 @@
 	{
 		"pkg": "dsh-client-ui-plugin-manager",
 		"ns": "pluginManager",
+		"key": "failureDetailsPrefix",
+		"value": ". "
+	},
+	{
+		"pkg": "dsh-client-ui-plugin-manager",
+		"ns": "pluginManager",
+		"key": "failedWithReason",
+		"value": "{action}: {reason}"
+	},
+	{
+		"pkg": "dsh-client-ui-plugin-manager",
+		"ns": "pluginManager",
 		"key": "failedEnable",
-		"value": "Could not enable: {reason}"
+		"value": "Could not enable"
 	},
 	{
 		"pkg": "dsh-client-ui-plugin-manager",
 		"ns": "pluginManager",
 		"key": "failedDisable",
-		"value": "Could not disable: {reason}"
+		"value": "Could not disable"
 	},
 	{
 		"pkg": "dsh-client-ui-plugin-manager",
 		"ns": "pluginManager",
 		"key": "failedUninstall",
-		"value": "Could not uninstall: {reason}"
+		"value": "Could not uninstall"
 	},
 	{
 		"pkg": "dsh-client-ui-plugin-manager",
 		"ns": "pluginManager",
 		"key": "failedRowEnable",
-		"value": "Could not enable the component: {reason}"
+		"value": "Could not enable the component"
 	},
 	{
 		"pkg": "dsh-client-ui-plugin-manager",
 		"ns": "pluginManager",
 		"key": "failedRowDisable",
-		"value": "Could not disable the component: {reason}"
+		"value": "Could not disable the component"
 	},
 	{
 		"pkg": "dsh-client-ui-plugin-manager",
@@ -10173,6 +10449,12 @@
 		"pkg": "dsh-client-ui-plugin-manager",
 		"ns": "pluginManager",
 		"key": "reasonUnsupportedPlatformList",
+		"value": "This plugin does not support this operating system; it only supports {platforms}."
+	},
+	{
+		"pkg": "dsh-client-ui-plugin-manager",
+		"ns": "pluginManager",
+		"key": "toastSupportedPlatforms",
 		"value": "This plugin only supports {platforms}."
 	},
 	{
@@ -10282,6 +10564,126 @@
 		"ns": "pluginManager",
 		"key": "detailFootnotes",
 		"value": "Footnotes"
+	},
+	{
+		"pkg": "dsh-client-ui-plugin-manager",
+		"ns": "pluginManager",
+		"key": "mineNavigation",
+		"value": "Plugin navigation"
+	},
+	{
+		"pkg": "dsh-client-ui-plugin-manager",
+		"ns": "pluginManager",
+		"key": "mineResizeSidebar",
+		"value": "Resize plugin sidebar"
+	},
+	{
+		"pkg": "dsh-client-ui-plugin-manager",
+		"ns": "pluginManager",
+		"key": "mineSearchNames",
+		"value": "Search plugin names"
+	},
+	{
+		"pkg": "dsh-client-ui-plugin-manager",
+		"ns": "pluginManager",
+		"key": "mineSearchEmpty",
+		"value": "No matching plugins found"
+	},
+	{
+		"pkg": "dsh-client-ui-plugin-manager",
+		"ns": "pluginManager",
+		"key": "mineSearchClear",
+		"value": "Clear plugin search"
+	},
+	{
+		"pkg": "dsh-client-ui-plugin-manager",
+		"ns": "pluginManager",
+		"key": "mineExpandMore",
+		"value": "Show {count} more"
+	},
+	{
+		"pkg": "dsh-client-ui-plugin-manager",
+		"ns": "pluginManager",
+		"key": "mineCollapse",
+		"value": "Show less"
+	},
+	{
+		"pkg": "dsh-client-ui-plugin-manager",
+		"ns": "pluginManager",
+		"key": "mineBackToList",
+		"value": "Back to plugins"
+	},
+	{
+		"pkg": "dsh-client-ui-plugin-manager",
+		"ns": "pluginManager",
+		"key": "mineEmptyTitle",
+		"value": "No plugins installed yet"
+	},
+	{
+		"pkg": "dsh-client-ui-plugin-manager",
+		"ns": "pluginManager",
+		"key": "mineEmptyHint",
+		"value": "Install a plugin from Add plugin, or browse built-in settings and experimental plugins on the left."
+	},
+	{
+		"pkg": "dsh-client-ui-plugin-manager",
+		"ns": "pluginManager",
+		"key": "mineSelectTitle",
+		"value": "Manage and configure your plugins"
+	},
+	{
+		"pkg": "dsh-client-ui-plugin-manager",
+		"ns": "pluginManager",
+		"key": "mineSelectHint",
+		"value": "Configure official plugins; install and manage other plugins here."
+	},
+	{
+		"pkg": "dsh-client-ui-plugin-manager",
+		"ns": "pluginManager",
+		"key": "unifiedSettings",
+		"value": "Settings"
+	},
+	{
+		"pkg": "dsh-client-ui-plugin-manager",
+		"ns": "pluginManager",
+		"key": "unifiedOverview",
+		"value": "Overview"
+	},
+	{
+		"pkg": "dsh-client-ui-plugin-manager",
+		"ns": "pluginManager",
+		"key": "unifiedNoSettings",
+		"value": "This plugin has no registered settings."
+	},
+	{
+		"pkg": "dsh-client-ui-plugin-manager",
+		"ns": "pluginManager",
+		"key": "unifiedInstallPlugin",
+		"value": "Install"
+	},
+	{
+		"pkg": "dsh-client-ui-plugin-manager",
+		"ns": "pluginManager",
+		"key": "unifiedEnablePlugin",
+		"value": "Enable"
+	},
+	{
+		"pkg": "dsh-client-ui-plugin-manager",
+		"ns": "pluginManager",
+		"key": "unifiedDisablePlugin",
+		"value": "Disable"
+	},
+	{
+		"pkg": "dsh-client-ui-plugin-manager",
+		"ns": "pluginManager",
+		"key": "unifiedPreviewFor",
+		"value": "Preview of {name}"
+	},
+	{
+		"pkg": "dsh-client-ui-plugin-manager",
+		"ns": "pluginManager",
+		"key": "unifiedPreviewMissing",
+		"value": "Preview unavailable"
 	},
 	{
 		"pkg": "dsh-client-ui-plugin-market",
@@ -10856,14 +11258,14 @@
 	{
 		"pkg": "dsh-client-ui-plugin-recommendations",
 		"ns": "pluginRecommendations",
-		"key": "heading",
-		"value": "Recommended plugin"
+		"key": "official",
+		"value": "Official plugin"
 	},
 	{
 		"pkg": "dsh-client-ui-plugin-recommendations",
 		"ns": "pluginRecommendations",
-		"key": "official",
-		"value": "Official"
+		"key": "dismiss",
+		"value": "Not now"
 	},
 	{
 		"pkg": "dsh-client-ui-plugin-recommendations",
@@ -10892,44 +11294,32 @@
 	{
 		"pkg": "dsh-client-ui-plugin-recommendations",
 		"ns": "pluginRecommendations",
-		"key": "dismiss",
-		"value": "Not now"
-	},
-	{
-		"pkg": "dsh-client-ui-plugin-recommendations",
-		"ns": "pluginRecommendations",
 		"key": "working",
 		"value": "Working…"
 	},
 	{
 		"pkg": "dsh-client-ui-plugin-recommendations",
 		"ns": "pluginRecommendations",
-		"key": "scope",
-		"value": "Available in all conversations when enabled"
-	},
-	{
-		"pkg": "dsh-client-ui-plugin-recommendations",
-		"ns": "pluginRecommendations",
-		"key": "enabled",
-		"value": "Enabled"
-	},
-	{
-		"pkg": "dsh-client-ui-plugin-recommendations",
-		"ns": "pluginRecommendations",
-		"key": "already-enabled",
-		"value": "Already selected in Plugins. Open details to check its runtime status."
-	},
-	{
-		"pkg": "dsh-client-ui-plugin-recommendations",
-		"ns": "pluginRecommendations",
-		"key": "dismissed",
-		"value": "Dismissed"
-	},
-	{
-		"pkg": "dsh-client-ui-plugin-recommendations",
-		"ns": "pluginRecommendations",
 		"key": "restart-required",
 		"value": "Saved. Restart DSH to apply."
+	},
+	{
+		"pkg": "dsh-client-ui-plugin-recommendations",
+		"ns": "pluginRecommendations",
+		"key": "enableFailedToast",
+		"value": "Could not enable"
+	},
+	{
+		"pkg": "dsh-client-ui-plugin-recommendations",
+		"ns": "pluginRecommendations",
+		"key": "installFailedToast",
+		"value": "Could not install"
+	},
+	{
+		"pkg": "dsh-client-ui-plugin-recommendations",
+		"ns": "pluginRecommendations",
+		"key": "dismissFailedToast",
+		"value": "Action failed. Try again later."
 	},
 	{
 		"pkg": "dsh-client-ui-plugin-recommendations",
@@ -10948,12 +11338,6 @@
 		"ns": "pluginRecommendations",
 		"key": "unconfirmed",
 		"value": "Could not confirm whether the plugin was enabled. Retry to check."
-	},
-	{
-		"pkg": "dsh-client-ui-plugin-recommendations",
-		"ns": "pluginRecommendations",
-		"key": "lookup-failed",
-		"value": "Could not load this plugin’s details. Try again."
 	},
 	{
 		"pkg": "dsh-client-ui-plugin-recommendations",
@@ -11450,6 +11834,18 @@
 	{
 		"pkg": "dsh-client-ui-schedule",
 		"ns": "schedule.manager",
+		"key": "host.createTitle",
+		"value": "New automation task"
+	},
+	{
+		"pkg": "dsh-client-ui-schedule",
+		"ns": "schedule.manager",
+		"key": "host.cancelCreate",
+		"value": "Cancel"
+	},
+	{
+		"pkg": "dsh-client-ui-schedule",
+		"ns": "schedule.manager",
 		"key": "host.creating",
 		"value": "Creating…"
 	},
@@ -11474,20 +11870,26 @@
 	{
 		"pkg": "dsh-client-ui-schedule",
 		"ns": "schedule.manager",
+		"key": "host.location",
+		"value": "Run location"
+	},
+	{
+		"pkg": "dsh-client-ui-schedule",
+		"ns": "schedule.manager",
 		"key": "host.target",
-		"value": "Run in"
+		"value": "Session"
 	},
 	{
 		"pkg": "dsh-client-ui-schedule",
 		"ns": "schedule.manager",
 		"key": "host.targetNewOnce",
-		"value": "Create a session and reuse it"
+		"value": "Create and reuse"
 	},
 	{
 		"pkg": "dsh-client-ui-schedule",
 		"ns": "schedule.manager",
 		"key": "host.targetNew",
-		"value": "New session for every run"
+		"value": "New for every run"
 	},
 	{
 		"pkg": "dsh-client-ui-schedule",
@@ -11517,7 +11919,7 @@
 		"pkg": "dsh-client-ui-schedule",
 		"ns": "schedule.manager",
 		"key": "host.project",
-		"value": "Linked workspace"
+		"value": "Workspace"
 	},
 	{
 		"pkg": "dsh-client-ui-schedule",
@@ -11530,6 +11932,12 @@
 		"ns": "schedule.manager",
 		"key": "host.ungrouped",
 		"value": "Ungrouped"
+	},
+	{
+		"pkg": "dsh-client-ui-schedule",
+		"ns": "schedule.manager",
+		"key": "host.projectMissing",
+		"value": "Deleted workspace"
 	},
 	{
 		"pkg": "dsh-client-ui-schedule",
@@ -11913,7 +12321,7 @@
 		"pkg": "dsh-client-ui-schedule",
 		"ns": "schedule.manager",
 		"key": "detail.name",
-		"value": "Automation task name"
+		"value": "Name"
 	},
 	{
 		"pkg": "dsh-client-ui-schedule",
@@ -11925,7 +12333,7 @@
 		"pkg": "dsh-client-ui-schedule",
 		"ns": "schedule.manager",
 		"key": "detail.instruction",
-		"value": "Automation task instruction"
+		"value": "Instruction"
 	},
 	{
 		"pkg": "dsh-client-ui-schedule",
@@ -12387,13 +12795,67 @@
 		"pkg": "dsh-client-ui-session-panel",
 		"ns": "sessionPanel",
 		"key": "project.label",
-		"value": "Working folder"
+		"value": "Main folder"
 	},
 	{
 		"pkg": "dsh-client-ui-session-panel",
 		"ns": "sessionPanel",
 		"key": "project.actions",
-		"value": "Working folder actions"
+		"value": "Main folder actions"
+	},
+	{
+		"pkg": "dsh-client-ui-session-panel",
+		"ns": "sessionPanel",
+		"key": "project.more",
+		"value": "Main folder {name}, and {count} more"
+	},
+	{
+		"pkg": "dsh-client-ui-session-panel",
+		"ns": "sessionPanel",
+		"key": "project.moreUnavailable",
+		"value": "Main folder {name}, and {count} more, {unavailable} unavailable"
+	},
+	{
+		"pkg": "dsh-client-ui-session-panel",
+		"ns": "sessionPanel",
+		"key": "folder.label",
+		"value": "Folder"
+	},
+	{
+		"pkg": "dsh-client-ui-session-panel",
+		"ns": "sessionPanel",
+		"key": "folder.actions",
+		"value": "Actions for {name}"
+	},
+	{
+		"pkg": "dsh-client-ui-session-panel",
+		"ns": "sessionPanel",
+		"key": "project.unavailable",
+		"value": "Main folder unavailable"
+	},
+	{
+		"pkg": "dsh-client-ui-session-panel",
+		"ns": "sessionPanel",
+		"key": "folder.unavailable",
+		"value": "Folder unavailable"
+	},
+	{
+		"pkg": "dsh-client-ui-session-panel",
+		"ns": "sessionPanel",
+		"key": "folder.unavailableTag",
+		"value": "Unavailable"
+	},
+	{
+		"pkg": "dsh-client-ui-session-panel",
+		"ns": "sessionPanel",
+		"key": "environment.label",
+		"value": "Workspace environment"
+	},
+	{
+		"pkg": "dsh-client-ui-session-panel",
+		"ns": "sessionPanel",
+		"key": "project.edit",
+		"value": "Edit workspace"
 	},
 	{
 		"pkg": "dsh-client-ui-session-panel",
@@ -12906,6 +13368,42 @@
 		"value": "Top up"
 	},
 	{
+		"pkg": "dsh-client-ui-settings-account",
+		"ns": "settings.account",
+		"key": "greetingMorning",
+		"value": "Good morning, let curiosity lead the way"
+	},
+	{
+		"pkg": "dsh-client-ui-settings-account",
+		"ns": "settings.account",
+		"key": "greetingCreateToday",
+		"value": "What do you want to create today?"
+	},
+	{
+		"pkg": "dsh-client-ui-settings-account",
+		"ns": "settings.account",
+		"key": "greetingDeepDive",
+		"value": "Time for a deep dive"
+	},
+	{
+		"pkg": "dsh-client-ui-settings-account",
+		"ns": "settings.account",
+		"key": "greetingWelcomeBack",
+		"value": "Welcome back, got a new idea?"
+	},
+	{
+		"pkg": "dsh-client-ui-settings-account",
+		"ns": "settings.account",
+		"key": "greetingEvening",
+		"value": "Let's explore the edges of intelligence"
+	},
+	{
+		"pkg": "dsh-client-ui-settings-account",
+		"ns": "settings.account",
+		"key": "greetingLateNight",
+		"value": "What's on your mind tonight?"
+	},
+	{
 		"pkg": "dsh-client-ui-settings-agent-loop",
 		"ns": "settings.agentLoop",
 		"key": "title",
@@ -13262,12 +13760,6 @@
 	{
 		"pkg": "dsh-client-ui-settings-general",
 		"ns": "settings",
-		"key": "desktop.update.tasksChanged",
-		"value": "New tasks have started. Confirm again to stop the tasks and update."
-	},
-	{
-		"pkg": "dsh-client-ui-settings-general",
-		"ns": "settings",
 		"key": "desktop.update.tasksUnavailable",
 		"value": "Task status is unavailable. Try updating again when the workspace is ready."
 	},
@@ -13456,6 +13948,120 @@
 		"ns": "settings.models",
 		"key": "intro",
 		"value": "Enter your API keys to use models from the following providers."
+	},
+	{
+		"pkg": "dsh-client-ui-settings-models",
+		"ns": "settings.models",
+		"key": "auxiliaryModels",
+		"value": "Auxiliary models"
+	},
+	{
+		"pkg": "dsh-client-ui-settings-models",
+		"ns": "settings.models",
+		"key": "auxiliarySettingsFailed",
+		"value": "Could not load model settings."
+	},
+	{
+		"pkg": "dsh-client-ui-settings-models",
+		"ns": "settings.models",
+		"key": "auxiliaryDefaultModel",
+		"value": "Default auxiliary model"
+	},
+	{
+		"pkg": "dsh-client-ui-settings-models",
+		"ns": "settings.models",
+		"key": "auxiliaryAutomatic",
+		"value": "Automatic"
+	},
+	{
+		"pkg": "dsh-client-ui-settings-models",
+		"ns": "settings.models",
+		"key": "auxiliaryUseDefault",
+		"value": "Use auxiliary model"
+	},
+	{
+		"pkg": "dsh-client-ui-settings-models",
+		"ns": "settings.models",
+		"key": "auxiliaryPrimary",
+		"value": "Use primary model"
+	},
+	{
+		"pkg": "dsh-client-ui-settings-models",
+		"ns": "settings.models",
+		"key": "auxiliaryDefault",
+		"value": "Default"
+	},
+	{
+		"pkg": "dsh-client-ui-settings-models",
+		"ns": "settings.models",
+		"key": "auxiliaryUnavailable",
+		"value": "Unavailable"
+	},
+	{
+		"pkg": "dsh-client-ui-settings-models",
+		"ns": "settings.models",
+		"key": "sessionTitleModel",
+		"value": "Session titles"
+	},
+	{
+		"pkg": "dsh-client-ui-settings-models",
+		"ns": "settings.models",
+		"key": "taskModelSummary",
+		"value": "Choose a model and reasoning effort for this task."
+	},
+	{
+		"pkg": "dsh-client-ui-settings-models",
+		"ns": "settings.models",
+		"key": "taskModelHint",
+		"value": "Set the auxiliary model in Settings → Models. The primary model follows your current conversation. Its preview shows the default model’s levels. Choosing an unsupported level stops the task."
+	},
+	{
+		"pkg": "dsh-client-ui-settings-models",
+		"ns": "settings.models",
+		"key": "auxiliaryHint",
+		"value": "Auxiliary models handle tasks like naming conversations and running automatic reviews. To choose a model for one task, open its plugin settings."
+	},
+	{
+		"pkg": "dsh-client-ui-settings-models",
+		"ns": "settings.models",
+		"key": "auxiliaryAutomaticHint",
+		"value": "Automatic follows the profile order and uses the primary model if none are available."
+	},
+	{
+		"pkg": "dsh-client-ui-settings-models",
+		"ns": "settings.models",
+		"key": "timelinePrivacy",
+		"value": "Timeline may send conversation history to another provider."
+	},
+	{
+		"pkg": "dsh-client-ui-settings-models",
+		"ns": "settings.models",
+		"key": "reviewPermission",
+		"value": "This model can approve tool calls with full access."
+	},
+	{
+		"pkg": "dsh-client-ui-settings-models",
+		"ns": "settings.models",
+		"key": "titlePrivacy",
+		"value": "Title requests can go to another provider. With session log upload on, DeepSeek may also receive session events and environment details."
+	},
+	{
+		"pkg": "dsh-client-ui-settings-models",
+		"ns": "settings.models",
+		"key": "auxiliaryConflict",
+		"value": "Model settings changed elsewhere. Reload to see the latest values."
+	},
+	{
+		"pkg": "dsh-client-ui-settings-models",
+		"ns": "settings.models",
+		"key": "auxiliaryPartial",
+		"value": "Some models are unavailable"
+	},
+	{
+		"pkg": "dsh-client-ui-settings-models",
+		"ns": "settings.models",
+		"key": "auxiliaryUnconfirmed",
+		"value": "Could not confirm the change. Reload settings before trying again."
 	},
 	{
 		"pkg": "dsh-client-ui-settings-models",
@@ -14097,7 +14703,7 @@
 		"pkg": "dsh-client-ui-settings-models",
 		"ns": "settings.models",
 		"key": "modelReasoningHelpText",
-		"value": "The API value is sent in the request's reasoning-effort field, such as OpenAI's reasoning_effort. It defaults to the level name; where the model provider's API documentation specifies a different value, follow it. Add Off only for a model that can turn reasoning off; it needs no value, and a value already written in the configuration is kept and sent."
+		"value": "The API value is sent in the request's reasoning-effort field, such as OpenAI's reasoning_effort. It defaults to the level name; where the model provider's API documentation specifies a different value, follow it. Add Off only for a model that can turn reasoning off. Its API value is optional: when empty, the API protocol's own off instruction is sent, if the protocol has one; when set, protocols that accept a value send it as written."
 	},
 	{
 		"pkg": "dsh-client-ui-settings-models",
@@ -14133,7 +14739,7 @@
 		"pkg": "dsh-client-ui-settings-models",
 		"ns": "settings.models",
 		"key": "modelReasoningOffValuePlaceholder",
-		"value": "Turns reasoning off"
+		"value": "Optional"
 	},
 	{
 		"pkg": "dsh-client-ui-settings-models",
@@ -14427,7 +15033,7 @@
 		"pkg": "dsh-client-ui-settings-models",
 		"ns": "settings.models",
 		"key": "welcomeBody",
-		"value": "DeepSeek Harness 0.2 is still in preview, and many areas need continued improvement and refinement. We welcome feedback and suggestions from all developers and users. The new desktop app now targets a broad range of users, while developer-related advanced features can be enabled in the settings. DeepSeek Harness’s product features and plugin APIs are expected to continue rapid iteration and evolution, and will gradually stabilize over time.\n\nWe look forward to exploring the limits of intelligence together with users and developers around the world, building on open-source, reusable, and composable infrastructure. We welcome everyone to bring their ideas to life with DeepSeek Harness and participate in the community to enrich the plugin ecosystem."
+		"value": "DeepSeek Harness is still in preview, and many areas need continued improvement and refinement. We welcome feedback and suggestions from all developers and users. The new desktop app now targets a broad range of users, while developer-related advanced features can be enabled in the settings. DeepSeek Harness’s product features and plugin APIs are expected to continue rapid iteration and evolution, and will gradually stabilize over time.\n\nWe look forward to exploring the limits of intelligence together with users and developers around the world, building on open-source, reusable, and composable infrastructure. We welcome everyone to bring their ideas to life with DeepSeek Harness and participate in the community to enrich the plugin ecosystem."
 	},
 	{
 		"pkg": "dsh-client-ui-settings-models",
@@ -14763,7 +15369,7 @@
 		"pkg": "dsh-client-ui-settings-subagent",
 		"ns": "settings.subagent",
 		"key": "subagentModelSelectionLoadFailed",
-		"value": "Models could not be loaded."
+		"value": "Models could not be loaded"
 	},
 	{
 		"pkg": "dsh-client-ui-settings-subagent",
@@ -14907,7 +15513,13 @@
 		"pkg": "dsh-client-ui-settings-web-search",
 		"ns": "settings.webSearch",
 		"key": "providersFailed",
-		"value": "Couldn't load the provider list, so this menu may be incomplete."
+		"value": "Could not load all options"
+	},
+	{
+		"pkg": "dsh-client-ui-settings-web-search",
+		"ns": "settings.webSearch",
+		"key": "providersLoading",
+		"value": "Loading options…"
 	},
 	{
 		"pkg": "dsh-client-ui-settings-web-search",
@@ -15734,14 +16346,44 @@
 	{
 		"pkg": "dsh-client-ui-sidebar-documentpreview",
 		"ns": "sidebarPdf",
-		"key": "loading",
-		"value": "Rendering document..."
+		"key": "pageFailed",
+		"value": "PDF page {page} could not be displayed"
 	},
 	{
 		"pkg": "dsh-client-ui-sidebar-documentpreview",
 		"ns": "sidebarPdf",
-		"key": "rendering",
-		"value": "Rendering page…"
+		"key": "viewFailedPages",
+		"value": "Pages that could not be displayed: {count}. Click to view."
+	},
+	{
+		"pkg": "dsh-client-ui-sidebar-documentpreview",
+		"ns": "sidebarPdf",
+		"key": "failedPagesTitle",
+		"value": "Pages that could not be displayed"
+	},
+	{
+		"pkg": "dsh-client-ui-sidebar-documentpreview",
+		"ns": "sidebarPdf",
+		"key": "failedPagesDescription",
+		"value": "These pages could not be rendered. Other pages remain available."
+	},
+	{
+		"pkg": "dsh-client-ui-sidebar-documentpreview",
+		"ns": "sidebarPdf",
+		"key": "failedPagesCount",
+		"value": "Pages: {count}"
+	},
+	{
+		"pkg": "dsh-client-ui-sidebar-documentpreview",
+		"ns": "sidebarPdf",
+		"key": "closeDetails",
+		"value": "Close page details"
+	},
+	{
+		"pkg": "dsh-client-ui-sidebar-documentpreview",
+		"ns": "sidebarPdf",
+		"key": "loading",
+		"value": "Rendering document..."
 	},
 	{
 		"pkg": "dsh-client-ui-sidebar-documentpreview",
@@ -15778,144 +16420,6 @@
 		"ns": "sidebarCodePreview",
 		"key": "title",
 		"value": "Code"
-	},
-	{
-		"pkg": "dsh-client-ui-sidebar-documentpreview",
-		"ns": "sidebarCodePreview",
-		"key": "copy",
-		"value": "Copy"
-	},
-	{
-		"pkg": "dsh-client-ui-sidebar-documentpreview",
-		"ns": "sidebarCodePreview",
-		"key": "copied",
-		"value": "Copied"
-	},
-	{
-		"pkg": "dsh-client-ui-sidebar-documentpreview",
-		"ns": "sidebarSourcePreview",
-		"key": "editor",
-		"value": "Code"
-	},
-	{
-		"pkg": "dsh-client-ui-sidebar-documentpreview",
-		"ns": "sidebarSourcePreview",
-		"key": "loading",
-		"value": "Rendering document..."
-	},
-	{
-		"pkg": "dsh-client-ui-sidebar-documentpreview",
-		"ns": "sidebarSourcePreview",
-		"key": "copy",
-		"value": "Copy"
-	},
-	{
-		"pkg": "dsh-client-ui-sidebar-documentpreview",
-		"ns": "sidebarSourcePreview",
-		"key": "copied",
-		"value": "Copied"
-	},
-	{
-		"pkg": "dsh-client-ui-sidebar-documentpreview",
-		"ns": "sidebarSourcePreview",
-		"key": "copyFailed",
-		"value": "Copy failed. Try again."
-	},
-	{
-		"pkg": "dsh-client-ui-sidebar-documentpreview",
-		"ns": "sidebarSourcePreview",
-		"key": "search",
-		"value": "Find in file"
-	},
-	{
-		"pkg": "dsh-client-ui-sidebar-documentpreview",
-		"ns": "sidebarSourcePreview",
-		"key": "find",
-		"value": "Find"
-	},
-	{
-		"pkg": "dsh-client-ui-sidebar-documentpreview",
-		"ns": "sidebarSourcePreview",
-		"key": "next",
-		"value": "Next"
-	},
-	{
-		"pkg": "dsh-client-ui-sidebar-documentpreview",
-		"ns": "sidebarSourcePreview",
-		"key": "previous",
-		"value": "Previous"
-	},
-	{
-		"pkg": "dsh-client-ui-sidebar-documentpreview",
-		"ns": "sidebarSourcePreview",
-		"key": "all",
-		"value": "Select all matches"
-	},
-	{
-		"pkg": "dsh-client-ui-sidebar-documentpreview",
-		"ns": "sidebarSourcePreview",
-		"key": "matchCase",
-		"value": "Match case"
-	},
-	{
-		"pkg": "dsh-client-ui-sidebar-documentpreview",
-		"ns": "sidebarSourcePreview",
-		"key": "regexp",
-		"value": "Regular expression"
-	},
-	{
-		"pkg": "dsh-client-ui-sidebar-documentpreview",
-		"ns": "sidebarSourcePreview",
-		"key": "wholeWord",
-		"value": "Whole word"
-	},
-	{
-		"pkg": "dsh-client-ui-sidebar-documentpreview",
-		"ns": "sidebarSourcePreview",
-		"key": "close",
-		"value": "Close search"
-	},
-	{
-		"pkg": "dsh-client-ui-sidebar-documentpreview",
-		"ns": "sidebarSourcePreview",
-		"key": "currentMatch",
-		"value": "Current match"
-	},
-	{
-		"pkg": "dsh-client-ui-sidebar-documentpreview",
-		"ns": "sidebarSourcePreview",
-		"key": "onLine",
-		"value": "On line"
-	},
-	{
-		"pkg": "dsh-client-ui-sidebar-documentpreview",
-		"ns": "sidebarSourcePreview",
-		"key": "partial",
-		"value": "Search includes loaded content only"
-	},
-	{
-		"pkg": "dsh-client-ui-sidebar-documentpreview",
-		"ns": "sidebarSourcePreview",
-		"key": "highlightFailed",
-		"value": "Syntax highlighting failed to load."
-	},
-	{
-		"pkg": "dsh-client-ui-sidebar-documentpreview",
-		"ns": "sidebarSourcePreview",
-		"key": "selectionLimited",
-		"value": "Selected the first {count} matches only."
-	},
-	{
-		"pkg": "dsh-client-ui-sidebar-documentpreview",
-		"ns": "sidebarSourcePreview",
-		"key": "settings.title",
-		"value": "Enable new file preview"
-	},
-	{
-		"pkg": "dsh-client-ui-sidebar-documentpreview",
-		"ns": "sidebarSourcePreview",
-		"key": "settings.error",
-		"value": "Couldn't save this setting. Try again."
 	},
 	{
 		"pkg": "dsh-client-ui-sidebar-documentpreview",
@@ -18992,6 +19496,12 @@
 	{
 		"pkg": "dsh-client-ui-user-questions",
 		"ns": "question",
+		"key": "wait.rejectCountdown",
+		"value": "Rejecting in {seconds}s"
+	},
+	{
+		"pkg": "dsh-client-ui-user-questions",
+		"ns": "question",
 		"key": "wait.paused",
 		"value": "Paused · {seconds}s remaining"
 	},
@@ -19132,114 +19642,6 @@
 		"ns": "question",
 		"key": "plan.discuss",
 		"value": "Request changes"
-	},
-	{
-		"pkg": "dsh-client-ui-workflow-run",
-		"ns": "workflowRun",
-		"key": "run.title",
-		"value": "{name}"
-	},
-	{
-		"pkg": "dsh-client-ui-workflow-run",
-		"ns": "workflowRun",
-		"key": "run.members.one",
-		"value": "{count} member"
-	},
-	{
-		"pkg": "dsh-client-ui-workflow-run",
-		"ns": "workflowRun",
-		"key": "run.members.other",
-		"value": "{count} members"
-	},
-	{
-		"pkg": "dsh-client-ui-workflow-run",
-		"ns": "workflowRun",
-		"key": "run.empty",
-		"value": "No members started"
-	},
-	{
-		"pkg": "dsh-client-ui-workflow-run",
-		"ns": "workflowRun",
-		"key": "phase.unassigned",
-		"value": "Unphased"
-	},
-	{
-		"pkg": "dsh-client-ui-workflow-run",
-		"ns": "workflowRun",
-		"key": "phase.empty",
-		"value": "Empty phase name"
-	},
-	{
-		"pkg": "dsh-client-ui-workflow-run",
-		"ns": "workflowRun",
-		"key": "statusCount.running",
-		"value": "Running {count}"
-	},
-	{
-		"pkg": "dsh-client-ui-workflow-run",
-		"ns": "workflowRun",
-		"key": "statusCount.completed",
-		"value": "Completed {count}"
-	},
-	{
-		"pkg": "dsh-client-ui-workflow-run",
-		"ns": "workflowRun",
-		"key": "statusCount.failed",
-		"value": "Failed {count}"
-	},
-	{
-		"pkg": "dsh-client-ui-workflow-run",
-		"ns": "workflowRun",
-		"key": "statusCount.cancelled",
-		"value": "Cancelled {count}"
-	},
-	{
-		"pkg": "dsh-client-ui-workflow-run",
-		"ns": "workflowRun",
-		"key": "statusCount.interrupted",
-		"value": "Interrupted {count}"
-	},
-	{
-		"pkg": "dsh-client-ui-workflow-run",
-		"ns": "workflowRun",
-		"key": "member.empty",
-		"value": "Empty member name"
-	},
-	{
-		"pkg": "dsh-client-ui-workflow-run",
-		"ns": "workflowRun",
-		"key": "member.open",
-		"value": "Open {name}"
-	},
-	{
-		"pkg": "dsh-client-ui-workflow-run",
-		"ns": "workflowRun",
-		"key": "status.running",
-		"value": "Running"
-	},
-	{
-		"pkg": "dsh-client-ui-workflow-run",
-		"ns": "workflowRun",
-		"key": "status.completed",
-		"value": "Completed"
-	},
-	{
-		"pkg": "dsh-client-ui-workflow-run",
-		"ns": "workflowRun",
-		"key": "status.failed",
-		"value": "Failed"
-	},
-	{
-		"pkg": "dsh-client-ui-workflow-run",
-		"ns": "workflowRun",
-		"key": "status.cancelled",
-		"value": "Cancelled"
-	},
-	{
-		"pkg": "dsh-client-ui-workflow-run",
-		"ns": "workflowRun",
-		"key": "status.interrupted",
-		"value": "Interrupted"
 	},
 	{
 		"pkg": "dsh-client-ui-workspace",
@@ -19473,7 +19875,7 @@
 		"pkg": "dsh-client-ui-workspace",
 		"ns": "workspace",
 		"key": "search.placeholder",
-		"value": "Search session names"
+		"value": "Search sessions"
 	},
 	{
 		"pkg": "dsh-client-ui-workspace",
@@ -19502,8 +19904,14 @@
 	{
 		"pkg": "dsh-client-ui-workspace",
 		"ns": "workspace",
-		"key": "search.hasMore",
-		"value": "Showing the first {n} results. Narrow your search."
+		"key": "search.more",
+		"value": "More"
+	},
+	{
+		"pkg": "dsh-client-ui-workspace",
+		"ns": "workspace",
+		"key": "search.metadataOnly",
+		"value": "Search covers only session titles, workspaces, and session IDs."
 	},
 	{
 		"pkg": "dsh-client-ui-workspace",
@@ -19532,12 +19940,6 @@
 	{
 		"pkg": "dsh-client-ui-workspace",
 		"ns": "workspace",
-		"key": "conflict.named",
-		"value": "A workspace named “{name}” already exists."
-	},
-	{
-		"pkg": "dsh-client-ui-workspace",
-		"ns": "workspace",
 		"key": "folderError.title",
 		"value": "Couldn’t open folder"
 	},
@@ -19552,12 +19954,6 @@
 		"ns": "workspace",
 		"key": "rename",
 		"value": "Rename"
-	},
-	{
-		"pkg": "dsh-client-ui-workspace",
-		"ns": "workspace",
-		"key": "rename.workspace.title",
-		"value": "Rename workspace"
 	},
 	{
 		"pkg": "dsh-client-ui-workspace",
@@ -20064,6 +20460,636 @@
 		"value": "{t} ago"
 	},
 	{
+		"pkg": "dsh-client-ui-workspace",
+		"ns": "workspace",
+		"key": "project.edit",
+		"value": "Edit workspace…"
+	},
+	{
+		"pkg": "dsh-client-ui-workspace",
+		"ns": "workspace",
+		"key": "project.edit.title",
+		"value": "Edit workspace"
+	},
+	{
+		"pkg": "dsh-client-ui-workspace",
+		"ns": "workspace",
+		"key": "project.field.folders",
+		"value": "Folders"
+	},
+	{
+		"pkg": "dsh-client-ui-workspace",
+		"ns": "workspace",
+		"key": "project.field.foldersHint",
+		"value": "Folder changes apply to every session in this workspace. Existing sessions use the new folders from their next turn."
+	},
+	{
+		"pkg": "dsh-client-ui-workspace",
+		"ns": "workspace",
+		"key": "project.folder.main",
+		"value": "Main folder"
+	},
+	{
+		"pkg": "dsh-client-ui-workspace",
+		"ns": "workspace",
+		"key": "project.folder.makeMain",
+		"value": "Set as main folder"
+	},
+	{
+		"pkg": "dsh-client-ui-workspace",
+		"ns": "workspace",
+		"key": "project.folder.remove",
+		"value": "Remove {name}"
+	},
+	{
+		"pkg": "dsh-client-ui-workspace",
+		"ns": "workspace",
+		"key": "project.folder.add",
+		"value": "Add folder"
+	},
+	{
+		"pkg": "dsh-client-ui-workspace",
+		"ns": "workspace",
+		"key": "project.folder.unavailable",
+		"value": "Unavailable"
+	},
+	{
+		"pkg": "dsh-client-ui-workspace",
+		"ns": "workspace",
+		"key": "project.folder.unavailableReason",
+		"value": "This folder is missing or is not a folder"
+	},
+	{
+		"pkg": "dsh-client-ui-workspace",
+		"ns": "workspace",
+		"key": "project.error.foldersUnavailable",
+		"value": "A folder marked Unavailable is missing or is not a folder. Remove it and try again."
+	},
+	{
+		"pkg": "dsh-client-ui-workspace",
+		"ns": "workspace",
+		"key": "project.error.foldersInvalid",
+		"value": "A folder in the list is missing or is not a folder. Remove it and try again."
+	},
+	{
+		"pkg": "dsh-client-ui-workspace",
+		"ns": "workspace",
+		"key": "project.error.gone",
+		"value": "This workspace no longer exists."
+	},
+	{
+		"pkg": "dsh-client-ui-workspace",
+		"ns": "workspace",
+		"key": "project.error.saveFailed",
+		"value": "Could not save the workspace. Try again."
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "settings.retainOnArchive.title",
+		"value": "Keep worktrees when archiving"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "settings.retainOnArchive.description",
+		"value": "When on, archiving a Session keeps the worktree it created; when off, a clean, unreferenced worktree is removed while its branch and commits remain."
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "settings.unavailable",
+		"value": "Worktree settings are unavailable."
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "settings.readOnly",
+		"value": "This deployment stores settings read-only."
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "settings.saveFailed",
+		"value": "The deployment did not accept these values; they were left for you to correct."
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "settings.save",
+		"value": "Save"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "settings.saving",
+		"value": "Saving…"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "worktree.label",
+		"value": "New worktree"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "worktree.hint",
+		"value": "Run this Session in its own worktree: sending creates a new branch from the chosen one, so changes and commits leave the project directory alone"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "worktree.blocked.outside-writable-root",
+		"value": "The Git data of this workspace is outside the writable directories, as when the workspace is itself a worktree, so it cannot use a worktree yet"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "worktree.blocked.read-only",
+		"value": "A read-only Session cannot use a worktree"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "worktree.base",
+		"value": "From {branch}"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "worktree.baseHead",
+		"value": "From the current HEAD"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "worktree.currentBranch",
+		"value": "Current"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "worktree.currentBranchTip",
+		"value": "Current branch: {branch}"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "worktree.detached",
+		"value": "Not on a branch"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "worktree.detachedTip",
+		"value": "Not on a branch · {commit}"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "worktree.pinned",
+		"value": "Current and remote default branches"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "worktree.remoteDefault",
+		"value": "Remote default"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "worktree.remoteGroup",
+		"value": "Remote · {remote}"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "worktree.namedTip",
+		"value": "New branch {name} from {branch}"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "worktree.namedTipHead",
+		"value": "New branch {name} from the current HEAD"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "worktree.name.add",
+		"value": "Name the new branch…"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "worktree.name.label",
+		"value": "New branch name"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "worktree.name.auto",
+		"value": "Generated"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "bases.search",
+		"value": "Search branches"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "bases.loading",
+		"value": "Reading branches…"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "bases.empty",
+		"value": "No matching branches"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "bases.local",
+		"value": "Local branches"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "bases.failed",
+		"value": "Branches could not be read"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "bases.retry",
+		"value": "Retry"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "nameDialog.title",
+		"value": "Name the new branch"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "nameDialog.retryTitle",
+		"value": "Rename the branch"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "nameDialog.field",
+		"value": "Branch name"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "nameDialog.hint",
+		"value": "The first message creates this branch from {branch}; the worktree directory takes its name"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "nameDialog.hintHead",
+		"value": "The first message creates this branch from the current HEAD; the worktree directory takes its name"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "nameDialog.prefixOnly",
+		"value": "Type a name after the prefix"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "nameDialog.prefix",
+		"value": "Start with {prefix}"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "nameDialog.auto",
+		"value": "Use a generated name"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "nameDialog.cancel",
+		"value": "Cancel"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "nameDialog.confirm",
+		"value": "Save"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "nameDialog.retry",
+		"value": "Retry"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "nameDialog.close",
+		"value": "Close"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "branchName.empty",
+		"value": "Enter a branch name"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "branchName.space",
+		"value": "Branch names cannot contain spaces"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "branchName.character",
+		"value": "Branch names cannot contain ~ ^ : ? * [ or \\"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "branchName.leading-dash",
+		"value": "Branch names cannot start with “-”"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "branchName.leading-slash",
+		"value": "Branch names cannot start with “/”"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "branchName.trailing-slash",
+		"value": "Branch names cannot end with “/”"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "branchName.double-slash",
+		"value": "Branch names cannot contain “//”"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "branchName.double-dot",
+		"value": "Branch names cannot contain “..”"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "branchName.trailing-dot",
+		"value": "Branch names cannot end with “.”"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "branchName.at",
+		"value": "A branch cannot be named “@”"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "branchName.at-brace",
+		"value": "Branch names cannot contain “@{”"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "branchName.dot-segment",
+		"value": "No part between slashes can start with “.”"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "branchName.lock-segment",
+		"value": "No part between slashes can end with “.lock”"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "branchName.exists",
+		"value": "A branch named {name} already exists"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "branchName.invalid",
+		"value": "Git does not accept this branch name"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "creation.title",
+		"value": "Creating the worktree"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "creation.failed",
+		"value": "The worktree could not be created"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "creation.stopped",
+		"value": "Worktree creation stopped"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "creation.fetch",
+		"value": "Fetch {branch}"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "creation.prepare",
+		"value": "Create the branch"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "creation.checkout",
+		"value": "Check out files"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "creation.details",
+		"value": "More details"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "creation.branch",
+		"value": "Branch"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "creation.base",
+		"value": "From"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "creation.head",
+		"value": "Current HEAD"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "creation.error",
+		"value": "Reason"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "creation.waiting",
+		"value": "The message is sent once the worktree exists"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "creation.retry",
+		"value": "Retry"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "creation.useFetched",
+		"value": "Use the last fetched version"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "creation.rename",
+		"value": "Rename"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "creation.skip",
+		"value": "Continue without a worktree"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "creation.cancel",
+		"value": "Cancel"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "missing.title",
+		"value": "The worktree is unavailable"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "missing.unknown",
+		"value": "Worktree restoration is incomplete and branch {branch} cannot be inspected. Resolve the restoration error and retry, or continue in the project."
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "missing.kept",
+		"value": "The worktree of branch {branch} can be restored at its original location. Uncommitted changes from before the removal cannot be recovered"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "missing.recreated",
+		"value": "Branch {branch} was removed too. Restoring creates it again at the commit the worktree started from, without later commits or uncommitted changes"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "missing.restore",
+		"value": "Restore worktree"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "missing.leave",
+		"value": "Continue in the project"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "missing.waiting",
+		"value": "The message is sent after you restore the worktree or continue in the project"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "restoration.title",
+		"value": "Restoring the worktree"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "restoration.prepare",
+		"value": "Prepare the worktree"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "toast.archiveCleanupScheduled",
+		"value": "Archived; the worktree will be cleaned up"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "toast.archiveCleanupFailed",
+		"value": "Archived; worktree cleanup failed. The branch is retained. Check the worktree."
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "toast.worktreeFailed",
+		"value": "The worktree option could not change"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "toast.worktreeStarted",
+		"value": "This Session has started, so it can no longer use a worktree"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "toast.restored",
+		"value": "Worktree restored"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "list.worktreeFrom",
+		"value": "Worktree · from {base}"
+	},
+	{
+		"pkg": "dsh-client-ui-worktree",
+		"ns": "worktreeUi",
+		"key": "toast.leaveFailed",
+		"value": "Could not switch to the project directory; try again"
+	},
+	{
 		"pkg": "dsh-cua",
 		"ns": "cuaActions",
 		"key": "row.title",
@@ -20480,6 +21506,36 @@
 	{
 		"pkg": "dsh-cua",
 		"ns": "cuaPermissions",
+		"key": "computerUse",
+		"value": "Computer use"
+	},
+	{
+		"pkg": "dsh-cua",
+		"ns": "cuaPermissions",
+		"key": "computerUseDescription",
+		"value": "Allow the agent to directly control applications on your computer."
+	},
+	{
+		"pkg": "dsh-cua",
+		"ns": "cuaPermissions",
+		"key": "enableComputerUse",
+		"value": "Enable computer use"
+	},
+	{
+		"pkg": "dsh-cua",
+		"ns": "cuaPermissions",
+		"key": "failedEnable",
+		"value": "Could not enable"
+	},
+	{
+		"pkg": "dsh-cua",
+		"ns": "cuaPermissions",
+		"key": "failedDisable",
+		"value": "Could not disable"
+	},
+	{
+		"pkg": "dsh-cua",
+		"ns": "cuaPermissions",
 		"key": "intro",
 		"value": "Automate actions in apps you choose, often in the background without bringing them to the foreground. {caution}"
 	},
@@ -20874,6 +21930,84 @@
 		"value": "Finished"
 	},
 	{
+		"pkg": "dsh-cua",
+		"ns": "cuaPermissions",
+		"key": "firstUse.title",
+		"value": "New feature: computer use"
+	},
+	{
+		"pkg": "dsh-cua",
+		"ns": "cuaPermissions",
+		"key": "firstUse.lead",
+		"value": "DeepSeek Harness can now operate desktop apps for you."
+	},
+	{
+		"pkg": "dsh-cua",
+		"ns": "cuaPermissions",
+		"key": "firstUse.macosPermissions",
+		"value": "Computer use needs the Accessibility and Screen Recording permissions. Open Plugin settings and grant them before you start."
+	},
+	{
+		"pkg": "dsh-cua",
+		"ns": "cuaPermissions",
+		"key": "firstUse.approvalLabel",
+		"value": "Per-app approval"
+	},
+	{
+		"pkg": "dsh-cua",
+		"ns": "cuaPermissions",
+		"key": "firstUse.approvalBody",
+		"value": "You'll be asked to approve any app before the agent accesses it."
+	},
+	{
+		"pkg": "dsh-cua",
+		"ns": "cuaPermissions",
+		"key": "firstUse.backgroundLabel",
+		"value": "Background first"
+	},
+	{
+		"pkg": "dsh-cua",
+		"ns": "cuaPermissions",
+		"key": "firstUse.backgroundBody",
+		"value": "Actions run in the background whenever possible and won't take over your mouse or keyboard unless you allow it."
+	},
+	{
+		"pkg": "dsh-cua",
+		"ns": "cuaPermissions",
+		"key": "firstUse.stopLabel",
+		"value": "Stop anytime"
+	},
+	{
+		"pkg": "dsh-cua",
+		"ns": "cuaPermissions",
+		"key": "firstUse.stopBody",
+		"value": "Pressing Stop in the conversation stops all operations."
+	},
+	{
+		"pkg": "dsh-cua",
+		"ns": "cuaPermissions",
+		"key": "firstUse.settingsHint",
+		"value": "In Plugins → Computer use, you can turn this feature on or off and configure app permissions and preferences."
+	},
+	{
+		"pkg": "dsh-cua",
+		"ns": "cuaPermissions",
+		"key": "firstUse.openSettings",
+		"value": "Plugin settings"
+	},
+	{
+		"pkg": "dsh-cua",
+		"ns": "cuaPermissions",
+		"key": "firstUse.acknowledge",
+		"value": "Got it"
+	},
+	{
+		"pkg": "dsh-cua",
+		"ns": "cuaPermissions",
+		"key": "firstUse.acknowledgeCountdown",
+		"value": "Got it ({seconds}s)"
+	},
+	{
 		"pkg": "dsh-deepseek-chat-import",
 		"ns": "deepseekChatImport",
 		"key": "settings.title",
@@ -21230,14 +22364,8 @@
 	{
 		"pkg": "dsh-experimental-client-ui-cot-translation",
 		"ns": "cotTranslation",
-		"key": "deepseekAccount",
-		"value": "DeepSeek Flash — account (paid)"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-cot-translation",
-		"ns": "cotTranslation",
-		"key": "deepseekOfficial",
-		"value": "DeepSeek Flash — official API (paid)"
+		"key": "selectedModel",
+		"value": "Selected model"
 	},
 	{
 		"pkg": "dsh-experimental-client-ui-cot-translation",
@@ -21249,13 +22377,25 @@
 		"pkg": "dsh-experimental-client-ui-cot-translation",
 		"ns": "cotTranslation",
 		"key": "providerUnavailable",
-		"value": "This provider is unavailable. Configure your DeepSeek account or official API provider, or choose an available service."
+		"value": "The model service is disabled. Choose Bing or Google, or enable the model service."
 	},
 	{
 		"pkg": "dsh-experimental-client-ui-cot-translation",
 		"ns": "cotTranslation",
-		"key": "paidNotice",
-		"value": "Each uncached fragment sends a separate paid DeepSeek Flash request through the selected account or official API credentials. Reopening reasoning reuses saved results; changing the provider, language, source text, or request settings may send a new paid request."
+		"key": "modelFailed",
+		"value": "Model translation failed. Showing the original. Check your credentials and the translation model in cordis.patch.yml."
+	},
+	{
+		"pkg": "dsh-experimental-client-ui-cot-translation",
+		"ns": "cotTranslation",
+		"key": "modelNotice",
+		"value": "Each uncached fragment is sent in a separate request to the translation model you choose on this page. The model provider may charge for these requests. Reopening reasoning reuses saved results when the text, languages, model and request settings match."
+	},
+	{
+		"pkg": "dsh-experimental-client-ui-cot-translation",
+		"ns": "cotTranslation",
+		"key": "modelHint",
+		"value": "Translation model settings apply only after you choose “{selectedModel}” as the translation service and save."
 	},
 	{
 		"pkg": "dsh-experimental-client-ui-cot-translation",
@@ -21404,24 +22544,6 @@
 	{
 		"pkg": "dsh-experimental-client-ui-forge",
 		"ns": "forgePanel",
-		"key": "settings.retainOnArchive.title",
-		"value": "Keep worktrees when archiving"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "settings.retainOnArchive.description",
-		"value": "When on, archiving a Session keeps the worktree it created; when off, a clean, unreferenced worktree is removed while its branch and commits remain."
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "settings.unavailable",
-		"value": "Worktree settings are unavailable."
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
 		"key": "settings.readOnly",
 		"value": "This deployment stores settings read-only."
 	},
@@ -21550,18 +22672,6 @@
 		"ns": "forgePanel",
 		"key": "hosts.taken.gitlab",
 		"value": "The GitLab component already uses {host}"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "toast.archiveCleanupScheduled",
-		"value": "Archived; the worktree will be cleaned up"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "toast.archiveCleanupFailed",
-		"value": "Archived; worktree cleanup failed. The branch is retained. Check the worktree."
 	},
 	{
 		"pkg": "dsh-experimental-client-ui-forge",
@@ -22060,12 +23170,6 @@
 		"ns": "forgePanel",
 		"key": "change.state.unknown",
 		"value": "Unknown"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "list.worktree",
-		"value": "In its own worktree"
 	},
 	{
 		"pkg": "dsh-experimental-client-ui-forge",
@@ -23690,138 +24794,6 @@
 	{
 		"pkg": "dsh-experimental-client-ui-forge",
 		"ns": "forgePanel",
-		"key": "worktree.label",
-		"value": "New worktree"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "worktree.hint",
-		"value": "Run this Session in its own worktree: sending creates a new branch from the chosen one, so changes and commits leave the project directory alone"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "worktree.blocked.outside-writable-root",
-		"value": "The Git data of this workspace is outside the writable directories, as when the workspace is itself a worktree, so it cannot use a worktree yet"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "worktree.blocked.read-only",
-		"value": "A read-only Session cannot use a worktree"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "worktree.base",
-		"value": "From {branch}"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "worktree.baseHead",
-		"value": "From the current HEAD"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "worktree.currentBranch",
-		"value": "Current"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "worktree.currentBranchTip",
-		"value": "Current branch: {branch}"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "worktree.detachedTip",
-		"value": "Not on a branch · {commit}"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "creation.title",
-		"value": "Creating the worktree"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "creation.failed",
-		"value": "The worktree could not be created"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "creation.prepare",
-		"value": "Create the branch"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "creation.checkout",
-		"value": "Check out files"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "creation.details",
-		"value": "More details"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "creation.branch",
-		"value": "Branch"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "creation.base",
-		"value": "From"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "creation.head",
-		"value": "Current HEAD"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "creation.error",
-		"value": "Reason"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "creation.skip",
-		"value": "Continue without a worktree"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "creation.cancel",
-		"value": "Cancel"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "creation.stopped",
-		"value": "Worktree creation stopped"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "creation.retry",
-		"value": "Retry"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
 		"key": "diff.loading",
 		"value": "Reading changes…"
 	},
@@ -23834,290 +24806,8 @@
 	{
 		"pkg": "dsh-experimental-client-ui-forge",
 		"ns": "forgePanel",
-		"key": "worktree.pinned",
-		"value": "Current and remote default branches"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "worktree.remoteDefault",
-		"value": "Remote default"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "worktree.remoteGroup",
-		"value": "Remote · {remote}"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "worktree.namedTip",
-		"value": "New branch {name} from {branch}"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "worktree.namedTipHead",
-		"value": "New branch {name} from the current HEAD"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "worktree.name.add",
-		"value": "Name the new branch…"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "worktree.name.label",
-		"value": "New branch name"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "worktree.name.auto",
-		"value": "Generated"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "nameDialog.title",
-		"value": "Name the new branch"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "nameDialog.retryTitle",
-		"value": "Rename the branch"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "nameDialog.field",
-		"value": "Branch name"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "nameDialog.hint",
-		"value": "The first message creates this branch from {branch}; the worktree directory takes its name"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "nameDialog.hintHead",
-		"value": "The first message creates this branch from the current HEAD; the worktree directory takes its name"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "nameDialog.prefixOnly",
-		"value": "Type a name after the prefix"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "nameDialog.prefix",
-		"value": "Start with {prefix}"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "nameDialog.auto",
-		"value": "Use a generated name"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "nameDialog.cancel",
-		"value": "Cancel"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "nameDialog.confirm",
-		"value": "Save"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "nameDialog.retry",
-		"value": "Retry"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "nameDialog.close",
-		"value": "Close"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "branchName.empty",
-		"value": "Enter a branch name"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "branchName.space",
-		"value": "Branch names cannot contain spaces"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "branchName.character",
-		"value": "Branch names cannot contain ~ ^ : ? * [ or \\"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "branchName.leading-dash",
-		"value": "Branch names cannot start with “-”"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "branchName.leading-slash",
-		"value": "Branch names cannot start with “/”"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "branchName.trailing-slash",
-		"value": "Branch names cannot end with “/”"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "branchName.double-slash",
-		"value": "Branch names cannot contain “//”"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "branchName.double-dot",
-		"value": "Branch names cannot contain “..”"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "branchName.trailing-dot",
-		"value": "Branch names cannot end with “.”"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "branchName.at",
-		"value": "A branch cannot be named “@”"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "branchName.at-brace",
-		"value": "Branch names cannot contain “@{”"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "branchName.dot-segment",
-		"value": "No part between slashes can start with “.”"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "branchName.lock-segment",
-		"value": "No part between slashes can end with “.lock”"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "branchName.exists",
-		"value": "A branch named {name} already exists"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "branchName.invalid",
-		"value": "Git does not accept this branch name"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "creation.fetch",
-		"value": "Fetch {branch}"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "creation.useFetched",
-		"value": "Use the last fetched version"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "creation.rename",
-		"value": "Rename"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "creation.waiting",
-		"value": "The message is sent once the worktree exists"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
 		"key": "missing.title",
 		"value": "The worktree is unavailable"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "missing.unknown",
-		"value": "Worktree restoration is incomplete and branch {branch} cannot be inspected. Resolve the restoration error and retry, or continue in the project."
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "missing.kept",
-		"value": "The worktree of branch {branch} can be restored at its original location. Uncommitted changes from before the removal cannot be recovered"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "missing.recreated",
-		"value": "Branch {branch} was removed too. Restoring creates it again at the commit the worktree started from, without later commits or uncommitted changes"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "missing.restore",
-		"value": "Restore worktree"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "missing.leave",
-		"value": "Continue in the project"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "missing.waiting",
-		"value": "The message is sent after you restore the worktree or continue in the project"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "restoration.title",
-		"value": "Restoring the worktree"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "restoration.prepare",
-		"value": "Prepare the worktree"
 	},
 	{
 		"pkg": "dsh-experimental-client-ui-forge",
@@ -24254,12 +24944,6 @@
 	{
 		"pkg": "dsh-experimental-client-ui-forge",
 		"ns": "forgePanel",
-		"key": "toast.worktreeStarted",
-		"value": "This Session has started, so it can no longer use a worktree"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
 		"key": "toast.restored",
 		"value": "Worktree restored"
 	},
@@ -24268,12 +24952,6 @@
 		"ns": "forgePanel",
 		"key": "toast.restoreFailed",
 		"value": "The worktree could not be restored: {message}"
-	},
-	{
-		"pkg": "dsh-experimental-client-ui-forge",
-		"ns": "forgePanel",
-		"key": "toast.leaveFailed",
-		"value": "Could not switch to the project directory; try again"
 	},
 	{
 		"pkg": "dsh-experimental-client-ui-forge",
@@ -28382,8 +29060,8 @@
 	{
 		"pkg": "dsh-experimental-liveshare",
 		"ns": "liveshare",
-		"key": "viewer.writeUnavailableNote",
-		"value": "The owner granted writing, but this session cannot be driven right now; sending becomes available once it is prepared."
+		"key": "viewer.driveUnavailableNote",
+		"value": "This shared session cannot accept messages right now; refresh the page and try again, and contact the owner if it keeps failing"
 	},
 	{
 		"pkg": "dsh-experimental-liveshare",
@@ -28827,7 +29505,7 @@
 		"pkg": "dsh-experimental-liveshare",
 		"ns": "liveshare",
 		"key": "viewer.reason.source-write-unavailable",
-		"value": "This Host could not confine the shared Session, so it cannot drive it"
+		"value": "This Host has not finished setting up the shared session’s execution limits, so it cannot drive it right now; try again later, and contact the owner if it keeps failing"
 	},
 	{
 		"pkg": "dsh-experimental-liveshare",
@@ -30033,7 +30711,7 @@
 		"pkg": "dsh-timeline",
 		"ns": "timeline",
 		"key": "reportsEnabledHint",
-		"value": "Reports are written in the background by the session’s model and use extra tokens. Saved reports stay available when this is off."
+		"value": "The report model receives conversation context and uses extra tokens. Saved reports stay available when this is off."
 	},
 	{
 		"pkg": "dsh-timeline",
@@ -30237,7 +30915,7 @@
 		"pkg": "dsh-timeline",
 		"ns": "timeline",
 		"key": "basePromptHint",
-		"value": "Keep progress short and useful. Summaries run in the background with the session’s provider and model."
+		"value": "Describe what to emphasize in reports at every level."
 	},
 	{
 		"pkg": "dsh-timeline",

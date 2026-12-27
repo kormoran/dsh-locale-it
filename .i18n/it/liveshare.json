@@ -131,7 +131,6 @@
 	"viewer.title": "Sessione Liveshare in sola lettura",
 	"viewer.sharedBy": "Condivisa da {owner} · {title}",
 	"viewer.readonlyNote": "Sola lettura: puoi guidare questa sessione, ma leggi solo i file nell'ambito della condivisione e non modifichi nulla.",
-	"viewer.writeUnavailableNote": "Il proprietario ha concesso la scrittura, ma questa sessione non può essere guidata in questo momento; l'invio sarà disponibile quando sarà preparata.",
 	"viewer.model.title": "Il modello su cui gira questa sessione, scelto dal proprietario che l'ha condivisa",
 	"viewer.model.locked": "Chi guarda non può cambiare il modello",
 	"viewer.permission.title": "Il permesso della sessione che questa condivisione porta, impostato dal proprietario",
@@ -205,7 +204,7 @@
 	"viewer.reason.fork-ceiling-uninstalled": "Questo host non ha installato i limiti di esecuzione in sola lettura",
 	"viewer.reason.fork-prepare-failed": "L'host non è riuscito a preparare questa diramazione, quindi l'azione non è stata eseguita",
 	"viewer.reason.share-not-writable": "Il proprietario non consente la scrittura su questa sessione",
-	"viewer.reason.source-write-unavailable": "Questo host non è riuscito a confinare la sessione condivisa, quindi non può guidarla",
+	"viewer.reason.source-write-unavailable": "Questo host non ha ancora completato la configurazione dei limiti di esecuzione della sessione condivisa, quindi non può guidarla in questo momento; riprova più tardi e contatta il proprietario se il problema persiste",
 	"viewer.reason.prompt-identity-missing": "Questo invio non portava un'identità di richiesta da attribuire, quindi l'host non l'ha eseguito",
 	"viewer.reason.viewer-not-authorized": "Il tuo account non ha più accesso a questa condivisione",
 	"viewer.reason.liveshare/read-only": "Questa sessione è fuori dalla condivisione che possiedi, quindi non è stata scritta",
@@ -224,5 +223,6 @@
 	"manage.reconnectStopped": "Riconnessione automatica interrotta",
 	"manage.reconnectFailed": "Impossibile riconnettersi. Riprova.",
 	"viewer.pluginUnsupported": "Il plugin {plugin} non è disponibile in questa condivisione; alcune funzionalità non sono disponibili.",
-	"viewer.dismiss": "Ignora"
+	"viewer.dismiss": "Ignora",
+	"viewer.driveUnavailableNote": "Questa sessione condivisa non può accettare messaggi in questo momento; ricarica la pagina e riprova, e contatta il proprietario se il problema persiste"
 }

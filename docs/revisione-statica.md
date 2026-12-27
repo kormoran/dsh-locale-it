@@ -1,6 +1,6 @@
 # Revisione statica del language pack
 
-Analisi condotta sulla baseline 0.2.x (3.426 stringhe, 69 dizionari); i conteggi delle sezioni seguenti si riferiscono a quella versione. La baseline 0.3.0-rc.1 (5.104 stringhe, 88 dizionari) è tradotta al 100% e questa revisione va ricalcolata.
+Analisi condotta sulla baseline 0.2.x (3.426 stringhe, 69 dizionari); i conteggi delle sezioni seguenti si riferiscono a quella versione. La baseline 0.4.0-rc.1 (5.217 stringhe, 88 dizionari) è tradotta al 100% e questa revisione va ricalcolata.
 
 ## 1. Etichette che possono sbordare
 

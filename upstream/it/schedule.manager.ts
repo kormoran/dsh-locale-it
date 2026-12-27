@@ -2,7 +2,7 @@
  * Italian dictionary for the "schedule.manager" namespace, owned by
  * @deepseek-ai/dsh-client-ui-schedule.
  *
- * 155 keys. The shipped dictionaries are typed against the Chinese
+ * 159 keys. The shipped dictionaries are typed against the Chinese
  * key set, so this module must stay complete for the namespace: TypeScript
  * checks every shipped language against it.
  */
@@ -17,14 +17,14 @@ export const it = {
 	"host.createError": "Impossibile creare l'attività. I tuoi dati sono conservati; riprova.",
 	"host.notFuture": "Scegli una pianificazione futura; modifica l'orario dell'attività prima di riprenderla",
 	"host.invalidRule": "Controlla la regola e il fuso orario",
-	"host.target": "Esegui in",
-	"host.targetNewOnce": "Crea una sessione e riutilizzala",
-	"host.targetNew": "Nuova sessione per ogni esecuzione",
+	"host.target": "Sessione",
+	"host.targetNewOnce": "Crea e riutilizza",
+	"host.targetNew": "Nuova per ogni esecuzione",
 	"host.latestConversation": "Ultima sessione di esecuzione",
 	"host.currentConversation": "Sessione collegata corrente",
 	"host.targetNewOnceHelp": "Creala alla prima esecuzione e continua a usarla",
 	"host.targetNewHelp": "Crea una sessione separata per ogni esecuzione",
-	"host.project": "Workspace collegato",
+	"host.project": "Workspace",
 	"host.defaultProject": "Workspace predefinito",
 	"host.ungrouped": "Senza gruppo",
 	"host.interval": "Intervallo",
@@ -90,9 +90,9 @@ export const it = {
 	"delivery.retention": "Regole di conservazione",
 	"delivery.retentionBounds": "Ogni attività conserva fino a {records} record di consegna degli ultimi {days} giorni.",
 	"delivery.retentionExplanation": "Quando viene salvato un nuovo record, i record più vecchi oltre questi limiti vengono cancellati automaticamente. La cancellazione dei record non interrompe l'attività.",
-	"detail.name": "Nome dell'attività di automazione",
+	"detail.name": "Nome",
 	"detail.namePlaceholder": "Ad es. Riepilogo di lettura quotidiano",
-	"detail.instruction": "Istruzioni dell'attività di automazione",
+	"detail.instruction": "Istruzione",
 	"detail.instructionPlaceholder": "Descrivi l'attività e il risultato. Ad es. Riassumi la mia lista di lettura con i link alle fonti.",
 	"detail.session": "Sessione collegata",
 	"detail.openSession": "Sessione collegata: apri la sessione collegata",
@@ -162,4 +162,8 @@ export const it = {
 	"card.open": "Apri",
 	"card.openLabel": "Apri i dettagli dell'attività: {title}",
 	"card.deleted": "Eliminata",
+	"host.createTitle": "Nuova attività automatica",
+	"host.cancelCreate": "Annulla",
+	"host.location": "Posizione di esecuzione",
+	"host.projectMissing": "Workspace eliminato",
 } as const

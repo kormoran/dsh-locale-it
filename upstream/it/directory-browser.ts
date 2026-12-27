@@ -7,7 +7,7 @@
  * checks every shipped language against it.
  */
 export const it = {
-	"browser.title": "Seleziona la cartella del workspace",
+	"browser.title": "Seleziona cartella",
 	"browser.home": "Home",
 	"browser.newFolder": "Nuova cartella",
 	"browser.folderName": "Nome della cartella",

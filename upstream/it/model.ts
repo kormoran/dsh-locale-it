@@ -2,7 +2,7 @@
  * Italian dictionary for the "model" namespace, owned by
  * @deepseek-ai/dsh-client-ui-model-selection.
  *
- * 23 keys. The shipped dictionaries are typed against the Chinese
+ * 24 keys. The shipped dictionaries are typed against the Chinese
  * key set, so this module must stay complete for the namespace: TypeScript
  * checks every shipped language against it.
  */
@@ -30,4 +30,5 @@ export const it = {
 	"search.empty": "Nessun modello corrispondente.",
 	"empty.models": "Nessun modello disponibile.",
 	"empty.efforts": "Questo modello non offre livelli di ragionamento.",
+	"trigger.team": "Team",
 } as const

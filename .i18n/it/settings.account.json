@@ -52,5 +52,11 @@
 	"topUp": "Ricarica",
 	"quotaTitle": "Nessun saldo disponibile",
 	"quotaDescription": "DeepSeek Harness non può avviare una nuova attività con questo account quando non c'è saldo disponibile. Vuoi ricaricare? Puoi anche ricaricare più tardi in Impostazioni → Account.",
-	"quotaTopUp": "Ricarica"
+	"quotaTopUp": "Ricarica",
+	"greetingMorning": "Buongiorno, lascia che la curiosità ti guidi",
+	"greetingCreateToday": "Cosa vuoi creare oggi?",
+	"greetingDeepDive": "È il momento di approfondire",
+	"greetingWelcomeBack": "Bentornato, hai una nuova idea?",
+	"greetingEvening": "Esploriamo i confini dell'intelligenza",
+	"greetingLateNight": "A cosa stai pensando stasera?"
 }

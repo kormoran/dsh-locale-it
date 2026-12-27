@@ -23,5 +23,6 @@
 	"disable.cancel": "Annulla",
 	"disable.confirm": "Disabilita",
 	"disable.close": "Chiudi",
-	"hover.owner": "Proprietario: {name}"
+	"hover.owner": "Proprietario: {name}",
+	"mode.defaultFailed": "Modalità team modificata per questa sessione. Impossibile confermare che l'impostazione predefinita sia stata salvata per le nuove sessioni."
 }

@@ -1,10 +1,10 @@
 {
 	"generatedFrom": "C:\\Users\\max\\.dsh\\profiles\\web\\node_modules",
-	"version": "0.5.67",
+	"version": "1.0.8",
 	"packages": [
 		{
 			"package": "dsh-mnemon",
-			"keys": 952
+			"keys": 969
 		},
 		{
 			"package": "dsh-mnemon-source-memory-spaces",
@@ -12,7 +12,7 @@
 		},
 		{
 			"package": "dsh-mnemon-source-skills",
-			"keys": 423
+			"keys": 433
 		},
 		{
 			"package": "dsh-mnemon-source-documents",

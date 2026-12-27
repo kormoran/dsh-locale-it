@@ -2,7 +2,7 @@
  * Italian dictionary for the "connectors" namespace, owned by
  * @deepseek-ai/dsh-client-ui-connectors.
  *
- * 131 keys. The shipped dictionaries are typed against the Chinese
+ * 137 keys. The shipped dictionaries are typed against the Chinese
  * key set, so this module must stay complete for the namespace: TypeScript
  * checks every shipped language against it.
  */
@@ -119,7 +119,7 @@ export const it = {
 	"import.blocked.template": "Contiene un'espressione ${…} che DSH non può conservare.",
 	"import.blocked.directory": "La sua cartella di progetto non esiste più.",
 	"import.blocked.transport": "Il tipo di connessione {detail} non è supportato.",
-	"import.blocked.environment": "Viene eseguito nell'ambiente Codex {detail}, non su questo computer.",
+	"import.blocked.environment": "Viene eseguito nell'ambiente {detail}, non direttamente su questo computer.",
 	"import.blocked.entry": "Manca l'impostazione {detail} o non può essere usata.",
 	"import.blocked.name-taken": "Il suo nome è in conflitto con il server esistente «{detail}».",
 	"import.blocked.draft": "DSH non accetta questa configurazione:",
@@ -132,10 +132,16 @@ export const it = {
 	"import.risk": "Dopo l'importazione, DSH esegue «{commands}» su questo computer con i tuoi permessi utente, fuori dalla sandbox. Importa solo comandi di cui ti fidi.",
 	"import.riskSeparator": "», «",
 	"import.acknowledge": "Comprendo che questi comandi vengono eseguiti con i miei permessi",
-	"import.confirm": "Importa {count}",
+	"import.confirm": "Importa",
 	"import.importing": "Importazione…",
 	"import.done": "Fatto",
 	"import.outcome.imported": "Importato.",
 	"import.outcome.skipped": "Non importato: la voce è cambiata o non può più essere importata.",
 	"import.outcome.failed": "Non completato: {message}",
+	"import.source.kimi-code": "Kimi Code",
+	"import.source.zcode": "ZCode",
+	"import.source.antigravity": "Antigravity",
+	"import.file.held": "Tutti i server MCP presenti sono già importati.",
+	"import.tag.nameTaken": "Nome già in uso",
+	"import.picked": "{count} selezionati",
 } as const

@@ -2,7 +2,7 @@
  * Italian dictionary for the "settings.webSearch" namespace, owned by
  * @deepseek-ai/dsh-client-ui-settings-web-search.
  *
- * 44 keys. The shipped dictionaries are typed against the Chinese
+ * 45 keys. The shipped dictionaries are typed against the Chinese
  * key set, so this module must stay complete for the namespace: TypeScript
  * checks every shipped language against it.
  */
@@ -38,7 +38,7 @@ export const it = {
 	"providerMissing": "{id} (non caricato)",
 	"providerAuto": "Automatico",
 	"searchAutoHint": "Segue il modello della conversazione: i modelli DeepSeek usano la ricerca lato server DeepSeek, senza costo per ricerca; gli altri modelli usano l'API DeepSeek Search.",
-	"providersFailed": "Impossibile caricare l'elenco dei provider, quindi questo menu potrebbe essere incompleto.",
+	"providersFailed": "Impossibile caricare tutte le opzioni",
 	"retry": "Riprova",
 	"pluginProviderHint": "Configura questo provider nelle impostazioni del suo plugin.",
 	"credential": "Chiave API",
@@ -51,4 +51,5 @@ export const it = {
 	"billingApiKey": "Chiave API DeepSeek",
 	"billingApiKeyHint": "Usa la chiave API della pagina Modelli; impostane prima una.",
 	"billingAdvancedOverride": "Sovrascritto da {fields}",
+	"providersLoading": "Caricamento delle opzioni…",
 } as const

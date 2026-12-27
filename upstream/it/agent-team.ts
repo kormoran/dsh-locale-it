@@ -2,7 +2,7 @@
  * Italian dictionary for the "agent-team" namespace, owned by
  * @deepseek-ai/dsh-client-ui-agent-team.
  *
- * 25 keys. The shipped dictionaries are typed against the Chinese
+ * 26 keys. The shipped dictionaries are typed against the Chinese
  * key set, so this module must stay complete for the namespace: TypeScript
  * checks every shipped language against it.
  */
@@ -32,4 +32,5 @@ export const it = {
 	"disable.confirm": "Disabilita",
 	"disable.close": "Chiudi",
 	"hover.owner": "Proprietario: {name}",
+	"mode.defaultFailed": "Modalità team modificata per questa sessione. Impossibile confermare che l'impostazione predefinita sia stata salvata per le nuove sessioni.",
 } as const

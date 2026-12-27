@@ -2,7 +2,7 @@
  * Italian dictionary for the "settings" namespace, owned by
  * @deepseek-ai/dsh-client-ui-settings-general.
  *
- * 76 keys. The shipped dictionaries are typed against the Chinese
+ * 75 keys. The shipped dictionaries are typed against the Chinese
  * key set, so this module must stay complete for the namespace: TypeScript
  * checks every shipped language against it.
  */
@@ -26,7 +26,6 @@ export const it = {
 	"desktop.update.installNetworkFailed": "Impossibile installare l'aggiornamento. Controlla la connessione e riprova.",
 	"desktop.update.fullscreenTimeout": "Impossibile uscire da schermo intero. Esci da schermo intero, poi riprova l'aggiornamento.",
 	"desktop.update.stopFailed": "Impossibile fermare le attività in sicurezza. L'aggiornamento non è stato installato. Riprova più tardi.",
-	"desktop.update.tasksChanged": "Sono state avviate nuove attività. Conferma di nuovo per fermare le attività e aggiornare.",
 	"desktop.update.tasksUnavailable": "Stato delle attività non disponibile. Riprova l'aggiornamento quando il workspace è pronto.",
 	"title": "Impostazioni",
 	"close": "Chiudi",

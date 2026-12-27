@@ -2,7 +2,7 @@
  * Italian dictionary for the "conversation" namespace, owned by
  * @deepseek-ai/dsh-client-ui-conversation.
  *
- * 418 keys. The shipped dictionaries are typed against the Chinese
+ * 415 keys. The shipped dictionaries are typed against the Chinese
  * key set, so this module must stay complete for the namespace: TypeScript
  * checks every shipped language against it.
  */
@@ -152,8 +152,6 @@ export const it = {
 	"tool.title.inspectProviders": "Ispeziona i provider",
 	"tool.title.queryRuntime": "Interroga il runtime",
 	"tool.title.inspectPlugins": "Ispeziona i plugin",
-	"tool.title.workflow": "Esegui workflow",
-	"tool.title.ralph": "Esegui il ciclo ralph",
 	"tool.title.readEvent": "Leggi evento",
 	"tool.title.searchEvents": "Cerca eventi",
 	"tool.title.traceEvent": "Traccia evento",
@@ -161,7 +159,7 @@ export const it = {
 	"tool.title.traceSession": "Traccia sessione",
 	"tool.title.listModels": "Elenca i modelli",
 	"tool.title.subagent": "Crea subagente",
-	"tool.title.listAgents": "Elenca i subagenti",
+	"tool.title.listAgents": "Elenca gli agenti",
 	"tool.title.sendMessage": "Invia messaggio",
 	"tool.title.interruptAgent": "Interrompi l'agente",
 	"tool.title.listJobs": "Elenca i job in background",
@@ -236,7 +234,6 @@ export const it = {
 	"detail.field.turn": "Turno",
 	"detail.field.step": "Passo",
 	"detail.field.callId": "ID chiamata",
-	"detail.field.agents": "Agenti avviati",
 	"detail.field.result": "Risultato",
 	"detail.field.parent": "Padre",
 	"detail.field.exitCode": "Codice di uscita",
@@ -274,11 +271,6 @@ export const it = {
 	"detail.output.truncated": "Output troncato",
 	"detail.providers.count": "{count} provider di ispezione",
 	"detail.plugins.count": "{count} plugin dinamici",
-	"detail.workflow.script": "Script del workflow",
-	"detail.ralph.reportedComplete": "Il worker ha segnalato il completamento",
-	"detail.ralph.reportedBlocker": "Il worker ha segnalato un blocco",
-	"detail.ralph.limit": "Limite di cicli raggiunto",
-	"detail.report.nextSteps": "Lavoro rimanente",
 	"detail.trace.replacedBy": "Sostituito da",
 	"detail.trace.replacementChain": "Catena di sostituzioni",
 	"detail.trace.replaces": "Eventi sostituiti",
@@ -417,7 +409,6 @@ export const it = {
 	"tool.activity.skills": "Caricamento skill",
 	"tool.activity.deliverables": "Presentazione file",
 	"tool.activity.plugins": "Gestione plugin",
-	"tool.activity.workflows": "Workflow",
 	"tool.webFetch.failure.dns": "Impossibile risolvere il nome host. Controlla la rete, il proxy o le impostazioni DNS.",
 	"tool.webFetch.failure.refused": "Connessione rifiutata. Controlla indirizzo, porta o proxy.",
 	"tool.webFetch.failure.connectionTimeout": "Connessione scaduta. Controlla la rete o il proxy, poi riprova.",
@@ -425,4 +416,10 @@ export const it = {
 	"tool.webFetch.failure.interrupted": "Connessione interrotta. Riprova più tardi.",
 	"tool.webFetch.failure.unreachable": "Rete o host irraggiungibile. Controlla la connessione di rete o il proxy.",
 	"tool.webFetch.failure.network": "Richiesta di rete non riuscita. Vedi l'output per i dettagli.",
+	"detail.field.match": "Corrispondenza",
+	"detail.subagents.count.one": "{count} subagente",
+	"detail.subagents.count.other": "{count} subagenti",
+	"detail.matches.incomplete": "Parte della cronologia della sessione non è ricercabile",
+	"queue.resume": "Riprendi la coda",
+	"queue.resumeFailed": "Impossibile riprendere la coda. Riprova.",
 } as const

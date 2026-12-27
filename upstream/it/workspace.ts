@@ -2,7 +2,7 @@
  * Italian dictionary for the "workspace" namespace, owned by
  * @deepseek-ai/dsh-client-ui-workspace.
  *
- * 137 keys. The shipped dictionaries are typed against the Chinese
+ * 150 keys. The shipped dictionaries are typed against the Chinese
  * key set, so this module must stay complete for the namespace: TypeScript
  * checks every shipped language against it.
  */
@@ -40,19 +40,16 @@ export const it = {
 	"empty.noMatches": "Nessuna corrispondenza",
 	"workspace.add": "Aggiungi workspace",
 	"search.sessions.aria": "Cerca sessioni",
-	"search.placeholder": "Cerca nei nomi delle sessioni",
+	"search.placeholder": "Cerca sessioni",
 	"search.clear": "Cancella la ricerca",
 	"search.results.aria": "Risultati della ricerca",
 	"search.pending": "Ricerca nella cronologia delle sessioni…",
 	"search.noMatches": "Nessuna sessione corrispondente",
-	"search.hasMore": "Vengono mostrati i primi {n} risultati. Restringi la ricerca.",
 	"menu.addWorkspace": "Aggiungi workspace…",
 	"picker.loading": "Caricamento dei workspace…",
-	"conflict.named": "Esiste già un workspace chiamato «{name}».",
 	"folderError.title": "Impossibile aprire la cartella",
 	"folderError.retry": "Scegli di nuovo",
 	"rename": "Rinomina",
-	"rename.workspace.title": "Rinomina workspace",
 	"rename.session.title": "Rinomina sessione",
 	"field.workspaceName": "Nome del workspace",
 	"field.sessionName": "Nome della sessione",
@@ -144,4 +141,20 @@ export const it = {
 	"menu.markRead": "Segna come letto",
 	"menu.markUnread": "Segna come non letto",
 	"toast.readingFailed": "Impossibile confermare lo stato di lettura. Riprova.",
+	"search.more": "Mostra altri",
+	"search.metadataOnly": "La ricerca copre solo titoli delle sessioni, workspace e ID delle sessioni.",
+	"project.edit": "Modifica workspace…",
+	"project.edit.title": "Modifica workspace",
+	"project.field.folders": "Cartelle",
+	"project.field.foldersHint": "Le modifiche alle cartelle si applicano a tutte le sessioni in questo workspace. Le sessioni esistenti useranno le nuove cartelle dal prossimo turno.",
+	"project.folder.main": "Cartella principale",
+	"project.folder.makeMain": "Imposta come cartella principale",
+	"project.folder.remove": "Rimuovi {name}",
+	"project.folder.add": "Aggiungi cartella",
+	"project.folder.unavailable": "Non disponibile",
+	"project.folder.unavailableReason": "Questa cartella non esiste o non è una cartella",
+	"project.error.foldersUnavailable": "Una cartella contrassegnata come Non disponibile non esiste o non è una cartella. Rimuovila e riprova.",
+	"project.error.foldersInvalid": "Una cartella nell'elenco non esiste o non è una cartella. Rimuovila e riprova.",
+	"project.error.gone": "Questo workspace non esiste più.",
+	"project.error.saveFailed": "Impossibile salvare il workspace. Riprova.",
 } as const

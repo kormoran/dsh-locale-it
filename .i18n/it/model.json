@@ -21,5 +21,6 @@
 	"search.clear": "Cancella ricerca",
 	"search.empty": "Nessun modello corrispondente.",
 	"empty.models": "Nessun modello disponibile.",
-	"empty.efforts": "Questo modello non offre livelli di ragionamento."
+	"empty.efforts": "Questo modello non offre livelli di ragionamento.",
+	"trigger.team": "Team"
 }

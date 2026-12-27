@@ -2,7 +2,7 @@
  * Italian dictionary for the "settings.account" namespace, owned by
  * @deepseek-ai/dsh-client-ui-settings-account.
  *
- * 54 keys. The shipped dictionaries are typed against the Chinese
+ * 60 keys. The shipped dictionaries are typed against the Chinese
  * key set, so this module must stay complete for the namespace: TypeScript
  * checks every shipped language against it.
  */
@@ -61,4 +61,10 @@ export const it = {
 	"quotaTitle": "Nessun saldo disponibile",
 	"quotaDescription": "DeepSeek Harness non può avviare una nuova attività con questo account quando non c'è saldo disponibile. Vuoi ricaricare? Puoi anche ricaricare più tardi in Impostazioni → Account.",
 	"quotaTopUp": "Ricarica",
+	"greetingMorning": "Buongiorno, lascia che la curiosità ti guidi",
+	"greetingCreateToday": "Cosa vuoi creare oggi?",
+	"greetingDeepDive": "È il momento di approfondire",
+	"greetingWelcomeBack": "Bentornato, hai una nuova idea?",
+	"greetingEvening": "Esploriamo i confini dell'intelligenza",
+	"greetingLateNight": "A cosa stai pensando stasera?",
 } as const

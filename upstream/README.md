@@ -6,7 +6,7 @@ Il lavoro è impacchettato nel formato che il repository usa per le lingue già 
 
 | Percorso | Contenuto |
 |---|---|
-| `it/<namespace>.ts` | 69 moduli TypeScript, 3.426 chiavi |
+| `it/<namespace>.ts` | 88 moduli TypeScript, 5.217 chiavi |
 | `manifest.json` | namespace → pacchetto npm, versione, cartella nel repo, chiavi |
 | `COVERAGE.md` | la stessa mappa in tabella |
 | `PLURALS.md` | i casi in cui manca il singolare, con le chiavi `.one` proposte |
@@ -42,7 +42,7 @@ Quindi per ogni pacchetto servono due modifiche, più il catalogo:
 2. `it` aggiunto all'oggetto di `ctx.locale.register(...)` in `src/client/apply.ts`;
 3. `{ id: 'it', label: 'Italiano', fallback: 'en' }` nel catalogo di `packages/client/locale`, con l'export nell'indice dei locale.
 
-Niente fallback parziale: se manca una chiave, il type check fallisce. Il pack copre 3.426 chiavi su 3.426, e l'insieme cinese coincide con quello inglese per costruzione (`en` è tipizzato contro `zh`).
+Niente fallback parziale: se manca una chiave, il type check fallisce. Il pack copre 5.217 chiavi su 5.217, e l'insieme cinese coincide con quello inglese per costruzione (`en` è tipizzato contro `zh`).
 
 ## Come si propone — e il limite reale
 

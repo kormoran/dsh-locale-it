@@ -30,7 +30,7 @@
 	"providerMissing": "{id} (non caricato)",
 	"providerAuto": "Automatico",
 	"searchAutoHint": "Segue il modello della conversazione: i modelli DeepSeek usano la ricerca lato server DeepSeek, senza costo per ricerca; gli altri modelli usano l'API DeepSeek Search.",
-	"providersFailed": "Impossibile caricare l'elenco dei provider, quindi questo menu potrebbe essere incompleto.",
+	"providersFailed": "Impossibile caricare tutte le opzioni",
 	"retry": "Riprova",
 	"pluginProviderHint": "Configura questo provider nelle impostazioni del suo plugin.",
 	"credential": "Chiave API",
@@ -42,5 +42,6 @@
 	"billingAccountHint": "Richiede l'accesso a DeepSeek.",
 	"billingApiKey": "Chiave API DeepSeek",
 	"billingApiKeyHint": "Usa la chiave API della pagina Modelli; impostane prima una.",
-	"billingAdvancedOverride": "Sovrascritto da {fields}"
+	"billingAdvancedOverride": "Sovrascritto da {fields}",
+	"providersLoading": "Caricamento delle opzioni…"
 }
